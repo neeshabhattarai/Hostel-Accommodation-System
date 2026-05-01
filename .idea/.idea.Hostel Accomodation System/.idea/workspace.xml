@@ -9,20 +9,21 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="52df072b-bbdc-44f3-8589-21a40aecbcdf" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Hostel Accomodation System.Api/Hostel Accomodation System.Api.csproj" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Hostel Accomodation System.Api/Hostel Accomodation System.http" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Hostel Accomodation System.Api/Program.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Hostel Accomodation System.Api/Properties/launchSettings.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Hostel Accomodation System.Api/appsettings.Development.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Hostel Accomodation System.Api/appsettings.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Hostel Accomodation System.Domain/Constant/Status.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Hostel Accomodation System.Domain/Entities/Customer.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Hostel Accomodation System.Domain/Entities/Employee.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Hostel Accomodation System.Domain/Entities/Hostel.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Hostel Accomodation System.Domain/Entities/Room.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Hostel Accomodation System.sln" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/global.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation System.Api/Hostel Accomodation System.Api.csproj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation System.Api/Hostel Accomodation System.http" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation System.Api/Program.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation System.Api/Properties/launchSettings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation System.Api/appsettings.Development.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation System.Api/appsettings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation System.Domain/Constant/Status.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation System.Domain/Entities/Customer.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation System.Domain/Entities/Employee.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation System.Domain/Entities/Hostel.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation System.Domain/Entities/Room.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation System.Domain/Hostel Accomodation System.Domain.csproj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation System.Infastructure/Hostel Accomodation System.Infastructure.csproj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation System.sln" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hostel Accomodation Sytem.Application/Hostel Accomodation Sytem.Application.csproj" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,6 +33,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "neeshabhattarai"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/neeshabhattarai/Hostel_Accomodation_System.git",
+    "accountId": "2c2ed646-ce39-46d8-afb0-612338d7d218"
+  }
+}]]></component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Hostel Accomodation System.Api/Program.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Hostel Accomodation System.Domain/Constant/Status.cs" root0="FORCE_HIGHLIGHTING" />
@@ -39,6 +52,10 @@
     <setting file="file://$PROJECT_DIR$/Hostel Accomodation System.Domain/Entities/Hostel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Hostel Accomodation System.Domain/Entities/Room.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Hostel Accomodation System.Infastructure/Class1.cs" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="Toolset" />
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 0
@@ -52,9 +69,11 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/nisha/RiderProjects/Hostel Accomodation System",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -104,13 +123,14 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1777630224264</updated>
-      <workItem from="1777630225750" duration="2458000" />
+      <workItem from="1777630225750" duration="2889000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
