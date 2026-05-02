@@ -1,16 +1,10 @@
 using System.ComponentModel.DataAnnotations;
+using Microsoft.AspNetCore.Identity;
 
 namespace Hostel_Accomodation_System.Domain.Entities;
 
-public class Customer
+public class Customer:User
 {
-    [Key]
-    public string Id { get; set; }=Guid.NewGuid().ToString();
-    public string FirstName { get; set; }
-    public string LastName { get; set; }
-    public string Email { get; set; }
-    public string PhoneNumber { get; set; }
-    public string Gender { get; set; }
-    public string Address { get; set; }
-    public ICollection<Room> rooms { get; set; } = new List<Room>();
+    public ICollection<Room> Rooms { get; set; } = new List<Room>();
+    public ICollection<Transaction> Transactions { get; set; } = new List<Transaction>();
 }

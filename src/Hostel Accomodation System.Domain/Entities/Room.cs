@@ -12,5 +12,8 @@ public class Room
     public Status Room_Status { get; set; }
     public string HostelId { get; set; }
     public Hostel Hostel { get; set; }
+    public int Room_Price { get; set; }
     public ICollection<Customer> Customers { get; set; } = new List<Customer>();
+    public ICollection<Booking> Bookings { get; set; } = new List<Booking>();
+   
 }
