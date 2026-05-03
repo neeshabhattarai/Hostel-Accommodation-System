@@ -4,7 +4,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Hostel_Accomodation_System.Infastructure.Persistency;
 
-public class HostelDb:IdentityDbContext
+public class HostelDb:IdentityDbContext<User>
 {
     public HostelDb(DbContextOptions<HostelDb> options) : base(options)
     {

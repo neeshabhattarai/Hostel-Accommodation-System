@@ -1,5 +1,7 @@
 using Hostel_Accomodation_System.Domain.Entities;
+using Hostel_Accomodation_System.Domain.Repository;
 using Hostel_Accomodation_System.Infastructure.Persistency;
+using Hostel_Accomodation_Sytem.Application.Service;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
@@ -19,5 +21,6 @@ public static class ServiceCollectionExtensions
             .AddRoles<IdentityRole>()
             .AddEntityFrameworkStores<HostelDb>()
             .AddDefaultTokenProviders();
+        services.AddScoped<IEmail, EmailService>();
     }
 }

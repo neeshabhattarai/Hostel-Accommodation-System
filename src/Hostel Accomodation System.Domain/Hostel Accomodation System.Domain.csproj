@@ -10,7 +10,6 @@
     <ItemGroup>
       <Folder Include="Exception\" />
       <Folder Include="Extensions\" />
-      <Folder Include="Repository\" />
     </ItemGroup>
 
     <ItemGroup>

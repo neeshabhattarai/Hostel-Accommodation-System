@@ -1,15 +1,18 @@
 using Hostel_Accomodation_System.Domain.Extensions;
+using Hostel_Accomodation_System.Domain.Service;
 using Hostel_Accomodation_Sytem.Application.Extensions;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi.Models;
+using Serilog;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddInfastructureService(builder.Configuration);
 builder.Services.AddApplicationServices();
+builder.Services.Configure<SMTPUser>(builder.Configuration.GetSection("SMTP"));
 builder.Services.AddSwaggerGen(options =>
 {
     options.AddSecurityDefinition("Bearer",new OpenApiSecurityScheme
@@ -50,6 +53,10 @@ builder.Services.AddAuthentication(opt =>
     };
 });
 builder.Services.AddAuthorization();
+builder.Host.UseSerilog((context, configuration) =>
+{
+configuration.ReadFrom.Configuration(context.Configuration);
+});
 
 var app = builder.Build();
 
@@ -59,7 +66,6 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI();
 }
-
 app.UseHttpsRedirection();
 app.UseAuthentication();
 app.UseAuthorization();
