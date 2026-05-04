@@ -8,12 +8,4 @@ public class SMTPUser
     public string Username { get; set; }
     public string Password { get; set; }
     public string Host { get; set; }
-
-    public SMTPUser(IOptions<SMTPUser> options)
-    {
-        Port = options.Value.Port;
-        Username = options.Value.Username;
-        Password = options.Value.Password;
-        Host = options.Value.Host;
-    }
 }

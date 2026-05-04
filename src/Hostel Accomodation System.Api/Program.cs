@@ -1,5 +1,6 @@
 using Hostel_Accomodation_System.Domain.Extensions;
 using Hostel_Accomodation_System.Domain.Service;
+using Hostel_Accomodation_System.Token;
 using Hostel_Accomodation_Sytem.Application.Extensions;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
@@ -13,6 +14,7 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddInfastructureService(builder.Configuration);
 builder.Services.AddApplicationServices();
 builder.Services.Configure<SMTPUser>(builder.Configuration.GetSection("SMTP"));
+builder.Services.AddHttpContextAccessor();
 builder.Services.AddSwaggerGen(options =>
 {
     options.AddSecurityDefinition("Bearer",new OpenApiSecurityScheme
@@ -45,13 +47,14 @@ builder.Services.AddAuthentication(opt =>
     opt.TokenValidationParameters = new TokenValidationParameters
     {
         ValidateIssuerSigningKey = true,
-        ValidateIssuer = true,
-        ValidateAudience = true,
+        ValidateIssuer = false,
+        ValidateAudience = false,
         ValidateLifetime = true,
-        IssuerSigningKey = new SymmetricSecurityKey(System.Text.Encoding.UTF8.GetBytes("JWT:Key")),
-        ValidIssuer = ""
+        IssuerSigningKey = new SymmetricSecurityKey(System.Text.Encoding.UTF8.GetBytes(builder.Configuration.GetValue<string>("JWT:Key")))
+        
     };
 });
+builder.Services.AddScoped<IGenerateToken,GenerateToken>();
 builder.Services.AddAuthorization();
 builder.Host.UseSerilog((context, configuration) =>
 {
