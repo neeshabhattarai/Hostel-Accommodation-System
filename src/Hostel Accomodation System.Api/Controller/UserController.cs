@@ -8,7 +8,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Cryptography.KeyDerivation;
 namespace Hostel_Accomodation_System.Controller;
 [ApiController]
-[Route("api/[controller]/[action]")]
+[Route("api/[action]")]
 public class UserController:ControllerBase
 {
     private readonly UserManager<User> _userManager;
