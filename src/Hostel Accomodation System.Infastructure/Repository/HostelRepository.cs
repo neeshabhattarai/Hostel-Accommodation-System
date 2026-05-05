@@ -13,13 +13,15 @@ public class HostelRepository:IHostel
     {
         _context = context;
     }
-    public Task<List<Hostel>> GetAllHostels()
+    public (List<Hostel>, int count) GetAllHostels(string search, int pageNumber, int pageSize)
     {
-        var hostel = _context.Hostels.Include(x => x.Employees).Include(y => y.Rooms);
-        return hostel.ToListAsync();
+        var hostel = _context.Hostels.Include(x => x.Employees).Include(y => y.Rooms).Where(x => search==null ||x.Name == search);
+        hostel.Skip((pageNumber - 1) * pageSize).Take(pageSize);
+        var count=hostel.Count();
+        return (hostel.ToList(),count);
     }
 
-    public async Task<Hostel> GetHostel(string id)
+    public async Task<Hostel> GetHostelById(string id)
     {
         var hostel = await _context.Hostels.FirstOrDefaultAsync(x => x.HostelId == id);
         if (hostel == null)
@@ -47,10 +49,10 @@ public class HostelRepository:IHostel
         return hostel;
     }
 
-    public async Task<Hostel> DeleteHostel(Hostel hostel)
+    public async Task DeleteHostel(Hostel hostel)
     { 
         _context.Hostels.Remove(hostel);
         await _context.SaveChangesAsync();
-        return hostel;
+        return; 
     }
 }

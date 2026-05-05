@@ -20,10 +20,6 @@
     </ItemGroup>
 
     <ItemGroup>
-      <Folder Include="Hostel\Command\DeleteHostel\" />
-      <Folder Include="Hostel\Command\UpdateHostel\" />
-      <Folder Include="Hostel\Queries\GetAllHostel\" />
-      <Folder Include="Hostel\Queries\GetHostelById\" />
       <Folder Include="Room\Command\CreateRoom\" />
       <Folder Include="Room\DTO\" />
       <Folder Include="Room\Mapper\" />

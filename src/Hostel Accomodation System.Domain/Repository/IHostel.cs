@@ -4,9 +4,9 @@ namespace Hostel_Accomodation_System.Domain.Repository;
 
 public interface IHostel
 {
-    Task<List<Hostel>> GetAllHostels();
-    Task<Hostel> GetHostel(string id);
+    (List<Hostel>, int count) GetAllHostels(string search, int pageNumber, int pageSize);
+    Task<Hostel> GetHostelById(string id);
     Task<Hostel> AddHostel(Hostel hostel);
     Task<Hostel> UpdateHostel(Hostel hostel);
-    Task<Hostel> DeleteHostel(Hostel hostel);
+    Task DeleteHostel(Hostel hostel);
 }
