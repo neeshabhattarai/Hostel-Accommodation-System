@@ -13,9 +13,10 @@ public class HostelRepository:IHostel
     {
         _context = context;
     }
-    public (List<Hostel>, int count) GetAllHostels(string search, int pageNumber, int pageSize)
+    public (List<Hostel>, int count) GetAllHostels(string? search, int pageNumber, int pageSize)
     {
-        var hostel = _context.Hostels.Include(x => x.Employees).Include(y => y.Rooms).Where(x => search==null ||x.Name == search);
+        var hostel=_context.Hostels.Where(x=>x.Name==search || x.Address==search || search==null);
+        // var hostel = _context.Hostels.Include(x => x.Employees).Include(y => y.Rooms).Where(x => search==null ||x.Name == search);
         hostel.Skip((pageNumber - 1) * pageSize).Take(pageSize);
         var count=hostel.Count();
         return (hostel.ToList(),count);

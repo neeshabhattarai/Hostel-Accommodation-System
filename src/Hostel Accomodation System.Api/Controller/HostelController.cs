@@ -9,7 +9,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace Hostel_Accomodation_System.Controller;
 [ApiController]
-[Route("[controller]/[action]")]
+[Route("[action]")]
 [Authorize]
 public class HostelController:ControllerBase
 {
@@ -32,8 +32,8 @@ public class HostelController:ControllerBase
         var result=await _mediator.Send(command);
         return Ok(result);
     }
-    [HttpGet]
-    public async Task<IActionResult> GetHostels(GetAllHostelCommand command)
+    [HttpPost]
+    public async Task<IActionResult> GetHostels([FromQuery]GetAllHostelCommand command)
     {
         var result =await _mediator.Send(command);
         return Ok(result);
@@ -41,18 +41,18 @@ public class HostelController:ControllerBase
     
     [HttpGet]
     [Route("{id}")]
-    public async Task<IActionResult> GetHostelById(string Id )
+    public async Task<IActionResult> GetHostelById([FromRoute] string id )
     {
-        var result =await _mediator.Send(new GetHostelByIdCommand(Id));
+        var result =await _mediator.Send(new GetHostelByIdCommand(id));
         if(result==null)
             return NotFound();
         return Ok(result);
     }
     [HttpGet]
     [Route("{id}")]
-    public async Task<IActionResult> DeleteHostel(string Id )
+    public async Task<IActionResult> DeleteHostel([FromRoute] string id )
     {
-        var result =await _mediator.Send(new DeleteHostelCommand(Id));
+        var result =await _mediator.Send(new DeleteHostelCommand(id));
         if(result==false)
             return NotFound();
         return NoContent();
