@@ -91,4 +91,23 @@ public class UserController:ControllerBase
         }
         return Ok("Authenticated successfully");
     }
+
+    [HttpPost]
+    public async Task<IActionResult> Login([FromBody] LoginUser user)
+    {
+        var userWithEmail = await _userManager.FindByEmailAsync(user.Email);
+        if (userWithEmail == null)
+        {
+            return Unauthorized();
+        }
+
+        var result = await _userManager.CheckPasswordAsync(userWithEmail, user.Password);
+        if (!result)
+        {
+            return Unauthorized();
+        }
+
+        return Ok(await _generateToken.Token(userWithEmail));
+    }
+    
 }

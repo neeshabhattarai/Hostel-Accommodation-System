@@ -12,7 +12,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <PackageReference Include="AutoMapper" Version="16.1.1" />
+      <PackageReference Include="AutoMapper" Version="12.0.1" />
       <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.1" />
       <PackageReference Include="FluentValidation.AspNetCore" Version="11.3.1" />
       <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.11.0" />
@@ -20,6 +20,10 @@
     </ItemGroup>
 
     <ItemGroup>
+      <Folder Include="Hostel\Command\DeleteHostel\" />
+      <Folder Include="Hostel\Command\UpdateHostel\" />
+      <Folder Include="Hostel\Queries\GetAllHostel\" />
+      <Folder Include="Hostel\Queries\GetHostelById\" />
       <Folder Include="Room\Command\CreateRoom\" />
       <Folder Include="Room\DTO\" />
       <Folder Include="Room\Mapper\" />
