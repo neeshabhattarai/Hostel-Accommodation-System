@@ -15,6 +15,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hostel Accomodation Sytem.A
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hostel Accomodation Sytem.Application.UnitTest", "..\tests\Hostel Accomodation Sytem.Application.UnitTest\Hostel Accomodation Sytem.Application.UnitTest.csproj", "{638BE160-012C-432E-9150-28BF4AE36125}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hostel Accomodation System.Infastructure.UnitTest", "Hostel Accomodation System.Infastructure.UnitTest\Hostel Accomodation System.Infastructure.UnitTest.csproj", "{64715CE1-E416-41A3-A909-EC9AC5CF6217}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hostel Accomodation System.Infastructure.UnitTest", "..\tests\Hostel Accomodation System.Infastructure.UnitTest\Hostel Accomodation System.Infastructure.UnitTest.csproj", "{C1821C5A-7F97-4D47-9304-8DE75AB2E4E5}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -48,5 +52,13 @@ Global
 		{638BE160-012C-432E-9150-28BF4AE36125}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{638BE160-012C-432E-9150-28BF4AE36125}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{638BE160-012C-432E-9150-28BF4AE36125}.Release|Any CPU.Build.0 = Release|Any CPU
+		{64715CE1-E416-41A3-A909-EC9AC5CF6217}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64715CE1-E416-41A3-A909-EC9AC5CF6217}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64715CE1-E416-41A3-A909-EC9AC5CF6217}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64715CE1-E416-41A3-A909-EC9AC5CF6217}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1821C5A-7F97-4D47-9304-8DE75AB2E4E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1821C5A-7F97-4D47-9304-8DE75AB2E4E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1821C5A-7F97-4D47-9304-8DE75AB2E4E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1821C5A-7F97-4D47-9304-8DE75AB2E4E5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
