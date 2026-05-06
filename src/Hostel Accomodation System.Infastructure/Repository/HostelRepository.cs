@@ -1,3 +1,4 @@
+using System.Linq.Expressions;
 using Hostel_Accomodation_System.Domain.Entities;
 using Hostel_Accomodation_System.Domain.Repository;
 using Hostel_Accomodation_System.Infastructure.Persistency;
@@ -13,10 +14,16 @@ public class HostelRepository:IHostel
     {
         _context = context;
     }
-    public (List<Hostel>, int count) GetAllHostels(string? search, int pageNumber, int pageSize)
+    public (List<Hostel>, int count) GetAllHostels(string? search, int pageNumber, int pageSize,string orderBy,string direction)
     {
-        var hostel=_context.Hostels.Where(x=>x.Name==search || x.Address==search || search==null);
-        // var hostel = _context.Hostels.Include(x => x.Employees).Include(y => y.Rooms).Where(x => search==null ||x.Name == search);
+        // IQueryable<Hostel> hostel=_context.Hostels.Where(x=>x.Name==search || x.Address==search || search==null);
+        IQueryable<Hostel> hostel = _context.Hostels.Include(x => x.Employees).Include(y => y.Rooms).Where(x => search==null ||x.Name == search);
+        var orderTitle=new Dictionary<string,Expression<Func<Hostel, object>>>
+        {
+            {nameof(Hostel.Name),x=>x.Name},
+            {nameof(Hostel.Address),x=>x.Address}
+        };
+        hostel=direction=="desc"?hostel.OrderByDescending(orderTitle[orderBy]):hostel.OrderBy(orderTitle[orderBy]);
         hostel.Skip((pageNumber - 1) * pageSize).Take(pageSize);
         var count=hostel.Count();
         return (hostel.ToList(),count);

@@ -1,0 +1,17 @@
+using Hostel_Accomodation_System.Domain.Constant;
+using Hostel_Accomodation_System.Domain.Entities;
+using Hostel_Accomodation_Sytem.Application.Hostel.DTO;
+
+namespace Hostel_Accomodation_Sytem.Application.Room.Mapper;
+
+public class ReadRoomDTO
+{
+    public string Room_Id { get; set; }=Guid.NewGuid().ToString();
+    public string Room_Description { get; set; }
+    public string Status {get;set;}
+    public string HostelName { get; set; }
+    public string HostelId { get; set; }
+    public int Room_Price { get; set; }
+    public ICollection<Customer> Customers { get; set; } 
+    public ICollection<Booking> Bookings { get; set; } 
+}

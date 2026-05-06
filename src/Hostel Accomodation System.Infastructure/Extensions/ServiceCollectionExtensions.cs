@@ -24,5 +24,6 @@ public static class ServiceCollectionExtensions
             .AddDefaultTokenProviders();
         services.AddScoped<IEmail, EmailService>();
         services.AddScoped<IHostel, HostelRepository>();
+        services.AddScoped<IRoom, RoomRepository>();
     }
 }

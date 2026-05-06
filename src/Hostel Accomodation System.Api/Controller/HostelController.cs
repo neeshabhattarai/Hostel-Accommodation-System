@@ -25,14 +25,15 @@ public class HostelController:ControllerBase
        var result=await _mediator.Send(command);
        return CreatedAtAction(null,new { id = result.HostelId }, result);
     }
-
-    [HttpPost]
-    public async Task<IActionResult> UpdateHostel(UpdateHostelCommand command)
+    [HttpPatch]
+    [Route("{id}")]
+    public async Task<IActionResult> UpdateHostel([FromBody]UpdateHostelCommand command,[FromRoute]string id)
     {
+        command.HostelId = id;
         var result=await _mediator.Send(command);
         return Ok(result);
     }
-    [HttpPost]
+    [HttpGet]
     public async Task<IActionResult> GetHostels([FromQuery]GetAllHostelCommand command)
     {
         var result =await _mediator.Send(command);
@@ -48,7 +49,7 @@ public class HostelController:ControllerBase
             return NotFound();
         return Ok(result);
     }
-    [HttpGet]
+    [HttpDelete]
     [Route("{id}")]
     public async Task<IActionResult> DeleteHostel([FromRoute] string id )
     {

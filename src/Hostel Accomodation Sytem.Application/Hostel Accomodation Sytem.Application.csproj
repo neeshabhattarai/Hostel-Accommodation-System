@@ -20,9 +20,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <Folder Include="Room\Command\CreateRoom\" />
       <Folder Include="Room\DTO\" />
-      <Folder Include="Room\Mapper\" />
     </ItemGroup>
 
 </Project>

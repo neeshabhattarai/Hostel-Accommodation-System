@@ -6,10 +6,10 @@ namespace Hostel_Accomodation_System.Domain.Entities;
 public class Room
 {
     [Key]
-    public string Room_Id { get; set; }=Guid.NewGuid().ToString();
+    public int Room_Id { get; set; }=new Random().Next(0,1000);
     public string Room_Description { get; set; }
     public string Room_Image { get; set; }
-    public Status Room_Status { get; set; }
+    public Status Room_Status { get; set; } = Status.Open;
     public string HostelId { get; set; }
     public Hostel Hostel { get; set; }
     public int Room_Price { get; set; }

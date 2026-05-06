@@ -1,0 +1,70 @@
+using Hostel_Accomodation_Sytem.Application.Room.Command.CreateRoom;
+using Hostel_Accomodation_Sytem.Application.Room.Command.DeleteRoom;
+using Hostel_Accomodation_Sytem.Application.Room.Command.UpdateRoom;
+using Hostel_Accomodation_Sytem.Application.Room.Mapper;
+using Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom;
+using Hostel_Accomodation_Sytem.Application.Room.Queries.GetRoomById;
+using MediatR;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+
+namespace Hostel_Accomodation_System.Controller;
+[ApiController]
+[Route("api/[action]")]
+[Authorize]
+public class RoomController(IMediator mediator):ControllerBase
+{
+    [HttpGet]
+    [ProducesResponseType(StatusCodes.Status200OK)]
+    public async Task<ActionResult<List<ReadRoomDTO>>> GetAllRooms([FromQuery]GetAllRoomCommand command)
+    {
+        var result = await mediator.Send(command);
+        return Ok(result);
+    }
+
+    [HttpGet("{id}")]
+    [ProducesResponseType(StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status404NotFound)]
+    public async Task<ActionResult<ReadRoomDTO>> GetRoomById([FromRoute]int id)
+    {
+        var result = await mediator.Send(new GetRoomByIdCommand(id));
+        if (result == null)
+        {
+            return NotFound();
+        }
+        return Ok(result);
+    }
+
+    [HttpPost]
+    [ProducesResponseType(StatusCodes.Status201Created)]
+    public async Task<ActionResult<ReadRoomDTO>> CreateRoom(CreateRoomCommand command)
+    {
+        var result = await mediator.Send(command);
+        return CreatedAtAction(null,new { id = result.Room_Id }, result);
+    }
+
+    [HttpPatch("{id}")]
+    public async Task<IActionResult> UpdateRoom([FromRoute]int id,[FromBody] UpdateRoomCommand command)
+    {
+        command.Room_Id = id;
+        var result = await mediator.Send(command);
+        if (result == null)
+        {
+            return NotFound();
+        }
+        return Ok(result);
+        
+    }
+
+    [HttpDelete("{id}")]
+    public async Task<IActionResult> DeleteRoom([FromRoute] int id)
+    {
+        var result = await mediator.Send(new DeleteRoomCommand(id));
+        if (!result)
+        {
+            return NotFound();
+        }
+        return NoContent();
+    }
+    
+}
