@@ -1,3 +1,4 @@
+using System.Net;
 using Hostel_Accomodation_System.Constant;
 using Hostel_Accomodation_System.Domain.Entities;
 using Hostel_Accomodation_System.Domain.Repository;
@@ -14,14 +15,16 @@ public class UserController:ControllerBase
     private readonly UserManager<User> _userManager;
     private readonly SignInManager<User> _signInManager;
     private readonly IEmail _emailSender;
+    private readonly IToken _tokens;
     private readonly IGenerateToken _generateToken;
 
 
-    public UserController(UserManager<User> userManager,SignInManager<User> signInManager,IEmail emailSender,IGenerateToken generateToken)
+    public UserController(UserManager<User> userManager,SignInManager<User> signInManager,IEmail emailSender,IToken tokens,IGenerateToken generateToken)
     {
         _userManager = userManager;
         _signInManager = signInManager;
         _emailSender = emailSender;
+        _tokens = tokens;
         _generateToken = generateToken;
     }
     [HttpPost]
@@ -106,8 +109,47 @@ public class UserController:ControllerBase
         {
             return Unauthorized();
         }
+        var token = await _generateToken.Token(userWithEmail);
+        var refreshToken = new GenerateRefreshToken().GenerateToken();
+        
+       await _tokens.SaveToken(userWithEmail.Id,DateTime.UtcNow.AddDays(1),refreshToken);
+        Response.Cookies.Append("refreshToken", refreshToken,new CookieOptions{Expires = DateTime.UtcNow.AddDays(1),HttpOnly = true,Secure=true});
+        return Ok(new
+        {
+            token,
+            Expires=DateTime.Now.AddMinutes(5)
+        });
+    }
 
-        return Ok(await _generateToken.Token(userWithEmail));
+    [HttpPost]
+    public async Task<IActionResult> Refresh()
+    {
+        var token=Request.Cookies["refreshToken"];
+        var refreshToken =await _tokens.FindToken(token);
+        if (refreshToken == null || refreshToken.Expires<DateTime.UtcNow || refreshToken.IsRevoked || refreshToken.IsUsed)
+        {
+            return Unauthorized();
+        }
+        refreshToken.IsUsed=true;
+        refreshToken.IsRevoked=true;
+       await _tokens.UpdateToken(refreshToken);
+       var user = await _userManager.FindByIdAsync(refreshToken.UserId);
+       if (user == null)
+       {
+           return Unauthorized();
+       }
+       var accesstoken = await _generateToken.Token(user);
+       var newRefreshToken = new GenerateRefreshToken().GenerateToken();
+       await _tokens.SaveToken(user.Id,DateTime.UtcNow.AddDays(1),newRefreshToken);
+       Response.Cookies.Append("refreshToken",newRefreshToken,new CookieOptions{HttpOnly =  true,Secure=true,Expires = DateTime.UtcNow.AddDays(1)});
+       return Ok(new
+           {
+               accesstoken,
+               Expires = DateTime.UtcNow.AddMinutes(5)
+           }
+       );
+
+
     }
     
 }

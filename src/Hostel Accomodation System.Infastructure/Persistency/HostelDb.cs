@@ -17,5 +17,5 @@ public class HostelDb:IdentityDbContext<User>
     public DbSet<Employee> Employees { get; set; }
     public DbSet<Payments> Payments { get; set; }
     public DbSet<Transaction> Transactions { get; set; }
-    
+    public DbSet<RefreshToken> RefreshTokens { get; set; }
 }
