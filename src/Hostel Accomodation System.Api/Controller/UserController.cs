@@ -2,6 +2,7 @@ using System.Net;
 using Hostel_Accomodation_System.Constant;
 using Hostel_Accomodation_System.Domain.Entities;
 using Hostel_Accomodation_System.Domain.Repository;
+using Hostel_Accomodation_System.Service;
 using Hostel_Accomodation_System.Token;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
@@ -13,15 +14,17 @@ namespace Hostel_Accomodation_System.Controller;
 public class UserController:ControllerBase
 {
     private readonly UserManager<User> _userManager;
+    private readonly RoleManager<IdentityRole> _roleManager;
     private readonly SignInManager<User> _signInManager;
     private readonly IEmail _emailSender;
     private readonly IToken _tokens;
     private readonly IGenerateToken _generateToken;
 
 
-    public UserController(UserManager<User> userManager,SignInManager<User> signInManager,IEmail emailSender,IToken tokens,IGenerateToken generateToken)
+    public UserController(UserManager<User> userManager,RoleManager<IdentityRole> roleManager,SignInManager<User> signInManager,IEmail emailSender,IToken tokens,IGenerateToken generateToken)
     {
         _userManager = userManager;
+        _roleManager = roleManager;
         _signInManager = signInManager;
         _emailSender = emailSender;
         _tokens = tokens;
@@ -151,5 +154,44 @@ public class UserController:ControllerBase
 
 
     }
-    
+
+    [HttpPost]
+    [Authorize]
+    public async Task<IActionResult> AddRole([FromBody] UserRole user)
+    {
+        string[] roleCollection = ["Helper".ToLower(), "Manager".ToLower(), "Student".ToLower(), "Admin".ToLower()];
+        var userWithEmail = await _userManager.FindByEmailAsync(user.Email);
+        if (userWithEmail == null)
+        {
+            return BadRequest();
+        }
+
+        if (!roleCollection.Contains(user.Role.ToLower()))
+        {
+            throw new Exception("Requested role not found");
+        }
+
+        foreach (var role in roleCollection)
+        {
+            if (!await _roleManager.RoleExistsAsync(role))
+            {
+                await _roleManager.CreateAsync(new IdentityRole(role));
+            }
+        }
+
+        var identifiedRole = await _roleManager.GetRoleNameAsync(new IdentityRole(user.Role.ToLower()));
+        if (identifiedRole == null)
+        {
+            return BadRequest();
+        }
+
+        var result = await _userManager.AddToRoleAsync(userWithEmail, identifiedRole);
+        if (result.Succeeded)
+        {
+            return Ok("Role assigned successfully");
+
+        }
+
+        return BadRequest(result.Errors);
+    }
 }
