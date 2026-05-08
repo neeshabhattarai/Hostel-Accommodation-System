@@ -1,5 +1,6 @@
 using Hostel_Accomodation_System.Domain.Extensions;
 using Hostel_Accomodation_System.Domain.Service;
+using Hostel_Accomodation_System.Middleware;
 using Hostel_Accomodation_System.Token;
 using Hostel_Accomodation_Sytem.Application.Extensions;
 using Microsoft.AspNetCore.Authentication;
@@ -72,6 +73,7 @@ if (app.Environment.IsDevelopment())
 app.UseHttpsRedirection();
 app.UseAuthentication();
 app.UseAuthorization();
+app.UseMiddleware<GlobalMiddlewareHanlder>();
 app.MapControllers();
 
 app.Run();

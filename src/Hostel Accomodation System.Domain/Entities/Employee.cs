@@ -5,7 +5,7 @@ namespace Hostel_Accomodation_System.Domain.Entities;
 
 public class Employee:User
 {
-    public string Hostel_Id { get; set; }
+    public string HostelId { get; set; }
     public Hostel Hostel { get; set; }
     public ICollection<Transaction> Transactions { get; set; } = new List<Transaction>();
     

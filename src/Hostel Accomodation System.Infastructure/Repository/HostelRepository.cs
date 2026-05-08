@@ -14,7 +14,7 @@ public class HostelRepository:IHostel
     {
         _context = context;
     }
-    public (List<Hostel>, int count) GetAllHostels(string? search, int pageNumber, int pageSize,string orderBy,string direction)
+    public (List<Hostel>, int count) GetAllHostels(string? search, int pageNumber, int pageSize,string? orderBy,string direction)
     {
         // IQueryable<Hostel> hostel=_context.Hostels.Where(x=>x.Name==search || x.Address==search || search==null);
         IQueryable<Hostel> hostel = _context.Hostels.Include(x => x.Employees).Include(y => y.Rooms).Where(x => search==null ||x.Name == search);
@@ -23,7 +23,12 @@ public class HostelRepository:IHostel
             {nameof(Hostel.Name),x=>x.Name},
             {nameof(Hostel.Address),x=>x.Address}
         };
-        hostel=direction=="desc"?hostel.OrderByDescending(orderTitle[orderBy]):hostel.OrderBy(orderTitle[orderBy]);
+        var sortBy=orderBy==null?"Name":orderBy;
+        if (orderBy!=null && !orderTitle.ContainsKey(sortBy))
+        {
+            throw new ArgumentException($"{nameof(orderBy)} does not exist");
+        }
+        hostel=direction=="desc"?hostel.OrderByDescending(orderTitle[sortBy]):hostel.OrderBy(orderTitle[sortBy]);
         hostel.Skip((pageNumber - 1) * pageSize).Take(pageSize);
         var count=hostel.Count();
         return (hostel.ToList(),count);
