@@ -56,13 +56,17 @@ public class RoomRepository:IRoom
         return room;
     }
 
-    public async Task<Room> UpdateRoom(Room room)
+    public async Task<Room?> UpdateRoom(Room room)
     {
-     var rooms=await _context.Rooms.FirstOrDefaultAsync(x=>x.Room_Id==room.Room_Id);
-     room.Room_Description = room.Room_Description;
-     room.Room_Status = room.Room_Status;
-     room.Room_Price = room.Room_Price;
-     _context.Rooms.Update(room);
+     var rooms=await GetRoomById(room.Room_Id);
+     if (rooms == null)
+     {
+         return null;
+     }
+     rooms.Room_Description = room.Room_Description;
+     rooms.Room_Status = room.Room_Status;
+     rooms.Room_Price = room.Room_Price;
+     _context.Rooms.Update(rooms);
      await _context.SaveChangesAsync();
      return room;
     }

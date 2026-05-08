@@ -7,6 +7,6 @@ public interface IHostel
     (List<Hostel>, int count) GetAllHostels(string? search, int pageNumber, int pageSize,string orderBy,string direction);
     Task<Hostel> GetHostelById(string id);
     Task<Hostel> AddHostel(Hostel hostel);
-    Task<Hostel> UpdateHostel(Hostel hostel);
+    Task<Hostel?> UpdateHostel(Hostel hostel);
     Task DeleteHostel(Hostel hostel);
 }

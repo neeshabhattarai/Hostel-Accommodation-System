@@ -31,6 +31,10 @@ public class HostelController:ControllerBase
     {
         command.HostelId = id;
         var result=await _mediator.Send(command);
+        if (result == null)
+        {
+            return NotFound();
+        }
         return Ok(result);
     }
     [HttpGet]

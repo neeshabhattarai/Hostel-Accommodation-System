@@ -4,7 +4,7 @@ using MediatR;
 
 namespace Hostel_Accomodation_Sytem.Application.Hostel.Command.UpdateHostel;
 
-public class UpdateHostelCommand:IRequest<ReadHostelDTO>
+public class UpdateHostelCommand:IRequest<ReadHostelDTO?>
 {
     [JsonIgnore]
     public string HostelId { get; set; }

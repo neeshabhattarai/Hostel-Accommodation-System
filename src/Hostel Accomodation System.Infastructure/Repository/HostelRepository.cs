@@ -51,9 +51,13 @@ public class HostelRepository:IHostel
        return hostel;
     }
 
-    public async Task<Hostel> UpdateHostel(Hostel hostel)
+    public async Task<Hostel?> UpdateHostel(Hostel hostel)
     {
-        var hostelData=await _context.Hostels.FirstOrDefaultAsync(x => x.HostelId == hostel.HostelId);
+        var hostelData=await GetHostelById(hostel.HostelId);
+        if (hostelData == null)
+        {
+            return null;
+        }
         hostelData.Name = hostel.Name;
         hostelData.PhoneNumber = hostel.PhoneNumber;
         hostelData.Address = hostel.Address;
