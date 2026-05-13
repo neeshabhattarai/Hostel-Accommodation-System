@@ -1,0 +1,66 @@
+using System.Security.Claims;
+using Hostel_Accomodation_System.Domain.Entities;
+using Hostel_Accomodation_Sytem.Application.Booking.Command.CreateBooking;
+using Hostel_Accomodation_Sytem.Application.Booking.Command.DeleteBooking;
+using Hostel_Accomodation_Sytem.Application.Booking.Command.UpdateBooking;
+using Hostel_Accomodation_Sytem.Application.Booking.Queries.GetAllBooking;
+using Hostel_Accomodation_Sytem.Application.Booking.Queries.GetBookingById;
+using MediatR;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Mvc;
+
+namespace Hostel_Accomodation_System.Controller;
+[ApiController]
+[Route("[action]")]
+[Authorize]
+public class BookingController(IMediator mediator,UserManager<User> userManager):ControllerBase
+{
+    [HttpGet]
+    public async Task<IActionResult> GetAllBooking([FromQuery]GetAllBookingCommand command)
+    {
+       var result=await mediator.Send(command);
+       return Ok(result);
+    }
+
+    [HttpGet("{id}")]
+    public async Task<IActionResult> GetBookingById([FromRoute] string id)
+    {
+      var result=await  mediator.Send(new GetBookingByIdCommand(id));
+      if (result == null)
+      {
+          return NotFound();
+      }
+      return Ok(result);
+    }
+    [HttpDelete("{id}")]
+    public async Task<IActionResult> DeleteBooking([FromRoute] string id)
+    {
+        var result=await  mediator.Send(new DeleteBookingCommand(id));
+        if (result==false)
+        {
+            return NotFound();
+        }
+        return NoContent();
+    }
+    [HttpPatch("{id}")]
+    public async Task<IActionResult> GetBookingById([FromRoute] string id,[FromBody] UpdateBookingCommand command)
+    {
+        command.BookingId = id;
+        var result=await  mediator.Send(command);
+        if (result == null)
+        {
+            return NotFound();
+        }
+        return Ok(result);
+    }
+
+    [HttpPost]
+    public async Task<IActionResult> CreateBooking([FromBody] CreateBookingCommand command)
+    {
+        command.CustomerId=User.Claims.FirstOrDefault(c=>c.Type==ClaimTypes.NameIdentifier)?.Value;
+        var result = await mediator.Send(command);
+        return CreatedAtAction(null,new{Id=result},command);
+    }
+    
+}

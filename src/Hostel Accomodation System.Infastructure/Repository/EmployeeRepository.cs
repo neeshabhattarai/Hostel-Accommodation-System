@@ -53,6 +53,12 @@ public class EmployeeRepository(HostelDb context):IEmployee
 
     public async Task<Employee> UpdateEmployee(Employee employee)
     { 
+        var employeeInDb=await GetEmployeeById(employee.Id);
+        employeeInDb.HostelId = employee.HostelId;
+        employeeInDb.FirstName = employee.FirstName;
+        employeeInDb.LastName = employee.LastName;
+        employeeInDb.PhoneNumber = employee.PhoneNumber;
+        employeeInDb.UserName = employee.UserName;
         context.Employees.Update(employee);
        await context.SaveChangesAsync();
        return employee;

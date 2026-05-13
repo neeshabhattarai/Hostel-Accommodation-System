@@ -8,7 +8,7 @@ public class Booking
     public DateTime BookingDate { get; set; }
     public DateTime CheckInDate { get; set; }
     public DateTime CheckOutDate { get; set; }
-    public ICollection<Room> Rooms { get; set; } = new List<Room>();
+    public ICollection<Room> Rooms { get; set; }
     public Transaction Transaction { get; set; }
     public Payments Payments { get; set; }
     public string PaymentId { get; set; }
