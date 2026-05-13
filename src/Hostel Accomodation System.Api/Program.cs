@@ -57,6 +57,7 @@ builder.Services.AddAuthentication(opt =>
 });
 builder.Services.AddScoped<IGenerateToken,GenerateToken>();
 builder.Services.AddAuthorization();
+builder.Services.AddSingleton<GlobalMiddlewareHanlder>();
 builder.Host.UseSerilog((context, configuration) =>
 {
 configuration.ReadFrom.Configuration(context.Configuration);

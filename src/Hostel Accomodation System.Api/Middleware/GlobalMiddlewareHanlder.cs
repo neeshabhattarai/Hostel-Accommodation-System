@@ -12,7 +12,7 @@ public class GlobalMiddlewareHanlder:IMiddleware
         {
             context.Response.ContentType = "application/json";
             context.Response.StatusCode = 500;
-            await context.Response.WriteAsync(e.Message);
+            await context.Response.WriteAsync(e.InnerException.Message??e.Message);
         }
     }
 }

@@ -27,5 +27,6 @@ public static class ServiceCollectionExtensions
         services.AddScoped<IRoom, RoomRepository>();
         services.AddScoped<IToken,TokenRepository>();
         services.AddScoped<IEmployee, EmployeeRepository>();
+        services.AddScoped<IBooking,BookingRepository>();
     }
 }
