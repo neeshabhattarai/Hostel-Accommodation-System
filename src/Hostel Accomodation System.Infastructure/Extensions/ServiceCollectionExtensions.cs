@@ -28,5 +28,8 @@ public static class ServiceCollectionExtensions
         services.AddScoped<IToken,TokenRepository>();
         services.AddScoped<IEmployee, EmployeeRepository>();
         services.AddScoped<IBooking,BookingRepository>();
+        services.AddScoped<IPayment, PaymentRepository>();
+        services.AddScoped<ITransaction, TransactionRepository>();
+        services.AddScoped<ICustomer,CustomerRepository>();
     }
 }

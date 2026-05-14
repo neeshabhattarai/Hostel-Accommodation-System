@@ -1,6 +1,7 @@
 using Hostel_Accomodation_System.Domain.Constant;
 using Hostel_Accomodation_System.Domain.Entities;
 using Hostel_Accomodation_Sytem.Application.Booking.Mapper;
+using Hostel_Accomodation_Sytem.Application.Customer.DTO;
 using Hostel_Accomodation_Sytem.Application.Hostel.DTO;
 
 namespace Hostel_Accomodation_Sytem.Application.Room.Mapper;
@@ -13,6 +14,6 @@ public class ReadRoomDTO
     public string HostelName { get; set; }
     public string HostelId { get; set; }
     public int Room_Price { get; set; }
-    public ICollection<Customer> Customers { get; set; } 
-    public ICollection<ReadBookingDTO> Bookings { get; set; } 
+    public List<ReadCustomerDTO> Customers { get; set; } 
+    public List<ReadBookingDTO> Bookings { get; set; } 
 }

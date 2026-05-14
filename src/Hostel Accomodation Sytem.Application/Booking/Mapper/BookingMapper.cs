@@ -10,6 +10,6 @@ public class BookingMapper:Profile
     {
         CreateMap<CreateBookingCommand, Hostel_Accomodation_System.Domain.Entities.Booking>();
         CreateMap<UpdateBookingCommand, Hostel_Accomodation_System.Domain.Entities.Booking>();
-        CreateMap<Hostel_Accomodation_System.Domain.Entities.Booking, ReadBookingDTO>();
+        CreateMap<Hostel_Accomodation_System.Domain.Entities.Booking, ReadBookingDTO>().ForMember(c=>c.CustomerName,r=>r.MapFrom(o=>o.Customer.Email));
     }
 }

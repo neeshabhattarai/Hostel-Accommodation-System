@@ -9,7 +9,7 @@ namespace Hostel_Accomodation_System.Infastructure.Repository;
 
 public class CustomerRepository(HostelDb context):ICustomer
 {
-    public async Task<(List<Customer> customers, int count)> Customer(int pageNumber, int pageSize, string? search, string? sortBy, string direction)
+    public async Task<(List<Customer> customers, int count)> GetAllCustomer(int pageNumber, int pageSize, string? search, string? sortBy, string direction)
     {
         IQueryable<Customer> customers = context.Customers.Include(x => x.Rooms)
             .Include(x => x.Transactions)

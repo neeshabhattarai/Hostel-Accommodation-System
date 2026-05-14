@@ -4,7 +4,7 @@ namespace Hostel_Accomodation_System.Domain.Repository;
 
 public interface ICustomer
 {
-    Task<(List<Customer> customers, int count)> Customer(int pageNumber, int pageSize, string? search,
+    Task<(List<Customer> customers, int count)> GetAllCustomer(int pageNumber, int pageSize, string? search,
         string? sortBy, string direction);
     Task<Customer?> GetCustomerById(string id);
     Task<string> AddCustomer(Customer customer);

@@ -20,13 +20,6 @@
     </ItemGroup>
 
     <ItemGroup>
-      <Folder Include="Customer\Command\CreateCustomer\" />
-      <Folder Include="Customer\Command\DeleteCustomer\" />
-      <Folder Include="Customer\Command\UpdateCustomer\" />
-      <Folder Include="Customer\DTO\" />
-      <Folder Include="Customer\Mapper\" />
-      <Folder Include="Customer\Queries\GetAllCustomer\" />
-      <Folder Include="Customer\Queries\GetCustomerById\" />
       <Folder Include="Room\DTO\" />
     </ItemGroup>
 

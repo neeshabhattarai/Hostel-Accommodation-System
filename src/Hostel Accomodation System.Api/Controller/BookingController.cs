@@ -44,7 +44,7 @@ public class BookingController(IMediator mediator,UserManager<User> userManager)
         return NoContent();
     }
     [HttpPatch("{id}")]
-    public async Task<IActionResult> GetBookingById([FromRoute] string id,[FromBody] UpdateBookingCommand command)
+    public async Task<IActionResult> UpdateBookingById([FromRoute] string id,[FromBody] UpdateBookingCommand command)
     {
         command.BookingId = id;
         var result=await  mediator.Send(command);
@@ -58,7 +58,12 @@ public class BookingController(IMediator mediator,UserManager<User> userManager)
     [HttpPost]
     public async Task<IActionResult> CreateBooking([FromBody] CreateBookingCommand command)
     {
-        command.CustomerId=User.Claims.FirstOrDefault(c=>c.Type==ClaimTypes.NameIdentifier)?.Value;
+        var customer= await userManager.FindByEmailAsync(command.CustomerEmail);
+        if (customer == null)
+        {
+            return BadRequest();
+        }
+        command.CustomerId = customer.Id;
         var result = await mediator.Send(command);
         return CreatedAtAction(null,new{Id=result},command);
     }

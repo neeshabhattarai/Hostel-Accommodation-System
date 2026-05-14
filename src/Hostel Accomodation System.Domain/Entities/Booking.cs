@@ -11,5 +11,5 @@ public class Booking
     public ICollection<Room> Rooms { get; set; }
     public Transaction Transaction { get; set; }
     public Payments Payments { get; set; }
-    public string PaymentId { get; set; }
+    
 }
