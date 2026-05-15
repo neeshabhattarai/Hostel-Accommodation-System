@@ -11,7 +11,8 @@ public class TransactionRepository(HostelDb context):ITransaction
 {
     public (List<Transaction>, int count) GetAllTransaction(string? search, int pageNumber, int pageSize, string? orderBy, string direction)
     {
-        IQueryable<Transaction> transactions = context.Transactions.Include(x => x.Booking).Include(x => x.Customer)
+        IQueryable<Transaction> transactions = context.Transactions.
+            Include(x => x.Booking)
             .Include(x => x.Employees).Include(y => y.Payment)
             .Where(x=>x.Remarks==search || search==null || x.TransactionId==search);
         var OrderTitle=new Dictionary<string, Expression<Func<Transaction, object>>>

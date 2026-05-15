@@ -8,5 +8,5 @@ public interface IBooking
     Task<Booking?> GetBookingById(string id);
     Task<string> AddBooking(Booking booking);
     Task<Booking?> UpdateBooking(Booking booking);
-    Task DeleteBooking(Booking booking);
+    void DeleteBooking(Booking booking);
 }

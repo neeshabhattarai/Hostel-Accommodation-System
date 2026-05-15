@@ -1,5 +1,6 @@
 using Hostel_Accomodation_System.Domain.Entities;
 using Hostel_Accomodation_System.Domain.Repository;
+using Hostel_Accomodation_System.Infastructure;
 using Hostel_Accomodation_System.Infastructure.Persistency;
 using Hostel_Accomodation_System.Infastructure.Repository;
 using Hostel_Accomodation_Sytem.Application.Service;
@@ -31,5 +32,6 @@ public static class ServiceCollectionExtensions
         services.AddScoped<IPayment, PaymentRepository>();
         services.AddScoped<ITransaction, TransactionRepository>();
         services.AddScoped<ICustomer,CustomerRepository>();
+        services.AddScoped<IUnitofWork, UnitofWork>();
     }
 }

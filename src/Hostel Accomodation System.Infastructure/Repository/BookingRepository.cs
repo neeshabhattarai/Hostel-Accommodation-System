@@ -21,7 +21,7 @@ public class BookingRepository(HostelDb context):IBooking
           {nameof(Booking.CheckInDate),x=>x.CheckInDate},
           {nameof(Booking.CheckOutDate),x=>x.CheckOutDate},
       };
-      var orderby = String.IsNullOrEmpty(orderBy) || orderTitle.ContainsKey(orderBy) ? "BookingDate" : orderBy;
+      var orderby = String.IsNullOrEmpty(orderBy) || !orderTitle.ContainsKey(orderBy) ? "BookingDate" : orderBy;
       bookings=SortDirection.Desc.ToLower()==direction?bookings.OrderByDescending(orderTitle[orderby]) : bookings.OrderBy(orderTitle[orderby]);
       bookings = bookings.Skip((pageNumber - 1) * pageSize).Take(pageSize);
       return (bookings.ToList(), bookings.Count());
@@ -43,7 +43,7 @@ public class BookingRepository(HostelDb context):IBooking
     public async Task<string> AddBooking(Booking booking)
     {
       await  context.Bookings.AddAsync(booking);
-      await context.SaveChangesAsync();
+      
       return booking.BookingId;
     }
 
@@ -58,13 +58,12 @@ public class BookingRepository(HostelDb context):IBooking
         result.CheckOutDate = booking.CheckOutDate;
         result.BookingDate = booking.BookingDate;
         context.Bookings.Update(result);
-        await context.SaveChangesAsync();
+        
         return result;
     }
 
-    public Task DeleteBooking(Booking booking)
+    public void DeleteBooking(Booking booking)
     {
         context.Bookings.Remove(booking);
-        return context.SaveChangesAsync();
     }
 }

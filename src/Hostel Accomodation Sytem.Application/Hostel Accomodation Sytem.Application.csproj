@@ -9,6 +9,7 @@
 
     <ItemGroup>
       <ProjectReference Include="..\Hostel Accomodation System.Domain\Hostel Accomodation System.Domain.csproj" />
+      <ProjectReference Include="..\Hostel Accomodation System.Infastructure\Hostel Accomodation System.Infastructure.csproj" />
     </ItemGroup>
 
     <ItemGroup>

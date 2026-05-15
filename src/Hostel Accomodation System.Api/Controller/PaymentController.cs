@@ -14,6 +14,22 @@ namespace Hostel_Accomodation_System.Controller;
 [Authorize]
 public class PaymentController(IMediator mediator,UserManager<User> userManager):ControllerBase
 {
+    
+    [HttpGet]
+    [ProducesResponseType(StatusCodes.Status200OK)]
+    public async Task<IActionResult> GetAllPayments([FromQuery] GetAllPaymentCommand command)
+    {
+        var result = await mediator.Send(command);
+        return Ok(result);
+    }
+    
+    [HttpGet("{id}")]
+    [ProducesResponseType(StatusCodes.Status200OK)]
+    public async Task<IActionResult> GetPaymentById([FromRoute] string id)
+    {
+        var result= await mediator.Send(new GetPaymentByIdCommand(id));
+        return Ok(result);
+    }
     [HttpPost]
     public async Task<IActionResult> CreatePayment([FromBody] CreatePaymentCommand command)
     {
@@ -27,13 +43,6 @@ public class PaymentController(IMediator mediator,UserManager<User> userManager)
         return CreatedAtAction(null, new { id }, command);
     }
 
-    [HttpGet("{id}")]
-    [ProducesResponseType(StatusCodes.Status200OK)]
-    public async Task<IActionResult> GetPaymentById([FromRoute] string id)
-    {
-        var result= await mediator.Send(new GetPaymentByIdCommand(id));
-        return Ok(result);
-    }
     [HttpDelete("{id}")]
     [ProducesResponseType(StatusCodes.Status204NoContent)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
@@ -46,13 +55,6 @@ public class PaymentController(IMediator mediator,UserManager<User> userManager)
         }
     
         return NoContent();
-    }
-    [HttpGet]
-    [ProducesResponseType(StatusCodes.Status200OK)]
-    public async Task<IActionResult> GetAllPayments([FromQuery] GetAllPaymentCommand command)
-    {
-        var result = await mediator.Send(command);
-        return Ok(result);
     }
     
 }
