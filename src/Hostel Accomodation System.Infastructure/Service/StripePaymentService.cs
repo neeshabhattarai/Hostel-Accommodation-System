@@ -5,16 +5,20 @@ namespace Hostel_Accomodation_Sytem.Application.Service;
 
 public class StripePaymentService:IStripePayment
 {
-    public async Task<string> CreatePaymentIntent(decimal amount)
+    public async Task<string> CreatePaymentIntent(decimal amount,string bookingId)
     {
         var paymentIntent = new PaymentIntentCreateOptions
         {
-            Amount = (long)amount * 100,
+            Amount = (long)(amount * 100),
             Currency = "usd",
-            PaymentMethodTypes = new() { "card" }
+            PaymentMethodTypes = new() { "card" },
+            Metadata =  new Dictionary<string, string>
+            {
+                { "BookingId", bookingId }
+            }
         };
         var paymentService = new PaymentIntentService();
        var details=await paymentService.CreateAsync(paymentIntent);
-       return details.Id;
+       return details.ClientSecret;
     }
 }

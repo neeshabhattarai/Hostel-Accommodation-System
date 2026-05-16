@@ -1,3 +1,5 @@
+using Hostel_Accomodation_System.Domain.Constant;
+
 namespace Hostel_Accomodation_System.Domain.Entities;
 
 public class Booking
@@ -14,5 +16,9 @@ public class Booking
     public int RoomPrice { get; set; }
     public int NoOfNights { get; set; }
     public Payments Payments { get; set; }
+    public BookingStatus BookingStatus { get; set; }
+    public PaymentStatus PaymentStatus { get; set; }
+    
+    
     
 }

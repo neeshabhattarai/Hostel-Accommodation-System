@@ -1,4 +1,5 @@
 using System.ComponentModel.DataAnnotations;
+using Hostel_Accomodation_System.Domain.Constant;
 
 namespace Hostel_Accomodation_System.Domain.Entities;
 
@@ -10,7 +11,10 @@ public class Payments
     public string CustomerId { get; set; }
     public Booking Booking { get; set; }
     public string BookingId { get; set; }
-    
+    public string StripePaymentIntentId { get; set; }
+
+    public PaymentStatus PaymentStatus { get; set; }
+
     public Transaction Transaction { get; set; }
     
 }

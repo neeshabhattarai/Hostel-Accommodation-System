@@ -13,12 +13,12 @@ public class PaymentRepository(HostelDb context):IPayment
     {
        IQueryable<Payments> payments= context.Payments.Include(x => x.Transaction).
            Include(x => x.Booking).Where(x =>
-             search == null || x.Room_Price == int.Parse(search) || x.NoofNights == int.Parse(search));
+             search == null );
        var orderTitle=new Dictionary<string,Expression<Func<Payments, object>>>
        {
-           {nameof(Payments.Room_Price),p => p.Room_Price},
+           
            {nameof(Payments.PaymentId),p => p.PaymentId},
-           {nameof(Payments.NoofNights),p => p.NoofNights},
+           
        };
        var sortBy = orderBy == null ? "PaymentId" : orderBy;
        if (orderBy!=null&&!orderTitle.ContainsKey(orderBy))
@@ -29,6 +29,14 @@ public class PaymentRepository(HostelDb context):IPayment
        payments=direction==SortDirection.Desc.ToLower()?payments.OrderByDescending(orderTitle[sortBy]):payments.OrderBy(orderTitle[sortBy]);
        Console.Write(payments.ToList());
        return (payments.ToList(), payments.Count());
+    }
+
+    
+
+    public async Task<Payments?> GetPaymentByBookingId(string bookingId)
+    {
+       var payment=await context.Payments.FirstOrDefaultAsync(p => p.BookingId == bookingId);
+       return payment;
     }
 
     public async Task<Payments?> GetPaymentById(string id)
