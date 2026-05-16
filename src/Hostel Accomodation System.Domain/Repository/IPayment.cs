@@ -8,5 +8,5 @@ public interface IPayment
         string direction);
     Task<Payments?> GetPaymentById(string id);
     Task<string> AddPayment(Payments payments);
-    Task DeletePayment(Payments payments);
+    void DeletePayment(Payments payments);
 }

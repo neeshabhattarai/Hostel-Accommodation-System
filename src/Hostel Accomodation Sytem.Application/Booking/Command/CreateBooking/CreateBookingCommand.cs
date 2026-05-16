@@ -13,4 +13,8 @@ public class CreateBookingCommand:IRequest<string>
     public DateTime CheckOutDate { get; set; }
     public int RoomId { get; set; }
     public string PaymentId { get; set; }
+    public int TotalPayments { get; set; }
+    public int RoomPrice { get; set; }
+    public int NoOfNights { get; set; }
+    public string Remarks { get; set; }
 }

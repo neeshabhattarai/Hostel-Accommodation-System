@@ -46,7 +46,6 @@ public class EmployeeRepository(HostelDb context):IEmployee
     public async Task<string> CreateEmployee(Employee employee)
     {
       await context.Employees.AddAsync(employee);
-      await context.SaveChangesAsync();
       return employee.Id;
       
     }
@@ -60,14 +59,11 @@ public class EmployeeRepository(HostelDb context):IEmployee
         employeeInDb.PhoneNumber = employee.PhoneNumber;
         employeeInDb.UserName = employee.UserName;
         context.Employees.Update(employee);
-       await context.SaveChangesAsync();
        return employee;
     }
 
-    public async Task DeleteEmployee(Employee employee)
+    public void DeleteEmployee(Employee employee)
     {
         context.Employees.Remove(employee);
-        await context.SaveChangesAsync();
-        return;
     }
 }

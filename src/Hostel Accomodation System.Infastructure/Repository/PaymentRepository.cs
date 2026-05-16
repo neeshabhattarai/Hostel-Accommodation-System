@@ -42,13 +42,13 @@ public class PaymentRepository(HostelDb context):IPayment
     public async Task<string> AddPayment(Payments transaction)
     {
         await context.Payments.AddAsync(transaction);
-        await context.SaveChangesAsync();
+        
         return transaction.PaymentId;
     }
 
-    public async Task DeletePayment(Payments payments)
+    public void DeletePayment(Payments payments)
     {
          context.Payments.Remove(payments);
-         await context.SaveChangesAsync();
+        
     }
 }

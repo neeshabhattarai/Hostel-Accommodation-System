@@ -9,13 +9,13 @@ public class DeleteBookingHandler(IUnitofWork unitOfWork,IMapper mapper):IReques
 {
     public async Task<bool> Handle(DeleteBookingCommand request, CancellationToken cancellationToken)
     {
-        var bookingResult= await unitOfWork.booking.GetBookingById(request.BookingId);
+        var bookingResult= await unitOfWork.Booking.GetBookingById(request.BookingId);
         if (bookingResult == null)
         {
             return false;
         }
-         unitOfWork.booking.DeleteBooking(bookingResult);
-         await unitOfWork.SaveChangesAsync();
+         unitOfWork.Booking.DeleteBooking(bookingResult);
+         await unitOfWork.SaveChangesAsync(CancellationToken.None);
         return true;
     }
 }

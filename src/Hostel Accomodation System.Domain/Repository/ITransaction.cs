@@ -8,5 +8,5 @@ public interface ITransaction
         string direction);
     Task<Transaction?> GetTransactionById(string id);
     Task<string> AddTransaction(Transaction transaction);
-    Task DeleteTransaction(Transaction transaction);
+    void DeleteTransaction(Transaction transaction);
 }

@@ -47,7 +47,6 @@ public class HostelRepository:IHostel
     public async Task<Hostel> AddHostel(Hostel hostel)
     {
        await _context.Hostels.AddAsync(hostel);
-       await _context.SaveChangesAsync();
        return hostel;
     }
 
@@ -62,14 +61,11 @@ public class HostelRepository:IHostel
         hostelData.PhoneNumber = hostel.PhoneNumber;
         hostelData.Address = hostel.Address;
         _context.Hostels.Update(hostelData);
-        await _context.SaveChangesAsync();
         return hostel;
     }
 
-    public async Task DeleteHostel(Hostel hostel)
+    public void DeleteHostel(Hostel hostel)
     { 
         _context.Hostels.Remove(hostel);
-        await _context.SaveChangesAsync();
-        return; 
     }
 }

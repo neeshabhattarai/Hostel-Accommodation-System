@@ -9,5 +9,5 @@ public interface IEmployee
     Task<Employee?> GetEmployeeById(string id);
     Task<string> CreateEmployee(Employee employee);
     Task<Employee> UpdateEmployee(Employee employee);
-    Task DeleteEmployee(Employee employee);
+    void DeleteEmployee(Employee employee);
 }

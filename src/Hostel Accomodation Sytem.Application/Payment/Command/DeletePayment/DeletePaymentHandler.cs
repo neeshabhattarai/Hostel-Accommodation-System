@@ -1,19 +1,21 @@
 using Hostel_Accomodation_System.Domain.Repository;
+using Hostel_Accomodation_System.Infastructure;
 using MediatR;
 
 namespace Hostel_Accomodation_Sytem.Application.Payment.Command.DeletePayment;
 
-public class DeletePaymentHandler(IPayment payment):IRequestHandler<DeletePaymentCommand,bool>
+public class DeletePaymentHandler(IUnitofWork unitofWork):IRequestHandler<DeletePaymentCommand,bool>
 {
     public async Task<bool> Handle(DeletePaymentCommand request, CancellationToken cancellationToken)
     {
-       var payments=await payment.GetPaymentById(request.PaymentId);
+       var payments=await unitofWork.Payment.GetPaymentById(request.PaymentId);
        if (payments == null)
        {
            return false;
        }
 
-       await payment.DeletePayment(payments);
+        unitofWork.Payment.DeletePayment(payments);
+        await unitofWork.SaveChangesAsync(CancellationToken.None);
        return true;
     }
 }

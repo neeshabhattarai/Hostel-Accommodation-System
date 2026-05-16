@@ -1,18 +1,20 @@
 using Hostel_Accomodation_System.Domain.Repository;
+using Hostel_Accomodation_System.Infastructure;
 using MediatR;
 
 namespace Hostel_Accomodation_Sytem.Application.Room.Command.DeleteRoom;
 
-public class DeleteRoomHandler(IRoom room):IRequestHandler<DeleteRoomCommand,bool>
+public class DeleteRoomHandler(IUnitofWork unitofWork):IRequestHandler<DeleteRoomCommand,bool>
 {
     public async Task<bool> Handle(DeleteRoomCommand request, CancellationToken cancellationToken)
     {
-        var result =await room.GetRoomById(request.Id);
+        var result =await unitofWork.Room.GetRoomById(request.Id);
         if (result == null)
         {
             return false;
         }
-       await room.DeleteRoom(result);
+        unitofWork.Room.DeleteRoom(result);
+       await unitofWork.SaveChangesAsync(CancellationToken.None);
         return true;
     }
 }

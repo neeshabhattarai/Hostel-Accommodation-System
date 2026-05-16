@@ -52,7 +52,7 @@ public class RoomRepository:IRoom
     public async Task<Room> AddRoom(Room room)
     {
         await _context.Rooms.AddAsync(room);
-        await _context.SaveChangesAsync();
+        
         return room;
     }
 
@@ -67,13 +67,13 @@ public class RoomRepository:IRoom
      rooms.Room_Status = room.Room_Status;
      rooms.Room_Price = room.Room_Price;
      _context.Rooms.Update(rooms);
-     await _context.SaveChangesAsync();
+     
      return room;
     }
 
-    public async Task DeleteRoom(Room room)
+    public void  DeleteRoom(Room room)
     {
         _context.Rooms.Remove(room);
-        await _context.SaveChangesAsync();
+       
     }
 }

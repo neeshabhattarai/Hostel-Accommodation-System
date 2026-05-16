@@ -11,12 +11,12 @@ public class UpdateBookingHandler(IUnitofWork unitOfWork,IMapper mapper):IReques
     public async Task<ReadBookingDTO?> Handle(UpdateBookingCommand request, CancellationToken cancellationToken)
     {
         var bookingResult=mapper.Map<Hostel_Accomodation_System.Domain.Entities.Booking>(request);
-        var result=await unitOfWork.booking.UpdateBooking(bookingResult);
-        await unitOfWork.SaveChangesAsync();
+        var result=await unitOfWork.Booking.UpdateBooking(bookingResult);
         if (result == null)
         {
             return null;
         }
+        await unitOfWork.SaveChangesAsync(cancellationToken);
         return  mapper.Map<ReadBookingDTO>(result);
     }
 }

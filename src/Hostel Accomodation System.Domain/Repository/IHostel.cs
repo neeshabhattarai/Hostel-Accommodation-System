@@ -8,5 +8,5 @@ public interface IHostel
     Task<Hostel> GetHostelById(string id);
     Task<Hostel> AddHostel(Hostel hostel);
     Task<Hostel?> UpdateHostel(Hostel hostel);
-    Task DeleteHostel(Hostel hostel);
+    void DeleteHostel(Hostel hostel);
 }

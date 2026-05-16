@@ -35,14 +35,14 @@ public class TransactionRepository(HostelDb context):ITransaction
     public async Task<string> AddTransaction(Transaction transaction)
     {
         await context.Transactions.AddAsync(transaction);
-        await context.SaveChangesAsync();
+        
         return transaction.TransactionId;
     }
 
 
-    public async Task DeleteTransaction(Transaction transaction)
+    public void DeleteTransaction(Transaction transaction)
     {
         context.Transactions.Remove(transaction);
-        await context.SaveChangesAsync();
+        
     }
 }

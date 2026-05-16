@@ -1,13 +1,14 @@
 using AutoMapper;
 using Hostel_Accomodation_System.Domain.Constant;
 using Hostel_Accomodation_System.Domain.Repository;
+using Hostel_Accomodation_System.Infastructure;
 using Hostel_Accomodation_Sytem.Application.Hostel.DTO;
 using Hostel_Accomodation_Sytem.Application.Room.Mapper;
 using MediatR;
 
 namespace Hostel_Accomodation_Sytem.Application.Room.Command.CreateRoom;
 
-public class CreateRoomHandler(IRoom roomRepo,IMapper mapper):IRequestHandler<CreateRoomCommand,ReadRoomDTO>
+public class CreateRoomHandler(IUnitofWork unitofWork,IMapper mapper):IRequestHandler<CreateRoomCommand,ReadRoomDTO>
 {
     public async Task<ReadRoomDTO> Handle(CreateRoomCommand request, CancellationToken cancellationToken)
     {
@@ -15,7 +16,8 @@ public class CreateRoomHandler(IRoom roomRepo,IMapper mapper):IRequestHandler<Cr
         request.Room_Status = null;
        var mapping= mapper.Map<Hostel_Accomodation_System.Domain.Entities.Room>(request);
        mapping.Room_Status = status;
-       var result=await roomRepo.AddRoom(mapping);
+       var result=await unitofWork.Room.AddRoom(mapping);
+       await unitofWork.SaveChangesAsync(CancellationToken.None);
        return(mapper.Map<ReadRoomDTO>(result));
     }
 }

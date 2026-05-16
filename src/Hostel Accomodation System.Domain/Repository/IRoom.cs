@@ -8,6 +8,6 @@ public interface IRoom
     Task<Room?> GetRoomById(int id);
     Task<Room> AddRoom(Room room);
     Task<Room?> UpdateRoom(Room room);
-    Task DeleteRoom(Room room);
+    void DeleteRoom(Room room);
     
 }

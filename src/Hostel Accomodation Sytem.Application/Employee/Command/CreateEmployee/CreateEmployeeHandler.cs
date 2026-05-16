@@ -1,10 +1,11 @@
 using AutoMapper;
 using Hostel_Accomodation_System.Domain.Repository;
+using Hostel_Accomodation_System.Infastructure;
 using MediatR;
 
 namespace Hostel_Accomodation_Sytem.Application.Employee.Command.CreateEmployee;
 
-public class CreateEmployeeHandler(IEmployee employeeRepo,IMapper mapper):IRequestHandler<CreateEmployeeCommand,string>
+public class CreateEmployeeHandler(IUnitofWork unitofWork,IMapper mapper):IRequestHandler<CreateEmployeeCommand,string>
 {
     public async Task<string> Handle(CreateEmployeeCommand request, CancellationToken cancellationToken)
     {
@@ -20,7 +21,8 @@ public class CreateEmployeeHandler(IEmployee employeeRepo,IMapper mapper):IReque
             Address = user.Address,
             PhoneNumber = user.PhoneNumber,
         };
-      var response=await  employeeRepo.CreateEmployee(employee);
+      var response=await  unitofWork.Employee.CreateEmployee(employee);
+      await unitofWork.SaveChangesAsync(CancellationToken.None);
       return response;
     }
 }

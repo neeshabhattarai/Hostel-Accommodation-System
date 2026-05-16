@@ -32,6 +32,6 @@ public static class ServiceCollectionExtensions
         services.AddScoped<IPayment, PaymentRepository>();
         services.AddScoped<ITransaction, TransactionRepository>();
         services.AddScoped<ICustomer,CustomerRepository>();
-        services.AddScoped<IUnitofWork, UnitofWork>();
+        services.AddScoped<IUnitofWork, UnitOfWork>();
     }
 }
