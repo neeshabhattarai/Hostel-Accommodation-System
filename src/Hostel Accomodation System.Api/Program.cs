@@ -20,6 +20,13 @@ builder.Services.Configure<SMTPUser>(builder.Configuration.GetSection("SMTP"));
 builder.Services.AddHttpContextAccessor();
 builder.Services.Configure<StripeKey>(builder.Configuration.GetSection("Stripe"));
 builder.Services.AddScoped<StripeService>();
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("policy",opt =>
+    {
+        opt.WithOrigins("http://localhost:4200").AllowAnyMethod().AllowAnyHeader().AllowCredentials();
+    });
+});
 builder.Services.AddSwaggerGen(options =>
 {
     options.AddSecurityDefinition("Bearer",new OpenApiSecurityScheme
