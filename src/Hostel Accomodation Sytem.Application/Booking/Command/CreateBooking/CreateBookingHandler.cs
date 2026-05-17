@@ -15,7 +15,7 @@ public class CreateBookingHandler(IMapper mapper,IUnitofWork unitOfWork,IStripeP
         var roomDetails=await unitOfWork.Room.GetRoomById(request.RoomId);
         if (roomDetails == null)
         {
-            return null;
+            throw new Exception("Room Not Found");
         }
         
         
@@ -34,7 +34,7 @@ public class CreateBookingHandler(IMapper mapper,IUnitofWork unitOfWork,IStripeP
                 BookingDate = request.BookingDate,
                 BookingStatus = BookingStatus.Pending,
             };
-             roomDetails.Bookings.Add(Booking);
+            
            await unitOfWork.Booking.AddBooking(Booking);
            await unitOfWork.SaveChangesAsync(cancellationToken);
            var payment = new Payments
@@ -47,17 +47,17 @@ public class CreateBookingHandler(IMapper mapper,IUnitofWork unitOfWork,IStripeP
            };
           await unitOfWork.Payment.AddPayment(payment);
           await unitOfWork.SaveChangesAsync(cancellationToken);
-         var clientsecret=await _payment.CreatePaymentIntent(Booking.TotalPayments, Booking.BookingId);
+         // var clientsecret=await _payment.CreatePaymentIntent(Booking.TotalPayments, Booking.BookingId);
           await unitOfWork.SaveChangesAsync(cancellationToken);
+          roomDetails.Bookings.Add(Booking);
           await unitOfWork.CommitTransaction(cancellationToken);
-          return clientsecret;
-          
+          // return clientsecret;
+          return Booking.BookingId;
         }
         catch (Exception ex)
         {
             await unitOfWork.RollbackTransaction(cancellationToken);
             throw new Exception(ex.Message);
         }
-         ;
     }
 }

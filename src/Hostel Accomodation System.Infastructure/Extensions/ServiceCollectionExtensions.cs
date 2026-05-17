@@ -34,5 +34,6 @@ public static class ServiceCollectionExtensions
         services.AddScoped<ICustomer,CustomerRepository>();
         services.AddScoped<IUnitofWork, UnitOfWork>();
         services.AddScoped<IStripePayment, StripePaymentService>();
+        services.AddScoped<IImageService, ImageService>();
     }
 }

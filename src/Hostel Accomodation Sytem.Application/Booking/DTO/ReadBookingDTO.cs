@@ -1,3 +1,4 @@
+using Hostel_Accomodation_System.Domain.Constant;
 using Hostel_Accomodation_System.Domain.Entities;
 using Hostel_Accomodation_Sytem.Application.Customer.DTO;
 using Hostel_Accomodation_Sytem.Application.Room.Mapper;
@@ -16,4 +17,7 @@ public class ReadBookingDTO
     public List<ReadRoomDTO> Rooms { get; set; } 
     public ReadTransactionDTO Transaction { get; set; }
     public string PaymentId { get; set; }
+    public string BookingStatus { get; set; }
+    public string PaymentStatus { get; set; }
+    
 }
