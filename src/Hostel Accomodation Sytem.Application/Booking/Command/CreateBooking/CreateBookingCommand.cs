@@ -5,7 +5,6 @@ namespace Hostel_Accomodation_Sytem.Application.Booking.Command.CreateBooking;
 
 public class CreateBookingCommand:IRequest<string>
 {
-    public string CustomerEmail { get; set; }
     [JsonIgnore]
     public string? CustomerId { get; set; }
     public DateTime BookingDate { get; set; }

@@ -58,12 +58,12 @@ public class BookingController(IMediator mediator,UserManager<User> userManager)
     [HttpPost]
     public async Task<IActionResult> CreateBooking([FromBody] CreateBookingCommand command)
     {
-        var customer= await userManager.FindByEmailAsync(command.CustomerEmail);
-        if (customer == null)
+        var customerId = User.Claims.FirstOrDefault(c => c.Type == ClaimTypes.NameIdentifier)?.Value;
+        if (customerId == null)
         {
             return BadRequest();
         }
-        command.CustomerId = customer.Id;
+        command.CustomerId = customerId;
         var result = await mediator.Send(command);
         return CreatedAtAction(null,new{Id=result},command);
     }
