@@ -5,9 +5,9 @@ namespace Hostel_Accomodation_Sytem.Application.Hostel.Queries.GetAllHostel;
 
 public class GetAllHostelCommand:IRequest<PageResult<ReadHostelDTO>>
 {
-    public int _pageNumber{get;set;}
-    public int _pageSize{get;set;}
-    public string? _search{get;set;}
-    public string? _orderBy{get;set;}
-    public string? _direction{get;set;}
+    public int pageNumber{get;set;}
+    public int pageSize{get;set;}
+    public string? search{get;set;}
+    public string? orderBy{get;set;}
+    public string? direction{get;set;}
 }

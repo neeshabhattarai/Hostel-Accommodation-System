@@ -48,7 +48,11 @@ public class UserController:ControllerBase
        if (result.Succeeded)
        {
            await _userManager.SetTwoFactorEnabledAsync(addUser,true);
-           // await _userManager.ResetAuthenticatorKeyAsync(addUser);
+          var results= await AddRole(addUser.Email, user.Role);
+          if (results == null)
+          {
+              return BadRequest();
+          }
            return Ok("User created");
        }
        return BadRequest(result.Errors);
@@ -148,25 +152,23 @@ public class UserController:ControllerBase
        return Ok(new
            {
                accesstoken,
-               Expires = DateTime.UtcNow.AddMinutes(5)
+               Expires = DateTime.UtcNow.AddMinutes(30)
            }
        );
 
 
     }
 
-    [HttpPost]
-    [Authorize]
-    public async Task<IActionResult> AddRole([FromBody] UserRole user)
+    private async Task<string?> AddRole(string email,string roleTo)
     {
         string[] roleCollection = ["Helper".ToLower(), "Manager".ToLower(), "Student".ToLower(), "Admin".ToLower()];
-        var userWithEmail = await _userManager.FindByEmailAsync(user.Email);
+        var userWithEmail = await _userManager.FindByEmailAsync(email);
         if (userWithEmail == null)
         {
-            return BadRequest();
+            return null;
         }
 
-        if (!roleCollection.Contains(user.Role.ToLower()))
+        if (!roleCollection.Contains(roleTo.ToLower()))
         {
             throw new Exception("Requested role not found");
         }
@@ -179,19 +181,18 @@ public class UserController:ControllerBase
             }
         }
 
-        var identifiedRole = await _roleManager.GetRoleNameAsync(new IdentityRole(user.Role.ToLower()));
+        var identifiedRole = await _roleManager.GetRoleNameAsync(new IdentityRole(roleTo.ToLower()));
         if (identifiedRole == null)
         {
-            return BadRequest();
+            return null;
         }
 
         var result = await _userManager.AddToRoleAsync(userWithEmail, identifiedRole);
         if (result.Succeeded)
         {
-            return Ok("Role assigned successfully");
+            return "Role assigned successfully";
 
         }
-
-        return BadRequest(result.Errors);
+        throw new Exception(result.Errors.ToString());
     }
 }

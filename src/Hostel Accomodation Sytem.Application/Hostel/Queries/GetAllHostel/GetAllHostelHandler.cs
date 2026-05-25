@@ -10,9 +10,9 @@ public class GetAllHostelHandler(IHostel hostel,IMapper _mapper):IRequestHandler
 {
     public async Task<PageResult<ReadHostelDTO>> Handle(GetAllHostelCommand request, CancellationToken cancellationToken)
     {
-        var direction = SortDirection.Desc == request._direction ? "desc" : "asc";
-      var (result,total)=  hostel.GetAllHostels(request._search,request._pageNumber, request._pageSize,request._orderBy,direction);
+        var direction = SortDirection.Desc == request.direction ? "desc" : "asc";
+      var (result,total)=  hostel.GetAllHostels(request.search,request.pageNumber, request.pageSize,request.orderBy,direction);
       var response=_mapper.Map<List<ReadHostelDTO>>(result);
-      return new PageResult<ReadHostelDTO>(response,total,request._pageSize,request._pageNumber,request._orderBy,direction);
+      return new PageResult<ReadHostelDTO>(response,total,request.pageSize,request.pageNumber,request.orderBy,direction);
     }
 }

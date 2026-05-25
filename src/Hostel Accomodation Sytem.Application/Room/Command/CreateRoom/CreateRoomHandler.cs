@@ -13,13 +13,24 @@ public class CreateRoomHandler(IUnitofWork unitofWork,IMapper mapper,IImageServi
     public async Task<ReadRoomDTO> Handle(CreateRoomCommand request, CancellationToken cancellationToken)
     {
         var status=request.Room_Status=="closed"?Status.Closed:request.Room_Status=="open"?Status.Open:Status.Closed;
-        request.Room_Status = null;
        var mapping= mapper.Map<Hostel_Accomodation_System.Domain.Entities.Room>(request);
      var filePath= await imageService.UploadImage(request.Room_ImageFile.OpenReadStream(),Guid.NewGuid().ToString()+request.Room_ImageFile.FileName);
      mapping.Room_Image = filePath;
        mapping.Room_Status = status;
-       var result=await unitofWork.Room.AddRoom(mapping);
-       await unitofWork.SaveChangesAsync(CancellationToken.None);
+       var result = default(Hostel_Accomodation_System.Domain.Entities.Room);
+       try
+       {
+           await unitofWork.BeginTransaction(cancellationToken); 
+           result=await unitofWork.Room.AddRoom(mapping);
+           await unitofWork.SaveChangesAsync(cancellationToken);
+           await unitofWork.CommitTransaction(cancellationToken);
+
+       }
+       catch (Exception e)
+       {
+           await unitofWork.RollbackTransaction(cancellationToken);
+       }
+       
        return(mapper.Map<ReadRoomDTO>(result));
     }
 }

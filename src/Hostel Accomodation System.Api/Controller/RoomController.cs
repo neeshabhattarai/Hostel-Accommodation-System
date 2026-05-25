@@ -11,7 +11,7 @@ using Microsoft.AspNetCore.Mvc;
 namespace Hostel_Accomodation_System.Controller;
 [ApiController]
 [Route("api/[action]")]
-[Authorize]
+// [Authorize]
 public class RoomController(IMediator mediator):ControllerBase
 {
     [HttpGet]
@@ -37,8 +37,9 @@ public class RoomController(IMediator mediator):ControllerBase
 
     [HttpPost]
     [ProducesResponseType(StatusCodes.Status201Created)]
-    public async Task<ActionResult<ReadRoomDTO>> CreateRoom(CreateRoomCommand command)
+    public async Task<ActionResult<ReadRoomDTO>> CreateRoom([FromForm]CreateRoomCommand command)
     {
+      
         var result = await mediator.Send(command);
         return CreatedAtAction(null,new { id = result.Room_Id }, result);
     }
