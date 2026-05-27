@@ -14,6 +14,8 @@ public class ReadRoomDTO
     public string HostelName { get; set; }
     public string HostelId { get; set; }
     public int Room_Price { get; set; }
+    public string Room_Image { get; set; }
+    
     public List<ReadCustomerDTO> Customers { get; set; } 
     public List<ReadBookingDTO> Bookings { get; set; } 
 }

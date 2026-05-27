@@ -1,14 +1,16 @@
 using System.Net;
+using Hostel_Accomodation_System.Constant;
 using Hostel_Accomodation_System.Domain.Constant;
 using Hostel_Accomodation_System.Domain.Repository;
 using Hostel_Accomodation_System.Infastructure;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
 using Stripe;
+using Stripe.Checkout;
 
 namespace Hostel_Accomodation_System.Controller;
 [ApiController]
-[Route("api/stripe/webhook")]
+[Route("api/stripe/[action]")]
 public class StripeWebHook:ControllerBase
 {
     private readonly IConfiguration _configuration;
@@ -23,67 +25,133 @@ public class StripeWebHook:ControllerBase
         _unitOfWork = UnitOfWork;
     }
     [HttpPost]
-    public async Task<IActionResult> Get()
-    {
-        var response=new StreamReader(HttpContext.Request.Body).ReadToEnd();
-        var webBookSecret = _stripeKey.WebHook;
-        Event stripeEvent;
-        try
-        {
-          stripeEvent=  EventUtility.ConstructEvent(EventUtility.ParseEvent(response).ToJson(),Request.Headers["Stripe-Signature"],webBookSecret);
-        
+    [Route("webhook")]
+public async Task<IActionResult> Get()
+{
+    var response = await new StreamReader(HttpContext.Request.Body).ReadToEndAsync();
+    var webHookSecret = _stripeKey.WebHook;
 
+    try
+    {
+        var stripeEvent = EventUtility.ConstructEvent(
+            EventUtility.ParseEvent(response).ToJson(),
+            Request.Headers["Stripe-Signature"],
+            webHookSecret
+        );
+
+        // ✅ Payment Succeeded
         if (stripeEvent.Type == EventTypes.PaymentIntentSucceeded)
         {
-            var result=stripeEvent.Data.Object as PaymentIntent;
-            if (result==null ||
-                !result.Metadata.ContainsKey("BookingId"))
-            {
-                return BadRequest();
-            }
+            var result = stripeEvent.Data.Object as PaymentIntent;
 
+            if (result == null || !result.Metadata.ContainsKey("BookingId"))
+                return BadRequest("Missing BookingId in metadata");
 
             var bookingId = result.Metadata["BookingId"];
-            var updatedBookingId = await _unitOfWork.Booking.GetBookingById(bookingId);
-            updatedBookingId.BookingStatus = BookingStatus.Confirmed;
-            updatedBookingId.PaymentStatus = PaymentStatus.Paid;
-            var paymentByBookingId = await _unitOfWork.Payment.GetPaymentByBookingId(updatedBookingId.BookingId);
-            paymentByBookingId.PaymentStatus = PaymentStatus.Paid;
+
+            var booking = await _unitOfWork.Booking.GetBookingById(bookingId);
+            if (booking == null) return NotFound("Booking not found");
+
+            booking.BookingStatus = BookingStatus.Confirmed;
+            booking.PaymentStatus = PaymentStatus.Paid;
+
+            var payment = await _unitOfWork.Payment.GetPaymentByBookingId(booking.BookingId);
+            if (payment == null) return NotFound("Payment not found");
+
+            payment.PaymentStatus = PaymentStatus.Paid;
+
             var transaction = new Hostel_Accomodation_System.Domain.Entities.Transaction
             {
-                Remarks = "Payment successful",
-                PaymentId = paymentByBookingId.PaymentId,
-                BookingId = updatedBookingId.BookingId,
+                Remarks   = "Payment successful",
+                PaymentId = payment.PaymentId,
+                BookingId = booking.BookingId,
             };
-          await  _unitOfWork.Transaction.AddTransaction(transaction);
-          await  _unitOfWork.SaveChangesAsync(CancellationToken.None);
+
+            await _unitOfWork.Transaction.AddTransaction(transaction);
+            await _unitOfWork.SaveChangesAsync(CancellationToken.None);
         }
-        else
+
+        // ✅ Payment Failed
+        else if (stripeEvent.Type == EventTypes.PaymentIntentPaymentFailed)
         {
-            var result=stripeEvent.Data.Object as PaymentIntent;
+            var result = stripeEvent.Data.Object as PaymentIntent;
+
+            if (result == null || !result.Metadata.ContainsKey("BookingId"))
+                return BadRequest("Missing BookingId in metadata");
+
             var bookingId = result.Metadata["BookingId"];
-            if (bookingId == null)
-            {
-                return BadRequest();
-            }
-            var updatedBookingId = await _unitOfWork.Booking.GetBookingById(bookingId);
-            if (updatedBookingId == null)
-            {
-                return NotFound();
-            }
-            updatedBookingId.BookingStatus = BookingStatus.Cancelled;
-            updatedBookingId.PaymentStatus = PaymentStatus.Failed;
-            var paymentByBookingId = await _unitOfWork.Payment.GetPaymentByBookingId(updatedBookingId.BookingId);
-            paymentByBookingId.PaymentStatus = PaymentStatus.Failed;
-          await  _unitOfWork.SaveChangesAsync(CancellationToken.None);
-            
+
+            var booking = await _unitOfWork.Booking.GetBookingById(bookingId);
+            if (booking == null) return NotFound("Booking not found");
+
+            booking.BookingStatus = BookingStatus.Cancelled;
+            booking.PaymentStatus = PaymentStatus.Failed;
+
+            var payment = await _unitOfWork.Payment.GetPaymentByBookingId(booking.BookingId);
+            if (payment != null)
+                payment.PaymentStatus = PaymentStatus.Failed;
+
+            await _unitOfWork.SaveChangesAsync(CancellationToken.None);
         }
-        
+
         return Ok();
+    }
+    catch (StripeException e)
+    {
+        return BadRequest($"Stripe error: {e.Message}");
+    }
+    catch (Exception e)
+    {
+        return StatusCode(500, $"Server error: {e.Message}");
+    }
+}
+    // Add this NEW endpoint to your StripeController
+    [HttpPost("create-checkout-session")]
+    public async Task<IActionResult> CreateCheckoutSession([FromBody] CheckoutRequest request)
+    {
+        try
+        {
+            StripeConfiguration.ApiKey = _stripeKey.SecretKey; // use your injected config
+
+            var options = new SessionCreateOptions
+            {
+                PaymentMethodTypes = new List<string> { "card" },
+                LineItems = new List<SessionLineItemOptions>
+                {
+                    new()
+                    {
+                        PriceData = new SessionLineItemPriceDataOptions
+                        {
+                            Currency = "usd",
+                            UnitAmount = (long)(request.Amount * 100), // convert to cents
+                            ProductData = new SessionLineItemPriceDataProductDataOptions
+                            {
+                                Name = $"Room: {request.RoomName}",
+                            },
+                        },
+                        Quantity = 1,
+                    }
+                },
+                Mode = "payment",
+                SuccessUrl = request.SuccessUrl,
+                CancelUrl  = request.CancelUrl,
+                PaymentIntentData = new SessionPaymentIntentDataOptions
+                {
+                    Metadata = new Dictionary<string, string>
+                    {
+                        { "BookingId", request.BookingId } // ← your webhook reads this
+                    }
+                }
+            };
+
+            var service = new SessionService();
+            var session = await service.CreateAsync(options);
+
+            return Ok(new { url = session.Url }); // ← frontend reads this URL
         }
         catch (Exception e)
         {
-            return BadRequest(e.Message);
+            return StatusCode(500, e.Message);
         }
     }
 }

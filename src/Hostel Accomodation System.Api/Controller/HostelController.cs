@@ -9,7 +9,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace Hostel_Accomodation_System.Controller;
 [ApiController]
-[Route("api/[action]")]
+[Route("api/[controller]/[action]")]
 [Authorize]
 public class HostelController:ControllerBase
 {

@@ -28,13 +28,9 @@ public class RoomRepository:IRoom
         orderTitle.Add(nameof(Room.Room_Id),x=>x.Room_Id);
         orderTitle.Add(nameof(Room.Room_Status),x=>x.Room_Status);
         orderTitle.Add(nameof(Room.Room_Price),x=>x.Room_Price);
-        if (!string.IsNullOrEmpty(orderBy) || orderTitle.ContainsKey(orderBy) || !string.IsNullOrEmpty(direction))
-        {
-            room = direction.ToLower() == "asc"
-                ? room.OrderBy(orderTitle[orderBy])
-                : room.OrderByDescending(orderTitle[orderBy]);
-        }
-
+        var orderDetails=!string.IsNullOrEmpty(orderBy)?orderBy:"Room_Id";
+        var directionDefined=direction!=null?direction.ToLower():"asc";
+        room=directionDefined==SortDirection.Asc.ToLower()?room.OrderBy(orderTitle[orderDetails]):room.OrderByDescending(orderTitle[orderDetails]);
         return room.Skip((pageIndex - 1) * pageSize).Take(pageSize).ToListAsync();
     }
 

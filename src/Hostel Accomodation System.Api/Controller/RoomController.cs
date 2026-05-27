@@ -10,8 +10,8 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace Hostel_Accomodation_System.Controller;
 [ApiController]
-[Route("api/[action]")]
-// [Authorize]
+[Route("api/[controller]/[action]")]
+
 public class RoomController(IMediator mediator):ControllerBase
 {
     [HttpGet]
@@ -34,7 +34,7 @@ public class RoomController(IMediator mediator):ControllerBase
         }
         return Ok(result);
     }
-
+    [Authorize]
     [HttpPost]
     [ProducesResponseType(StatusCodes.Status201Created)]
     public async Task<ActionResult<ReadRoomDTO>> CreateRoom([FromForm]CreateRoomCommand command)
@@ -43,7 +43,7 @@ public class RoomController(IMediator mediator):ControllerBase
         var result = await mediator.Send(command);
         return CreatedAtAction(null,new { id = result.Room_Id }, result);
     }
-
+    [Authorize]
     [HttpPatch("{id}")]
     public async Task<IActionResult> UpdateRoom([FromRoute]int id,[FromBody] UpdateRoomCommand command)
     {
@@ -56,7 +56,7 @@ public class RoomController(IMediator mediator):ControllerBase
         return Ok(result);
         
     }
-
+    [Authorize]
     [HttpDelete("{id}")]
     public async Task<IActionResult> DeleteRoom([FromRoute] int id)
     {
