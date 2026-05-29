@@ -12,7 +12,7 @@ public class BookingRepository(HostelDb context):IBooking
     public (List<Booking>, int count) GetAllBooking(DateTime? search, int pageNumber, int pageSize, string? orderBy, string direction)
     {
       IQueryable<Booking> bookings = context.Bookings
-          .Include(x=>x.Rooms).Include(x=>x.Payments)
+          .Include(x=>x.Room).Include(x=>x.Payments)
           .Where(x=>search==null || x.BookingDate==search  );
       var orderTitle=new Dictionary<string,Expression<Func<Booking, object>>>
       {
@@ -29,7 +29,7 @@ public class BookingRepository(HostelDb context):IBooking
 
     public async Task<Booking?> GetBookingById(string id)
     { 
-        var bookings = await context.Bookings.Include(x => x.Rooms)
+        var bookings = await context.Bookings.Include(x => x.Room)
             .Include(x => x.Payments).Include(x=>x.Transaction).FirstOrDefaultAsync(z=>z.BookingId==id);
         
             if (bookings == null)

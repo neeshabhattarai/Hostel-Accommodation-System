@@ -7,6 +7,7 @@ using Hostel_Accomodation_Sytem.Application.Extensions;
 using Hostel_Accomodation_Sytem.Application.Service;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.Extensions.FileProviders;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi.Models;
 using Serilog;
@@ -84,6 +85,11 @@ if (app.Environment.IsDevelopment())
 }
 app.UseHttpsRedirection();
 app.UseCors("policy");
+app.UseStaticFiles(new StaticFileOptions
+{
+    FileProvider = new PhysicalFileProvider(Path.Combine(Directory.GetCurrentDirectory(), "wwwroot/images")),
+    RequestPath = "/images",
+});
 app.UseAuthentication();
 app.UseAuthorization();
 app.UseMiddleware<GlobalMiddlewareHanlder>();

@@ -14,6 +14,9 @@ public class Payments
     public string? StripePaymentIntentId { get; set; }
 
     public PaymentStatus PaymentStatus { get; set; }
+    public string NoofNights { get; set; }
+    public DateTime CheckInDate { get; set; }
+    public DateTime CheckOutDate { get; set; }
 
     public Transaction? Transaction { get; set; }
     

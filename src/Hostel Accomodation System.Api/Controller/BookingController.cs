@@ -12,7 +12,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace Hostel_Accomodation_System.Controller;
 [ApiController]
-[Route("[action]")]
+[Route("api/[action]")]
 [Authorize]
 public class BookingController(IMediator mediator,UserManager<User> userManager):ControllerBase
 {
@@ -65,7 +65,7 @@ public class BookingController(IMediator mediator,UserManager<User> userManager)
         }
         command.CustomerId = customerId;
         var result = await mediator.Send(command);
-        return CreatedAtAction(null,new{Id=result},command);
+        return CreatedAtAction(null,new{Id=result},result);
     }
     
 }

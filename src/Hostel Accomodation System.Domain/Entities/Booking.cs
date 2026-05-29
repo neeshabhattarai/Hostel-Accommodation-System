@@ -10,15 +10,15 @@ public class Booking
     public DateTime BookingDate { get; set; }
     public DateTime CheckInDate { get; set; }
     public DateTime CheckOutDate { get; set; }
-    public ICollection<Room> Rooms { get; set; }
+    public int RoomId { get; set; }
+    public Room Room { get; set; }
+
     public Transaction Transaction { get; set; }
     public int TotalPayments { get; set; }
     public int RoomPrice { get; set; }
-    public int NoOfNights { get; set; }
+    public int NoofNights { get; set; }
     public Payments Payments { get; set; }
     public BookingStatus BookingStatus { get; set; }
     public PaymentStatus PaymentStatus { get; set; }
-    
-    
     
 }

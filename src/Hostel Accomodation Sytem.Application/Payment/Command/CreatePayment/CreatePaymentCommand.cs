@@ -1,4 +1,5 @@
 using System.Text.Json.Serialization;
+using Hostel_Accomodation_System.Domain.Constant;
 using Hostel_Accomodation_System.Domain.Entities;
 using MediatR;
 
@@ -11,6 +12,11 @@ public class CreatePaymentCommand:IRequest<string>
     public string? CustomerId { get; set; }
     public string BookingId { get; set; }
     public int TotalPayments { get; set; }
-    public int Room_Price { get; set; }
     public int NoofNights { get; set; }
+    public PaymentStatus PaymentStatus { get; set; }
+
+    public string StripePaymentIntentId { get; set; }
+
+    public DateTime CheckInDate { get; set; }
+    public DateTime CheckOutDate { get; set; }
 }

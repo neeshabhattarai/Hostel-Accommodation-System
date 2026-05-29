@@ -3,6 +3,7 @@ using Hostel_Accomodation_System.Constant;
 using Hostel_Accomodation_System.Domain.Constant;
 using Hostel_Accomodation_System.Domain.Repository;
 using Hostel_Accomodation_System.Infastructure;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
 using Stripe;
@@ -11,6 +12,7 @@ using Stripe.Checkout;
 namespace Hostel_Accomodation_System.Controller;
 [ApiController]
 [Route("api/stripe/[action]")]
+[Authorize]
 public class StripeWebHook:ControllerBase
 {
     private readonly IConfiguration _configuration;
@@ -115,43 +117,69 @@ public async Task<IActionResult> Get()
 
             var options = new SessionCreateOptions
             {
-                PaymentMethodTypes = new List<string> { "card" },
+                PaymentMethodTypes = new List<string>
+                {
+                    "card"
+                },
+
                 LineItems = new List<SessionLineItemOptions>
                 {
-                    new()
+                    new SessionLineItemOptions
                     {
+                        Quantity = 1,
+
                         PriceData = new SessionLineItemPriceDataOptions
                         {
-                            Currency = "usd",
-                            UnitAmount = (long)(request.Amount * 100), // convert to cents
+                            Currency = "npr",
+
+                            UnitAmount = (long)(request.Amount * 100),
+
                             ProductData = new SessionLineItemPriceDataProductDataOptions
                             {
-                                Name = $"Room: {request.RoomName}",
-                            },
-                        },
-                        Quantity = 1,
+                                Name = request.RoomName
+                            }
+                        }
                     }
                 },
+
                 Mode = "payment",
+
                 SuccessUrl = request.SuccessUrl,
-                CancelUrl  = request.CancelUrl,
-                PaymentIntentData = new SessionPaymentIntentDataOptions
+                CancelUrl = request.CancelUrl,
+
+                // 🔥 IMPORTANT
+                Metadata = new Dictionary<string, string>
                 {
-                    Metadata = new Dictionary<string, string>
-                    {
-                        { "BookingId", request.BookingId } // ← your webhook reads this
-                    }
+                    { "nights", request.Nights.ToString() },
+                    { "guests", request.Guests.ToString() },
+                    { "checkIn", request.CheckIn },
+                    { "checkOut", request.CheckOut },
+                    {"roomId", request.RoomId },
+                    {"bookingId", request.BookingId },
+                    
                 }
             };
 
             var service = new SessionService();
             var session = await service.CreateAsync(options);
 
-            return Ok(new { url = session.Url }); // ← frontend reads this URL
+            return Ok(new { url=session.Url }); // ← frontend reads this URL
         }
         catch (Exception e)
         {
             return StatusCode(500, e.Message);
         }
+    }
+    [HttpGet("session")]
+    public async Task<IActionResult> GetSession([FromQuery] string id)
+    {
+        StripeConfiguration.ApiKey = _stripeKey.SecretKey;
+        var service = new SessionService();
+        var session = await service.GetAsync(id, new SessionGetOptions
+        {
+            Expand = new List<string> { "payment_intent", "payment_intent.payment_method" }
+        });
+
+        return Ok(session);
     }
 }

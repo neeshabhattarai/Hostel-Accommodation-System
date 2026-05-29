@@ -34,9 +34,18 @@ public class TransactionRepository(HostelDb context):ITransaction
 
     public async Task<string> AddTransaction(Transaction transaction)
     {
-        await context.Transactions.AddAsync(transaction);
+        try
+        {
+            await context.Transactions.AddAsync(transaction);
         
-        return transaction.TransactionId;
+            return transaction.TransactionId;
+        }
+        catch (Exception e)
+        {
+            Console.WriteLine(e);
+            throw;
+        }
+       
     }
 
 
