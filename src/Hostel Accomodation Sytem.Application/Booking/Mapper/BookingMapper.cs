@@ -15,5 +15,6 @@ public class BookingMapper:Profile
             .ForMember(c=>c.BookingStatus,opt
                 =>opt.MapFrom(c=>c.BookingStatus))
             .ForMember(c=>c.CustomerName,r=>r.MapFrom(o=>o.Customer.Email));
+        CreateMap<Hostel_Accomodation_System.Domain.Entities.Booking, BookingDTO>().ForMember(x=>x.CustomerName,opt=>opt.MapFrom(o=>o.Customer.Email));
     }
 }

@@ -31,12 +31,27 @@ public class GenerateToken:IGenerateToken
         var claims = new ClaimsIdentity();
         claims.AddClaim(new Claim(ClaimTypes.Email,users.Email));
         claims.AddClaim(new Claim(ClaimTypes.NameIdentifier, users.Id));
-        claims.AddClaim(new Claim(ClaimTypes.Name,users.FirstName));
+        claims.AddClaim(new Claim("FirstName",users.FirstName));
+        claims.AddClaim(new Claim("LastName",users.LastName));
+        // claims.AddClaim(new Claim("createdAt",users.ConcurrencyStamp));
+
+        claims.AddClaim(new Claim(ClaimTypes.MobilePhone,users.PhoneNumber));
+        claims.AddClaim(new Claim(ClaimTypes.StreetAddress,users.Address));
+        
+        
+        
         var claimsDictornary=new Dictionary<string, object>();
+        var roles = await _userManager.GetRolesAsync(users);
+
+        foreach (var role in roles)
+        {
+            claims.AddClaim(new Claim(ClaimTypes.Role,role));
+        }
         foreach (var key in claims.Claims)
         {
             claimsDictornary.Add(key.Type,key.Value);
         }
+       
         var tokenGenerate = new JsonWebTokenHandler().CreateToken(new SecurityTokenDescriptor
         {
             SigningCredentials = new SigningCredentials(new SymmetricSecurityKey(Encoding.UTF8.GetBytes(_configuration.GetValue<string>("JWT:Key"))),

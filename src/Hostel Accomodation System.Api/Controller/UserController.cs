@@ -1,4 +1,5 @@
 using System.Net;
+using System.Security.Claims;
 using Hostel_Accomodation_System.Constant;
 using Hostel_Accomodation_System.Domain.Entities;
 using Hostel_Accomodation_System.Domain.Repository;
@@ -157,6 +158,32 @@ public class UserController:ControllerBase
        );
 
 
+    }
+    
+    [Authorize]
+    [HttpPatch]
+    public async Task<IActionResult> UpdateUser(UpdateUser userUpdate)
+    {
+        var userId=User.Claims.FirstOrDefault(x => x.Type==ClaimTypes.NameIdentifier);
+        if (userId==null)
+        {
+            return Unauthorized();
+        }
+        var user=await _userManager.FindByIdAsync(userId.Value);
+        user.FirstName = userUpdate.FirstName;
+        user.LastName = userUpdate.LastName;
+        user.Address=userUpdate.Address;
+        user.Email=userUpdate.Email;
+        user.PhoneNumber=userUpdate.PhoneNumber;
+        // user.PasswordHash=new PasswordHasher<string>().HashPassword(userUpdate.Password,userUpdate.Password);
+       var result= await _userManager.UpdateAsync(user);
+       if (result.Succeeded)
+       {
+           user.PasswordHash = null;
+           // user.PasswordHash = null;
+           return Ok(user);
+       }
+       return BadRequest(result.Errors);
     }
 
     private async Task<string?> AddRole(string email,string roleTo)

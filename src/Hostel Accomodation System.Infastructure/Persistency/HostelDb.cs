@@ -6,7 +6,7 @@ namespace Hostel_Accomodation_System.Infastructure.Persistency;
 
 public class HostelDb:IdentityDbContext<User>
 {
-    public HostelDb(DbContextOptions options) : base(options)
+    public HostelDb(DbContextOptions<HostelDb> options) : base(options)
     {
         
     }

@@ -10,4 +10,5 @@ public interface IRoom
     Task<Room?> UpdateRoom(Room room);
     void DeleteRoom(Room room);
     
+    Task<List<Room?>> GetAllRoomtoReccomend();
 }

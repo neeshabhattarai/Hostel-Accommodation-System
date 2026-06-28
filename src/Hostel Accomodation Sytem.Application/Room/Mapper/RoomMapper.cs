@@ -8,7 +8,8 @@ public class RoomMapper:Profile
 {
   public RoomMapper()
   {
-    CreateMap<Hostel_Accomodation_System.Domain.Entities.Room, ReadRoomDTO>().ForMember(o=>o.HostelId,opt=>opt.MapFrom(hostel=>hostel.HostelId)).ForMember(o=>o.HostelName,opt=>opt.MapFrom(t=>t.Hostel.Name));
+    CreateMap<Hostel_Accomodation_System.Domain.Entities.Room, ReadRoomDTO>()
+      .ForMember(o=>o.HostelId,opt=>opt.MapFrom(hostel=>hostel.HostelId)).ForMember(o=>o.HostelName,opt=>opt.MapFrom(t=>t.Hostel.Name));
     CreateMap<CreateRoomCommand, Hostel_Accomodation_System.Domain.Entities.Room>().ForMember(x=>x.Room_Image,opt=>opt.Ignore());
     CreateMap<UpdateRoomCommand, Hostel_Accomodation_System.Domain.Entities.Room>();
     

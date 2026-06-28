@@ -1,10 +1,13 @@
 using System.Security.Claims;
 using Hostel_Accomodation_System.Domain.Entities;
+using Hostel_Accomodation_Sytem.Application.Booking.Command.CancelBooking;
 using Hostel_Accomodation_Sytem.Application.Booking.Command.CreateBooking;
 using Hostel_Accomodation_Sytem.Application.Booking.Command.DeleteBooking;
 using Hostel_Accomodation_Sytem.Application.Booking.Command.UpdateBooking;
 using Hostel_Accomodation_Sytem.Application.Booking.Queries.GetAllBooking;
+using Hostel_Accomodation_Sytem.Application.Booking.Queries.GetBookingByCustomerId;
 using Hostel_Accomodation_Sytem.Application.Booking.Queries.GetBookingById;
+using Hostel_Accomodation_Sytem.Application.Customer.Queries.GetCustomerById;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
@@ -20,6 +23,10 @@ public class BookingController(IMediator mediator,UserManager<User> userManager)
     public async Task<IActionResult> GetAllBooking([FromQuery]GetAllBookingCommand command)
     {
        var result=await mediator.Send(command);
+       foreach (var cus in result._data)
+       { var customer=await userManager.FindByIdAsync(cus.CustomerId);
+           cus.CustomerName = customer.UserName;
+       }
        return Ok(result);
     }
 
@@ -32,6 +39,22 @@ public class BookingController(IMediator mediator,UserManager<User> userManager)
           return NotFound();
       }
       return Ok(result);
+    }
+    [HttpGet]
+    public async Task<IActionResult> GetCustomerBookingById()
+    {
+        var id=User.Claims.FirstOrDefault(c => c.Type == ClaimTypes.NameIdentifier)?.Value;
+        var result=await  mediator.Send(new GetBookingByCustomerIdCommand(id));
+        if (result == null)
+        {
+            return NotFound();
+        }
+        
+        foreach (var r in result)
+        {
+            r.CustomerName = User.Claims.FirstOrDefault(c => c.Type == ClaimTypes.Email)?.Value;
+        }
+        return Ok(result);
     }
     [HttpDelete("{id}")]
     public async Task<IActionResult> DeleteBooking([FromRoute] string id)
@@ -53,6 +76,17 @@ public class BookingController(IMediator mediator,UserManager<User> userManager)
             return NotFound();
         }
         return Ok(result);
+    }
+    [Authorize]
+    [HttpGet("{id}")]
+    public async Task<IActionResult> CancelBooking([FromRoute] string id)
+    {
+       var result= await mediator.Send(new CancelBookingCommand(id));
+       if (result == false)
+       {
+           return NotFound();
+       }
+       return Ok();
     }
 
     [HttpPost]

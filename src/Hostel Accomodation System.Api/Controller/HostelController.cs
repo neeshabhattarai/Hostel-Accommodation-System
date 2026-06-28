@@ -10,7 +10,7 @@ using Microsoft.AspNetCore.Mvc;
 namespace Hostel_Accomodation_System.Controller;
 [ApiController]
 [Route("api/[controller]/[action]")]
-[Authorize]
+
 public class HostelController:ControllerBase
 {
     private readonly IMediator _mediator;
@@ -20,13 +20,15 @@ public class HostelController:ControllerBase
         _mediator = mediator;
     }
     [HttpPost]
+    [Authorize(Policy =  "IsAdmin")]
     public async Task<IActionResult> CreateHostel(CreateHostelCommand command)
     {
        var result=await _mediator.Send(command);
        return CreatedAtAction(null,new { id = result.HostelId }, result);
     }
-    [HttpPatch]
+    [HttpPut]
     [Route("{id}")]
+    [Authorize(Policy =  "IsAdmin")]
     public async Task<IActionResult> UpdateHostel([FromBody]UpdateHostelCommand command,[FromRoute]string id)
     {
         command.HostelId = id;
@@ -46,6 +48,7 @@ public class HostelController:ControllerBase
     
     [HttpGet]
     [Route("{id}")]
+    [Authorize(Policy =  "IsAdmin")]
     public async Task<IActionResult> GetHostelById([FromRoute] string id )
     {
         var result =await _mediator.Send(new GetHostelByIdCommand(id));
@@ -55,6 +58,7 @@ public class HostelController:ControllerBase
     }
     [HttpDelete]
     [Route("{id}")]
+    [Authorize(Policy =  "IsAdmin")]
     public async Task<IActionResult> DeleteHostel([FromRoute] string id )
     {
         var result =await _mediator.Send(new DeleteHostelCommand(id));

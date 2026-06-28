@@ -67,8 +67,9 @@ builder.Services.AddAuthentication(opt =>
         
     };
 });
+builder.Services.AddAuthorizationBuilder().AddPolicy("IsAdmin", policy => policy.RequireRole("admin"));
 builder.Services.AddScoped<IGenerateToken,GenerateToken>();
-builder.Services.AddAuthorization();
+
 builder.Services.AddSingleton<GlobalMiddlewareHanlder>();
 builder.Host.UseSerilog((context, configuration) =>
 {

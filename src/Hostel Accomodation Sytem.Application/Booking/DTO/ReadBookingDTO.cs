@@ -14,7 +14,7 @@ public class ReadBookingDTO
     public DateTime BookingDate { get; set; }
     public DateTime CheckInDate { get; set; }
     public DateTime CheckOutDate { get; set; }
-    public List<ReadRoomDTO> Rooms { get; set; } 
+    
     public ReadTransactionDTO Transaction { get; set; }
     public string PaymentId { get; set; }
     public string BookingStatus { get; set; }

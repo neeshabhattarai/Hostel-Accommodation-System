@@ -8,6 +8,6 @@ public class UpdateHostelValidator:AbstractValidator<UpdateHostelCommand>
 {
     public UpdateHostelValidator()
     {
-        RuleFor(x => x.HostelId).NotEmpty().WithMessage("HostelId is required");
+        // RuleFor(x => x.HostelId).NotEmpty().WithMessage("HostelId is required");
     }
 }

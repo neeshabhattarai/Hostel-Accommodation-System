@@ -14,8 +14,12 @@ public class CreateRoomHandler(IUnitofWork unitofWork,IMapper mapper,IImageServi
     {
         var status=request.Room_Status=="closed"?Status.Closed:request.Room_Status=="open"?Status.Open:Status.Closed;
        var mapping= mapper.Map<Hostel_Accomodation_System.Domain.Entities.Room>(request);
-     var filePath= await imageService.UploadImage(request.Room_ImageFile.OpenReadStream(),Guid.NewGuid().ToString()+request.Room_ImageFile.FileName);
-     mapping.Room_Image = filePath;
+       foreach (var image in request.Room_ImageFile)
+       {
+           var filePath= await imageService.UploadImage(image.OpenReadStream(),Guid.NewGuid().ToString()+image.FileName);
+           mapping.Room_Image.Add(filePath);
+ 
+       }
        mapping.Room_Status = status;
        var result = default(Hostel_Accomodation_System.Domain.Entities.Room);
        try

@@ -17,7 +17,7 @@ public class RoomRepository:IRoom
     }
     public Task<List<Room>> GetAllRooms(int pageIndex, int pageSize, string? search,string? orderBy, string? direction)
     {
-        IQueryable<Room> room = _context.Rooms.Include(x => x.Bookings).Include(y => y.Customers);
+        IQueryable<Room> room = _context.Rooms.Include(x => x.Bookings).Include(x=>x.Hostel).Include(y => y.Customers);
         if (!string.IsNullOrEmpty(search))
         {
             room.Where(x=>x.Room_Description.ToLower().Contains(search.ToLower()));
@@ -62,6 +62,9 @@ public class RoomRepository:IRoom
      rooms.Room_Description = room.Room_Description;
      rooms.Room_Status = room.Room_Status;
      rooms.Room_Price = room.Room_Price;
+     rooms.RoomType=room.RoomType;
+     rooms.CurrentOccupancy=room.CurrentOccupancy;
+     rooms.Capacity=room.Capacity;
      _context.Rooms.Update(rooms);
      
      return room;
@@ -71,5 +74,10 @@ public class RoomRepository:IRoom
     {
         _context.Rooms.Remove(room);
        
+    }
+    
+    public async Task<List<Room?>> GetAllRoomtoReccomend()
+    {
+       return await _context.Rooms.ToListAsync();
     }
 }

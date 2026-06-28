@@ -31,6 +31,7 @@ public class HostelRepository:IHostel
         hostel=direction=="desc"?hostel.OrderByDescending(orderTitle[sortBy]):hostel.OrderBy(orderTitle[sortBy]);
         hostel.Skip((pageNumber - 1) * pageSize).Take(pageSize);
         var count=hostel.Count();
+        // Console.WriteLine(hostel.ToList());
         return (hostel.ToList(),count);
     }
 

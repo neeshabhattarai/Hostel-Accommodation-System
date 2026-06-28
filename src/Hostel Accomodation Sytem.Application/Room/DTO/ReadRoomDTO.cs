@@ -12,10 +12,18 @@ public class ReadRoomDTO
     public string Room_Description { get; set; }
     public string Status {get;set;}
     public string HostelName { get; set; }
+    public string HostelAddress { get; set; }
     public string HostelId { get; set; }
     public int Room_Price { get; set; }
-    public string Room_Image { get; set; }
+    public List<string> Room_Image { get; set; }
+    public int Capacity { get; set; }
+    
+    public int CurrentOccupancy { get; set; }
+    
+    public string RoomType { get; set; } // Single, Double, Triple
+    
+    public int Floor { get; set; }
     
     public List<ReadCustomerDTO> Customers { get; set; } 
-    public List<ReadBookingDTO> Bookings { get; set; } 
+    public List<ReadBookingDTO?> Bookings { get; set; } 
 }

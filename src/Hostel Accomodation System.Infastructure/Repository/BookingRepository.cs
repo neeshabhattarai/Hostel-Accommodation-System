@@ -61,9 +61,49 @@ public class BookingRepository(HostelDb context):IBooking
         
         return result;
     }
+    public async Task<List<Booking>> GetExpiredConfirmedBookingsAsync()
+    {
+        var today = DateTime.UtcNow.Date;
+        
+        return await context.Bookings
+            .Where(b =>
+                b.BookingStatus == BookingStatus.Confirmed &&
+                b.CheckOutDate < today)
+            .ToListAsync();
+    }
+    public async Task<List<Booking>> GetExpiredBookingsPendingAsync()
+    {
+        var today = DateTime.UtcNow.Date;
+        
+        var expiredPendingBookings = await context.Bookings
+            .Where(b =>
+                b.BookingStatus == BookingStatus.Pending &&
+                b.CheckInDate < today)
+            .ToListAsync();
+        return expiredPendingBookings;
+    }
+
 
     public void DeleteBooking(Booking booking)
     {
         context.Bookings.Remove(booking);
+    }
+    
+    public async Task<List<Booking?>> GetByCustomerId(string customerId)
+    {
+        var result = await context.Bookings.Include(x => x.Room).Where(x=>x.CustomerId==customerId).ToListAsync();
+       return result;
+    }
+    
+    public async Task<List<Booking?>> GetAllBookingForRecommend()
+    {
+        return await context.Bookings.ToListAsync();
+    }
+    
+    
+    public async Task CancelBooking(string id)
+    {
+        var booking = await context.Bookings.FirstOrDefaultAsync(x => x.BookingId == id);
+        booking.BookingStatus = BookingStatus.Cancelled;
     }
 }

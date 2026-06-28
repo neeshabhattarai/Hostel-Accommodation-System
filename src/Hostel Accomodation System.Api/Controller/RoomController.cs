@@ -1,3 +1,5 @@
+using System.Security.Claims;
+using Hostel_Accomodation_System.Application.Booking.Queries.GetAllRecommendation;
 using Hostel_Accomodation_Sytem.Application.Room.Command.CreateRoom;
 using Hostel_Accomodation_Sytem.Application.Room.Command.DeleteRoom;
 using Hostel_Accomodation_Sytem.Application.Room.Command.UpdateRoom;
@@ -12,7 +14,7 @@ namespace Hostel_Accomodation_System.Controller;
 [ApiController]
 [Route("api/[controller]/[action]")]
 
-public class RoomController(IMediator mediator):ControllerBase
+public class RoomController(IMediator mediator,IGetAllRecommendationHandler handler):ControllerBase
 {
     [HttpGet]
     [ProducesResponseType(StatusCodes.Status200OK)]
@@ -66,6 +68,13 @@ public class RoomController(IMediator mediator):ControllerBase
             return NotFound();
         }
         return NoContent();
+    }
+    [HttpPost]
+    public async Task<IActionResult> FindBestRoom(
+        GetAllRecommendationCommand request)
+    {
+        var result= await handler.Handle(request) ;
+        return Ok(result);
     }
     
 }
