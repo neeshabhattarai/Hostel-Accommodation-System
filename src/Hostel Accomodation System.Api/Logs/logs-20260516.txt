@@ -1,0 +1,51 @@
+2026-05-16 23:09:05.976 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-16 23:09:06.028 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-16 23:09:06.029 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-16 23:09:06.029 +05:45 [INF] Hosting environment: Development
+2026-05-16 23:09:06.029 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-16 23:09:06.690 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-16 23:09:06.766 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 76.9041ms
+2026-05-16 23:09:07.285 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-16 23:09:07.288 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/apple-touch-icon-precomposed.png - null null
+2026-05-16 23:09:07.296 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/apple-touch-icon.png - null null
+2026-05-16 23:09:07.297 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/favicon-16x16.png - null null
+2026-05-16 23:09:07.297 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/favicon-32x32.png - null null
+2026-05-16 23:09:07.299 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/favicon.ico - null null
+2026-05-16 23:09:07.301 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-16 23:09:07.305 +05:45 [INF] Sending file. Request path: '/favicon-16x16.png'. Physical path: 'N/A'
+2026-05-16 23:09:07.305 +05:45 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-05-16 23:09:07.305 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/favicon-16x16.png - 200 665 image/png 8.0479ms
+2026-05-16 23:09:07.305 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/favicon-32x32.png - 200 628 image/png 7.9756ms
+2026-05-16 23:09:07.330 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/favicon.ico - 404 0 null 31.1311ms
+2026-05-16 23:09:07.330 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/apple-touch-icon-precomposed.png - 404 0 null 42.1502ms
+2026-05-16 23:09:07.330 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/apple-touch-icon.png - 404 0 null 33.1848ms
+2026-05-16 23:09:07.331 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/favicon.ico, Response status code: 404
+2026-05-16 23:09:07.331 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/apple-touch-icon.png, Response status code: 404
+2026-05-16 23:09:07.331 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/apple-touch-icon-precomposed.png, Response status code: 404
+2026-05-16 23:09:07.368 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 84.6182ms
+2026-05-16 23:29:22.717 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-16 23:29:22.772 +05:45 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5109: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sockets.SocketException (48): Address already in use
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)

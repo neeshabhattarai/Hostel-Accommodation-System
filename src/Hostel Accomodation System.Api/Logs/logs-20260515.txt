@@ -1,0 +1,300 @@
+2026-05-15 12:30:51.050 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-15 12:30:51.112 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-15 12:30:51.113 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 12:30:51.114 +05:45 [INF] Hosting environment: Development
+2026-05-15 12:30:51.114 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-15 12:30:53.079 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-15 12:30:53.188 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 110.9021ms
+2026-05-15 12:30:53.205 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-15 12:30:53.297 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-15 12:30:53.305 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 100.9387ms
+2026-05-15 12:30:53.306 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.3024ms
+2026-05-15 12:30:54.895 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-15 12:30:54.912 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.8914ms
+2026-05-15 12:33:17.783 +05:45 [INF] Application is shutting down...
+2026-05-15 12:33:20.245 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-15 12:33:20.298 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-15 12:33:20.299 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 12:33:20.299 +05:45 [INF] Hosting environment: Development
+2026-05-15 12:33:20.299 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-15 12:33:20.437 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-15 12:33:20.515 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 78.2411ms
+2026-05-15 12:33:21.021 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-15 12:33:21.083 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 62.6513ms
+2026-05-15 12:34:00.147 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllPayments?pageIndex=1&pageSize=5 - null null
+2026-05-15 12:34:00.153 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-15 12:34:00.195 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-15 12:34:00.197 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-15 12:34:00.198 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllPayments?pageIndex=1&pageSize=5 - 401 0 null 50.3337ms
+2026-05-15 12:34:41.485 +05:45 [INF] Application is shutting down...
+2026-05-15 12:34:43.874 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-15 12:34:43.922 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-15 12:34:43.923 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 12:34:43.923 +05:45 [INF] Hosting environment: Development
+2026-05-15 12:34:43.923 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-15 12:34:44.455 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-15 12:34:44.529 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 73.8012ms
+2026-05-15 12:34:44.628 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-15 12:34:44.691 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 63.7402ms
+2026-05-15 12:36:13.681 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 71
+2026-05-15 12:36:13.689 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-15 12:36:13.733 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-15 12:36:13.752 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-15 12:36:13.898 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-15 12:36:14.842 +05:45 [INF] Executed DbCommand (51ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-15 12:36:15.062 +05:45 [INF] Executed DbCommand (13ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Boolean), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshTokens" ("Expires", "IsRevoked", "IsUsed", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4)
+RETURNING "Id";
+2026-05-15 12:36:15.077 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1176.3547ms.
+2026-05-15 12:36:15.083 +05:45 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-15 12:36:15.106 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 1351.7554ms
+2026-05-15 12:36:15.107 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-15 12:36:15.118 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 200 null application/json; charset=utf-8 1437.7683ms
+2026-05-15 12:36:49.146 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllPayments?pageIndex=1&pageSize=5 - null null
+2026-05-15 12:36:49.207 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.PaymentController.GetAllPayments (Hostel Accomodation System.Api)'
+2026-05-15 12:36:49.211 +05:45 [INF] Route matched with {action = "GetAllPayments", controller = "Payment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllPayments(Hostel_Accomodation_Sytem.Application.Payment.Queries.GetAllPayments.GetAllPaymentCommand) on controller Hostel_Accomodation_System.Controller.PaymentController (Hostel Accomodation System.Api).
+2026-05-15 12:36:49.214 +05:45 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-05-15 12:36:49.236 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.PaymentController.GetAllPayments (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-15 12:36:49.381 +05:45 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."PaymentId", p."BookingId", p."CustomerId", p."NoofNights", p."Room_Price", p."TotalPayments", t."TransactionId", t."BookingId", t."CustomerId", t."PaymentId", t."Remarks", b."BookingId", b."BookingDate", b."CheckInDate", b."CheckOutDate", b."CustomerId"
+FROM "Payments" AS p
+LEFT JOIN "Transactions" AS t ON p."PaymentId" = t."PaymentId"
+INNER JOIN "Bookings" AS b ON p."BookingId" = b."BookingId"
+ORDER BY p."PaymentId"
+2026-05-15 12:36:49.405 +05:45 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."PaymentId", p."BookingId", p."CustomerId", p."NoofNights", p."Room_Price", p."TotalPayments", t."TransactionId", t."BookingId", t."CustomerId", t."PaymentId", t."Remarks", b."BookingId", b."BookingDate", b."CheckInDate", b."CheckOutDate", b."CustomerId"
+FROM "Payments" AS p
+LEFT JOIN "Transactions" AS t ON p."PaymentId" = t."PaymentId"
+INNER JOIN "Bookings" AS b ON p."BookingId" = b."BookingId"
+ORDER BY p."PaymentId"
+2026-05-15 12:36:49.428 +05:45 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Payments" AS p
+2026-05-15 12:36:49.437 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.PaymentController.GetAllPayments (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 200.7956ms.
+2026-05-15 12:36:49.437 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Payment.DTO.ReadPaymentDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-15 12:36:49.446 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.PaymentController.GetAllPayments (Hostel Accomodation System.Api) in 234.9605ms
+2026-05-15 12:36:49.446 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.PaymentController.GetAllPayments (Hostel Accomodation System.Api)'
+2026-05-15 12:36:49.446 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllPayments?pageIndex=1&pageSize=5 - 200 null application/json; charset=utf-8 299.7412ms
+2026-05-15 12:38:13.213 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateTransaction - application/json 184
+2026-05-15 12:38:13.220 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api)'
+2026-05-15 12:38:13.226 +05:45 [INF] Route matched with {action = "CreateTransaction", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateTransaction(Hostel_Accomodation_Sytem.Application.Transaction.Command.CreateTransaction.CreateTransactionCommand) on controller Hostel_Accomodation_System.Controller.TransactionController (Hostel Accomodation System.Api).
+2026-05-15 12:38:13.252 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-15 12:38:13.264 +05:45 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-15 12:38:13.268 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api) in 41.966ms
+2026-05-15 12:38:13.268 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api)'
+2026-05-15 12:38:13.269 +05:45 [ERR] An unhandled exception has occurred while executing the request.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Hostel_Accomodation_System.Middleware.GlobalMiddlewareHanlder.InvokeAsync(HttpContext context, RequestDelegate next) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/Middleware/GlobalMiddlewareHanlder.cs:line 15
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.InterfaceMiddlewareBinder.<>c__DisplayClass2_0.<<CreateMiddleware>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-15 12:38:13.283 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateTransaction - 500 null text/plain; charset=utf-8 69.625ms
+2026-05-15 12:38:33.096 +05:45 [INF] Application is shutting down...
+2026-05-15 12:38:38.598 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-15 12:38:38.684 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-15 12:38:38.686 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 12:38:38.686 +05:45 [INF] Hosting environment: Development
+2026-05-15 12:38:38.686 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-15 12:38:39.252 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-15 12:38:39.392 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 140.5793ms
+2026-05-15 12:38:39.932 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-15 12:38:39.996 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 64.7958ms
+2026-05-15 12:38:43.531 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateTransaction - application/json 184
+2026-05-15 12:38:43.538 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-15 12:38:43.645 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api)'
+2026-05-15 12:38:43.657 +05:45 [INF] Route matched with {action = "CreateTransaction", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateTransaction(Hostel_Accomodation_Sytem.Application.Transaction.Command.CreateTransaction.CreateTransactionCommand) on controller Hostel_Accomodation_System.Controller.TransactionController (Hostel Accomodation System.Api).
+2026-05-15 12:38:43.660 +05:45 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-05-15 12:38:43.820 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-15 12:38:50.100 +05:45 [INF] Executed DbCommand (73ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-15 12:39:09.467 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api) in 25806.531ms
+2026-05-15 12:39:09.471 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api)'
+2026-05-15 12:39:09.523 +05:45 [ERR] An unhandled exception has occurred while executing the request.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Hostel_Accomodation_System.Middleware.GlobalMiddlewareHanlder.InvokeAsync(HttpContext context, RequestDelegate next) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/Middleware/GlobalMiddlewareHanlder.cs:line 15
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.InterfaceMiddlewareBinder.<>c__DisplayClass2_0.<<CreateMiddleware>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-15 12:39:09.549 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateTransaction - 500 null text/plain; charset=utf-8 26017.6849ms
+2026-05-15 12:44:42.757 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateTransaction - application/json 184
+2026-05-15 12:44:42.795 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api)'
+2026-05-15 12:44:42.795 +05:45 [INF] Route matched with {action = "CreateTransaction", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateTransaction(Hostel_Accomodation_Sytem.Application.Transaction.Command.CreateTransaction.CreateTransactionCommand) on controller Hostel_Accomodation_System.Controller.TransactionController (Hostel Accomodation System.Api).
+2026-05-15 12:44:42.855 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-15 12:44:43.004 +05:45 [INF] Executed DbCommand (4ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-15 12:44:49.494 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api) in 6698.4138ms
+2026-05-15 12:44:49.494 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api)'
+2026-05-15 12:44:49.525 +05:45 [ERR] An unhandled exception has occurred while executing the request.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Hostel_Accomodation_System.Middleware.GlobalMiddlewareHanlder.InvokeAsync(HttpContext context, RequestDelegate next) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/Middleware/GlobalMiddlewareHanlder.cs:line 15
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.InterfaceMiddlewareBinder.<>c__DisplayClass2_0.<<CreateMiddleware>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-15 12:44:49.526 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateTransaction - 500 null text/plain; charset=utf-8 6769.0732ms
+2026-05-15 12:44:55.962 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateTransaction - application/json 184
+2026-05-15 12:44:55.964 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api)'
+2026-05-15 12:44:55.965 +05:45 [INF] Route matched with {action = "CreateTransaction", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateTransaction(Hostel_Accomodation_Sytem.Application.Transaction.Command.CreateTransaction.CreateTransactionCommand) on controller Hostel_Accomodation_System.Controller.TransactionController (Hostel Accomodation System.Api).
+2026-05-15 12:44:55.970 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-15 12:44:56.077 +05:45 [INF] Executed DbCommand (99ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-15 12:45:09.205 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-15 12:45:09.293 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-15 12:45:09.295 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 12:45:09.295 +05:45 [INF] Hosting environment: Development
+2026-05-15 12:45:09.295 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-15 12:45:09.674 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-15 12:45:09.771 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 95.933ms
+2026-05-15 12:45:10.250 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-15 12:45:10.324 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 74.9956ms
+2026-05-15 12:45:13.737 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateTransaction - application/json 184
+2026-05-15 12:45:13.745 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-15 12:45:13.841 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api)'
+2026-05-15 12:45:13.853 +05:45 [INF] Route matched with {action = "CreateTransaction", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateTransaction(Hostel_Accomodation_Sytem.Application.Transaction.Command.CreateTransaction.CreateTransactionCommand) on controller Hostel_Accomodation_System.Controller.TransactionController (Hostel Accomodation System.Api).
+2026-05-15 12:45:13.856 +05:45 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-05-15 12:45:14.014 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-15 12:45:15.041 +05:45 [INF] Executed DbCommand (59ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-15 12:45:25.477 +05:45 [INF] Executed DbCommand (10ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Transactions" ("TransactionId", "BookingId", "CustomerId", "PaymentId", "Remarks")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2026-05-15 12:45:27.427 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.CreatedAtActionResult in 13407.5768ms.
+2026-05-15 12:45:27.436 +05:45 [INF] Executing CreatedAtActionResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Transaction.Command.CreateTransaction.CreateTransactionCommand'.
+2026-05-15 12:45:27.464 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api) in 13608.556ms
+2026-05-15 12:45:27.465 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.TransactionController.CreateTransaction (Hostel Accomodation System.Api)'
+2026-05-15 12:45:27.477 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateTransaction - 201 null application/json; charset=utf-8 13739.4003ms
+2026-05-15 12:45:58.512 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllTransactions?pageIndex=1&pageSize=5 - null null
+2026-05-15 12:45:58.517 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api)'
+2026-05-15 12:45:58.520 +05:45 [INF] Route matched with {action = "GetAllTransactions", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllTransactions(Hostel_Accomodation_Sytem.Application.Transaction.Queries.GetAllTransaction.GetAllTransactionCommand) on controller Hostel_Accomodation_System.Controller.TransactionController (Hostel Accomodation System.Api).
+2026-05-15 12:45:58.537 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-15 12:45:58.647 +05:45 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT t."TransactionId", t."BookingId", t."CustomerId", t."PaymentId", t."Remarks", b."BookingId", b."BookingDate", b."CheckInDate", b."CheckOutDate", b."CustomerId", t0."Id", t0."AccessFailedCount", t0."Address", t0."ConcurrencyStamp", t0."Discriminator", t0."Email", t0."EmailConfirmed", t0."FirstName", t0."Gender", t0."LastName", t0."LockoutEnabled", t0."LockoutEnd", t0."NormalizedEmail", t0."NormalizedUserName", t0."PasswordHash", t0."PhoneNumber", t0."PhoneNumberConfirmed", t0."SecurityStamp", t0."TwoFactorEnabled", t0."UserName", p."PaymentId", t1."EmployeesId", t1."TransactionsTransactionId", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName", t1."HostelId", p."BookingId", p."CustomerId", p."NoofNights", p."Room_Price", p."TotalPayments"
+FROM "Transactions" AS t
+INNER JOIN "Bookings" AS b ON t."BookingId" = b."BookingId"
+INNER JOIN (
+    SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+    FROM "AspNetUsers" AS a
+    WHERE a."Discriminator" = 'Customer'
+) AS t0 ON t."CustomerId" = t0."Id"
+INNER JOIN "Payments" AS p ON t."PaymentId" = p."PaymentId"
+LEFT JOIN (
+    SELECT e."EmployeesId", e."TransactionsTransactionId", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName", t2."HostelId"
+    FROM "EmployeeTransaction" AS e
+    INNER JOIN (
+        SELECT a0."Id", a0."AccessFailedCount", a0."Address", a0."ConcurrencyStamp", a0."Discriminator", a0."Email", a0."EmailConfirmed", a0."FirstName", a0."Gender", a0."LastName", a0."LockoutEnabled", a0."LockoutEnd", a0."NormalizedEmail", a0."NormalizedUserName", a0."PasswordHash", a0."PhoneNumber", a0."PhoneNumberConfirmed", a0."SecurityStamp", a0."TwoFactorEnabled", a0."UserName", a0."HostelId"
+        FROM "AspNetUsers" AS a0
+        WHERE a0."Discriminator" = 'Employee'
+    ) AS t2 ON e."EmployeesId" = t2."Id"
+) AS t1 ON t."TransactionId" = t1."TransactionsTransactionId"
+ORDER BY t."TransactionId", b."BookingId", t0."Id", p."PaymentId", t1."EmployeesId", t1."TransactionsTransactionId"
+2026-05-15 12:45:58.662 +05:45 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Transactions" AS t
+2026-05-15 12:45:58.666 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 128.2522ms.
+2026-05-15 12:45:58.666 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Transaction.DTO.ReadTransactionDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-15 12:45:58.675 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api) in 154.7543ms
+2026-05-15 12:45:58.675 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api)'
+2026-05-15 12:45:58.675 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllTransactions?pageIndex=1&pageSize=5 - 200 null application/json; charset=utf-8 162.2523ms
+2026-05-15 12:46:03.199 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllTransactions?pageIndex=1&pageSize=5 - null null
+2026-05-15 12:46:03.201 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api)'
+2026-05-15 12:46:03.201 +05:45 [INF] Route matched with {action = "GetAllTransactions", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllTransactions(Hostel_Accomodation_Sytem.Application.Transaction.Queries.GetAllTransaction.GetAllTransactionCommand) on controller Hostel_Accomodation_System.Controller.TransactionController (Hostel Accomodation System.Api).
+2026-05-15 12:46:03.212 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-15 12:46:03.224 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT t."TransactionId", t."BookingId", t."CustomerId", t."PaymentId", t."Remarks", b."BookingId", b."BookingDate", b."CheckInDate", b."CheckOutDate", b."CustomerId", t0."Id", t0."AccessFailedCount", t0."Address", t0."ConcurrencyStamp", t0."Discriminator", t0."Email", t0."EmailConfirmed", t0."FirstName", t0."Gender", t0."LastName", t0."LockoutEnabled", t0."LockoutEnd", t0."NormalizedEmail", t0."NormalizedUserName", t0."PasswordHash", t0."PhoneNumber", t0."PhoneNumberConfirmed", t0."SecurityStamp", t0."TwoFactorEnabled", t0."UserName", p."PaymentId", t1."EmployeesId", t1."TransactionsTransactionId", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName", t1."HostelId", p."BookingId", p."CustomerId", p."NoofNights", p."Room_Price", p."TotalPayments"
+FROM "Transactions" AS t
+INNER JOIN "Bookings" AS b ON t."BookingId" = b."BookingId"
+INNER JOIN (
+    SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+    FROM "AspNetUsers" AS a
+    WHERE a."Discriminator" = 'Customer'
+) AS t0 ON t."CustomerId" = t0."Id"
+INNER JOIN "Payments" AS p ON t."PaymentId" = p."PaymentId"
+LEFT JOIN (
+    SELECT e."EmployeesId", e."TransactionsTransactionId", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName", t2."HostelId"
+    FROM "EmployeeTransaction" AS e
+    INNER JOIN (
+        SELECT a0."Id", a0."AccessFailedCount", a0."Address", a0."ConcurrencyStamp", a0."Discriminator", a0."Email", a0."EmailConfirmed", a0."FirstName", a0."Gender", a0."LastName", a0."LockoutEnabled", a0."LockoutEnd", a0."NormalizedEmail", a0."NormalizedUserName", a0."PasswordHash", a0."PhoneNumber", a0."PhoneNumberConfirmed", a0."SecurityStamp", a0."TwoFactorEnabled", a0."UserName", a0."HostelId"
+        FROM "AspNetUsers" AS a0
+        WHERE a0."Discriminator" = 'Employee'
+    ) AS t2 ON e."EmployeesId" = t2."Id"
+) AS t1 ON t."TransactionId" = t1."TransactionsTransactionId"
+ORDER BY t."TransactionId", b."BookingId", t0."Id", p."PaymentId", t1."EmployeesId", t1."TransactionsTransactionId"
+2026-05-15 12:46:03.225 +05:45 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Transactions" AS t
+2026-05-15 12:46:03.227 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 15.6957ms.
+2026-05-15 12:46:03.228 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Transaction.DTO.ReadTransactionDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-15 12:46:03.228 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api) in 26.9565ms
+2026-05-15 12:46:03.228 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api)'
+2026-05-15 12:46:03.228 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllTransactions?pageIndex=1&pageSize=5 - 200 null application/json; charset=utf-8 29.4382ms
+2026-05-15 12:47:05.458 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-15 12:47:05.546 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-15 12:47:05.548 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 12:47:05.548 +05:45 [INF] Hosting environment: Development
+2026-05-15 12:47:05.548 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-15 12:47:05.970 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-15 12:47:06.066 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 95.6215ms
+2026-05-15 12:47:06.102 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-15 12:47:06.170 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 68.9262ms
+2026-05-15 12:47:10.962 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllTransactions?pageIndex=1&pageSize=5 - null null
+2026-05-15 12:47:10.967 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-15 12:47:11.075 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api)'
+2026-05-15 12:47:11.088 +05:45 [INF] Route matched with {action = "GetAllTransactions", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllTransactions(Hostel_Accomodation_Sytem.Application.Transaction.Queries.GetAllTransaction.GetAllTransactionCommand) on controller Hostel_Accomodation_System.Controller.TransactionController (Hostel Accomodation System.Api).
+2026-05-15 12:47:11.091 +05:45 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-05-15 12:47:11.218 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-15 12:47:12.289 +05:45 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT t."TransactionId", t."BookingId", t."CustomerId", t."PaymentId", t."Remarks", b."BookingId", b."BookingDate", b."CheckInDate", b."CheckOutDate", b."CustomerId", p."PaymentId", t0."EmployeesId", t0."TransactionsTransactionId", t0."Id", t0."AccessFailedCount", t0."Address", t0."ConcurrencyStamp", t0."Discriminator", t0."Email", t0."EmailConfirmed", t0."FirstName", t0."Gender", t0."LastName", t0."LockoutEnabled", t0."LockoutEnd", t0."NormalizedEmail", t0."NormalizedUserName", t0."PasswordHash", t0."PhoneNumber", t0."PhoneNumberConfirmed", t0."SecurityStamp", t0."TwoFactorEnabled", t0."UserName", t0."HostelId", p."BookingId", p."CustomerId", p."NoofNights", p."Room_Price", p."TotalPayments"
+FROM "Transactions" AS t
+INNER JOIN "Bookings" AS b ON t."BookingId" = b."BookingId"
+INNER JOIN "Payments" AS p ON t."PaymentId" = p."PaymentId"
+LEFT JOIN (
+    SELECT e."EmployeesId", e."TransactionsTransactionId", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName", t1."HostelId"
+    FROM "EmployeeTransaction" AS e
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Employee'
+    ) AS t1 ON e."EmployeesId" = t1."Id"
+) AS t0 ON t."TransactionId" = t0."TransactionsTransactionId"
+ORDER BY t."TransactionId", b."BookingId", p."PaymentId", t0."EmployeesId", t0."TransactionsTransactionId"
+2026-05-15 12:47:12.401 +05:45 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Transactions" AS t
+2026-05-15 12:47:12.410 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1190.2064ms.
+2026-05-15 12:47:12.414 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Transaction.DTO.ReadTransactionDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-15 12:47:12.451 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api) in 1361.8175ms
+2026-05-15 12:47:12.451 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.TransactionController.GetAllTransactions (Hostel Accomodation System.Api)'
+2026-05-15 12:47:12.455 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllTransactions?pageIndex=1&pageSize=5 - 200 null application/json; charset=utf-8 1492.6842ms

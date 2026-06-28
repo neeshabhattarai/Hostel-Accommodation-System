@@ -1,0 +1,26 @@
+2026-05-21 21:28:08.931 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-21 21:28:08.994 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-21 21:28:08.996 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-21 21:28:08.996 +05:45 [INF] Hosting environment: Development
+2026-05-21 21:28:08.996 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-21 21:28:11.229 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-21 21:28:11.396 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 167.9108ms
+2026-05-21 21:28:11.586 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-21 21:28:11.612 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/apple-touch-icon-precomposed.png - null null
+2026-05-21 21:28:11.615 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/apple-touch-icon.png - null null
+2026-05-21 21:28:11.617 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-21 21:28:11.619 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/favicon.ico - null null
+2026-05-21 21:28:11.619 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/favicon-16x16.png - null null
+2026-05-21 21:28:11.621 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/favicon-32x32.png - null null
+2026-05-21 21:28:11.626 +05:45 [INF] Sending file. Request path: '/favicon-16x16.png'. Physical path: 'N/A'
+2026-05-21 21:28:11.626 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/favicon-16x16.png - 200 665 image/png 6.7219ms
+2026-05-21 21:28:11.626 +05:45 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-05-21 21:28:11.627 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/favicon-32x32.png - 200 628 image/png 5.974ms
+2026-05-21 21:28:11.656 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/apple-touch-icon.png - 404 0 null 40.2788ms
+2026-05-21 21:28:11.656 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/apple-touch-icon-precomposed.png - 404 0 null 43.4163ms
+2026-05-21 21:28:11.656 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/favicon.ico - 404 0 null 36.9537ms
+2026-05-21 21:28:11.657 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/apple-touch-icon-precomposed.png, Response status code: 404
+2026-05-21 21:28:11.657 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/apple-touch-icon.png, Response status code: 404
+2026-05-21 21:28:11.657 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/favicon.ico, Response status code: 404
+2026-05-21 21:28:11.705 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 120.3964ms
+2026-05-21 22:46:44.784 +05:45 [INF] Application is shutting down...

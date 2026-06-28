@@ -1,0 +1,1167 @@
+2026-05-27 21:04:39.160 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-27 21:04:39.231 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-27 21:04:39.233 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-27 21:04:39.233 +05:45 [INF] Hosting environment: Development
+2026-05-27 21:04:39.234 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-27 21:04:41.361 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-27 21:04:41.538 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 178.1964ms
+2026-05-27 21:04:42.687 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-27 21:04:42.763 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 76.897ms
+2026-05-27 21:09:43.010 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-27 21:09:43.016 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 6.9091ms
+2026-05-27 21:09:43.115 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-27 21:09:43.140 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 24.5565ms
+2026-05-27 21:14:05.591 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/Login - null 0
+2026-05-27 21:14:05.598 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-27 21:14:05.599 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:14:05.602 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/Login - 204 null null 10.8037ms
+2026-05-27 21:14:05.603 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 62
+2026-05-27 21:14:05.608 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:14:05.654 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:14:05.670 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-27 21:14:05.802 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:14:06.732 +05:45 [INF] Executed DbCommand (53ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-27 21:14:06.964 +05:45 [INF] Executed DbCommand (21ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Boolean), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshTokens" ("Expires", "IsRevoked", "IsUsed", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4)
+RETURNING "Id";
+2026-05-27 21:14:06.984 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1178.7698ms.
+2026-05-27 21:14:06.991 +05:45 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-27 21:14:07.020 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 1347.6711ms
+2026-05-27 21:14:07.021 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:14:07.034 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 200 null application/json; charset=utf-8 1430.1587ms
+2026-05-27 21:14:09.322 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:14:09.324 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:14:09.326 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:14:09.339 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:14:09.350 +05:45 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-05-27 21:14:09.364 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:14:09.549 +05:45 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-05-27 21:14:09.565 +05:45 [INF] Executed DbCommand (12ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:14:09.586 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 221.8476ms.
+2026-05-27 21:14:09.586 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:14:09.597 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 256.9515ms
+2026-05-27 21:14:09.597 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:14:09.597 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 274.8167ms
+2026-05-27 21:14:09.611 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:14:09.614 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 3.7156ms
+2026-05-27 21:14:09.615 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:14:11.282 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/create-checkout-session - null 0
+2026-05-27 21:14:11.282 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:14:11.283 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/create-checkout-session - 204 null null 1.3926ms
+2026-05-27 21:14:11.286 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 190
+2026-05-27 21:14:11.286 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:14:11.287 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 0.6506ms
+2026-05-27 21:14:11.287 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:18:46.586 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/create-checkout-session - null 0
+2026-05-27 21:18:46.588 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:18:46.590 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/create-checkout-session - 204 null null 4.3802ms
+2026-05-27 21:18:46.592 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:18:46.592 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:18:46.592 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 0.9082ms
+2026-05-27 21:18:46.593 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:18:47.948 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:18:47.948 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:18:47.949 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 1.0708ms
+2026-05-27 21:18:47.949 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:18:48.813 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:18:48.814 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:18:48.816 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 2.4457ms
+2026-05-27 21:18:48.817 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:18:49.059 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:18:49.060 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:18:49.060 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 0.3749ms
+2026-05-27 21:18:49.060 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:18:49.280 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:18:49.280 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:18:49.281 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 0.9624ms
+2026-05-27 21:18:49.281 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:19:01.565 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/Login - null 0
+2026-05-27 21:19:01.566 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:19:01.566 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/Login - 204 null null 0.9802ms
+2026-05-27 21:19:01.568 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 62
+2026-05-27 21:19:01.569 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:19:01.569 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:19:01.570 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-27 21:19:01.583 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:19:01.605 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-27 21:19:01.667 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Boolean), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshTokens" ("Expires", "IsRevoked", "IsUsed", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4)
+RETURNING "Id";
+2026-05-27 21:19:01.667 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 83.7685ms.
+2026-05-27 21:19:01.667 +05:45 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-27 21:19:01.667 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 97.4593ms
+2026-05-27 21:19:01.667 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:19:01.667 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 200 null application/json; charset=utf-8 98.9015ms
+2026-05-27 21:19:04.516 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:19:04.518 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:19:04.518 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:19:04.518 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:19:04.519 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:19:04.524 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:19:04.526 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 6.6283ms.
+2026-05-27 21:19:04.526 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:19:04.527 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 8.5701ms
+2026-05-27 21:19:04.527 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:19:04.527 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 11.0894ms
+2026-05-27 21:19:04.535 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:19:04.535 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 0.2163ms
+2026-05-27 21:19:04.535 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:19:05.763 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/create-checkout-session - null 0
+2026-05-27 21:19:05.763 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:19:05.763 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/create-checkout-session - 204 null null 0.466ms
+2026-05-27 21:19:05.766 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:19:05.766 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:19:05.766 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 0.5324ms
+2026-05-27 21:19:05.766 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:19:07.131 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:19:07.131 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:19:07.132 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 0.8151ms
+2026-05-27 21:19:07.132 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:19:07.731 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:19:07.731 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:19:07.731 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 0.6366ms
+2026-05-27 21:19:07.731 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:19:07.930 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:19:07.931 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:19:07.931 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 0.9357ms
+2026-05-27 21:19:07.931 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:19:08.114 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:19:08.114 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:19:08.114 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 0.5563ms
+2026-05-27 21:19:08.114 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:20:14.558 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/webhook - null 0
+2026-05-27 21:20:14.560 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:20:14.560 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/webhook - 204 null null 1.7805ms
+2026-05-27 21:20:14.562 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/webhook - application/json 168
+2026-05-27 21:20:14.562 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:20:14.562 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api)'
+2026-05-27 21:20:14.568 +05:45 [INF] Route matched with {action = "Get", controller = "StripeWebHook"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get() on controller Hostel_Accomodation_System.Controller.StripeWebHook (Hostel Accomodation System.Api).
+2026-05-27 21:20:14.573 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:20:14.589 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api) in 20.2778ms
+2026-05-27 21:20:14.589 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api)'
+2026-05-27 21:20:14.590 +05:45 [ERR] An unhandled exception has occurred while executing the request.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Hostel_Accomodation_System.Middleware.GlobalMiddlewareHanlder.InvokeAsync(HttpContext context, RequestDelegate next) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/Middleware/GlobalMiddlewareHanlder.cs:line 15
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.InterfaceMiddlewareBinder.<>c__DisplayClass2_0.<<CreateMiddleware>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-27 21:20:14.603 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/webhook - 500 null text/plain; charset=utf-8 41.1463ms
+2026-05-27 21:21:28.920 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:21:28.922 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 2.1097ms
+2026-05-27 21:21:28.922 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:22:07.101 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/webhook - null 0
+2026-05-27 21:22:07.102 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:22:07.103 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/webhook - 204 null null 1.6129ms
+2026-05-27 21:22:07.106 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/webhook - application/json 168
+2026-05-27 21:22:07.106 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:22:07.132 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-27 21:22:07.134 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-27 21:22:07.135 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api)'
+2026-05-27 21:22:07.135 +05:45 [INF] Route matched with {action = "Get", controller = "StripeWebHook"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get() on controller Hostel_Accomodation_System.Controller.StripeWebHook (Hostel Accomodation System.Api).
+2026-05-27 21:22:07.137 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:22:07.138 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api) in 3.2439ms
+2026-05-27 21:22:07.138 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api)'
+2026-05-27 21:22:07.139 +05:45 [ERR] An unhandled exception has occurred while executing the request.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Hostel_Accomodation_System.Middleware.GlobalMiddlewareHanlder.InvokeAsync(HttpContext context, RequestDelegate next) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/Middleware/GlobalMiddlewareHanlder.cs:line 15
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.InterfaceMiddlewareBinder.<>c__DisplayClass2_0.<<CreateMiddleware>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-27 21:22:07.140 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/webhook - 500 null text/plain; charset=utf-8 34.1423ms
+2026-05-27 21:22:10.296 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:22:10.296 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:22:10.297 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:22:10.297 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:22:10.302 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:22:10.326 +05:45 [INF] Executed DbCommand (6ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:22:10.327 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 24.8566ms.
+2026-05-27 21:22:10.327 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:22:10.328 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 30.7171ms
+2026-05-27 21:22:10.328 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:22:10.328 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 32.0367ms
+2026-05-27 21:22:10.337 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:22:10.337 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 0.3102ms
+2026-05-27 21:22:10.337 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:22:11.495 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/webhook - application/json 168
+2026-05-27 21:22:11.496 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:22:11.496 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-27 21:22:11.496 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-27 21:22:11.496 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api)'
+2026-05-27 21:22:11.496 +05:45 [INF] Route matched with {action = "Get", controller = "StripeWebHook"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get() on controller Hostel_Accomodation_System.Controller.StripeWebHook (Hostel Accomodation System.Api).
+2026-05-27 21:22:11.500 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:22:11.501 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api) in 4.7721ms
+2026-05-27 21:22:11.501 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api)'
+2026-05-27 21:22:11.502 +05:45 [ERR] An unhandled exception has occurred while executing the request.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Hostel_Accomodation_System.Middleware.GlobalMiddlewareHanlder.InvokeAsync(HttpContext context, RequestDelegate next) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/Middleware/GlobalMiddlewareHanlder.cs:line 15
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.InterfaceMiddlewareBinder.<>c__DisplayClass2_0.<<CreateMiddleware>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-27 21:22:11.503 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/webhook - 500 null text/plain; charset=utf-8 7.6647ms
+2026-05-27 21:22:23.983 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/Login - null 0
+2026-05-27 21:22:23.983 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:22:23.984 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/Login - 204 null null 0.3499ms
+2026-05-27 21:22:23.985 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 62
+2026-05-27 21:22:23.985 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:22:23.985 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:22:23.985 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-27 21:22:23.995 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:22:23.997 +05:45 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-27 21:22:24.047 +05:45 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Boolean), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshTokens" ("Expires", "IsRevoked", "IsUsed", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4)
+RETURNING "Id";
+2026-05-27 21:22:24.047 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 51.7932ms.
+2026-05-27 21:22:24.047 +05:45 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-27 21:22:24.047 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 62.2173ms
+2026-05-27 21:22:24.047 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:22:24.048 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 200 null application/json; charset=utf-8 62.6055ms
+2026-05-27 21:22:26.084 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:22:26.084 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:22:26.085 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:22:26.085 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:22:26.085 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:22:26.089 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:22:26.090 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 4.1573ms.
+2026-05-27 21:22:26.090 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:22:26.090 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 5.2334ms
+2026-05-27 21:22:26.090 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:22:26.090 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 6.1253ms
+2026-05-27 21:22:26.101 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:22:26.101 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 0.2316ms
+2026-05-27 21:22:26.101 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:22:27.151 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/webhook - null 0
+2026-05-27 21:22:27.151 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:22:27.152 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/webhook - 204 null null 0.768ms
+2026-05-27 21:22:27.154 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/webhook - application/json 168
+2026-05-27 21:22:27.154 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:22:27.200 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api)'
+2026-05-27 21:22:27.200 +05:45 [INF] Route matched with {action = "Get", controller = "StripeWebHook"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get() on controller Hostel_Accomodation_System.Controller.StripeWebHook (Hostel Accomodation System.Api).
+2026-05-27 21:22:27.201 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:22:27.201 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api) in 0.9118ms
+2026-05-27 21:22:27.202 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api)'
+2026-05-27 21:22:27.202 +05:45 [ERR] An unhandled exception has occurred while executing the request.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Hostel_Accomodation_System.Middleware.GlobalMiddlewareHanlder.InvokeAsync(HttpContext context, RequestDelegate next) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/Middleware/GlobalMiddlewareHanlder.cs:line 15
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.InterfaceMiddlewareBinder.<>c__DisplayClass2_0.<<CreateMiddleware>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-27 21:22:27.202 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/webhook - 500 null text/plain; charset=utf-8 48.4066ms
+2026-05-27 21:27:12.599 +05:45 [INF] Application is shutting down...
+2026-05-27 21:27:16.793 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-27 21:27:16.845 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-27 21:27:16.846 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-27 21:27:16.847 +05:45 [INF] Hosting environment: Development
+2026-05-27 21:27:16.847 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-27 21:27:17.046 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-27 21:27:17.110 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 64.6432ms
+2026-05-27 21:27:17.604 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-27 21:27:17.671 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 67.75ms
+2026-05-27 21:27:24.806 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:27:24.810 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-27 21:27:24.810 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:27:24.841 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:27:24.856 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:27:24.859 +05:45 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-05-27 21:27:24.875 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:27:25.829 +05:45 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-05-27 21:27:26.035 +05:45 [INF] Executed DbCommand (53ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:27:26.101 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1223.0433ms.
+2026-05-27 21:27:26.107 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:27:26.168 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 1309.6999ms
+2026-05-27 21:27:26.168 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:27:26.178 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 1372.5016ms
+2026-05-27 21:27:26.193 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:27:26.196 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 2.5274ms
+2026-05-27 21:27:26.196 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:27:27.684 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/webhook - null 0
+2026-05-27 21:27:27.687 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:27:27.691 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/webhook - 204 null null 6.8501ms
+2026-05-27 21:27:27.694 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/webhook - application/json 168
+2026-05-27 21:27:27.694 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:27:27.723 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-27 21:27:27.730 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-27 21:27:27.731 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api)'
+2026-05-27 21:27:27.735 +05:45 [INF] Route matched with {action = "Get", controller = "StripeWebHook"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get() on controller Hostel_Accomodation_System.Controller.StripeWebHook (Hostel Accomodation System.Api).
+2026-05-27 21:27:27.742 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:27:27.745 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api) in 9.9183ms
+2026-05-27 21:27:27.745 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.Get (Hostel Accomodation System.Api)'
+2026-05-27 21:27:27.746 +05:45 [ERR] An unhandled exception has occurred while executing the request.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Hostel_Accomodation_System.Middleware.GlobalMiddlewareHanlder.InvokeAsync(HttpContext context, RequestDelegate next) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/Middleware/GlobalMiddlewareHanlder.cs:line 15
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.InterfaceMiddlewareBinder.<>c__DisplayClass2_0.<<CreateMiddleware>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-27 21:27:27.750 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/webhook - 500 null text/plain; charset=utf-8 55.6523ms
+2026-05-27 21:31:40.276 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:31:40.281 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 5.3875ms
+2026-05-27 21:31:40.282 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:32:13.345 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:32:13.356 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 10.0228ms
+2026-05-27 21:32:13.356 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:33:04.563 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/create-checkout-session - null 0
+2026-05-27 21:33:04.564 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:33:04.565 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/create-checkout-session - 204 null null 1.7686ms
+2026-05-27 21:33:04.566 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:33:04.566 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:33:04.567 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-27 21:33:04.567 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-27 21:33:04.567 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 1.8634ms
+2026-05-27 21:33:04.568 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:33:06.248 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:33:06.249 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:33:06.249 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-27 21:33:06.250 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-27 21:33:06.250 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 1.5828ms
+2026-05-27 21:33:06.250 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:33:13.258 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/Login - null 0
+2026-05-27 21:33:13.260 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:33:13.260 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/Login - 204 null null 1.9495ms
+2026-05-27 21:33:13.262 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 63
+2026-05-27 21:33:13.263 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:33:13.263 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:33:13.275 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-27 21:33:13.320 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:33:13.364 +05:45 [INF] Executed DbCommand (5ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-27 21:33:13.433 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.UnauthorizedResult in 112.712ms.
+2026-05-27 21:33:13.433 +05:45 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-05-27 21:33:13.447 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 171.8304ms
+2026-05-27 21:33:13.448 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:33:13.448 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 401 null application/problem+json; charset=utf-8 186.1807ms
+2026-05-27 21:33:21.618 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/Login - null 0
+2026-05-27 21:33:21.619 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:33:21.619 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/Login - 204 null null 0.8926ms
+2026-05-27 21:33:21.621 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 62
+2026-05-27 21:33:21.621 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:33:21.621 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:33:21.622 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-27 21:33:21.632 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:33:21.685 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-27 21:33:21.832 +05:45 [INF] Executed DbCommand (8ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Boolean), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshTokens" ("Expires", "IsRevoked", "IsUsed", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4)
+RETURNING "Id";
+2026-05-27 21:33:21.846 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 214.0439ms.
+2026-05-27 21:33:21.846 +05:45 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType3`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-27 21:33:21.853 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 231.4022ms
+2026-05-27 21:33:21.853 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:33:21.853 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 200 null application/json; charset=utf-8 232.4163ms
+2026-05-27 21:33:23.769 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:33:23.771 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:33:23.771 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:33:23.781 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:33:23.784 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:33:23.795 +05:45 [INF] Executed DbCommand (7ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:33:23.800 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 15.818ms.
+2026-05-27 21:33:23.801 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:33:23.810 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 28.5108ms
+2026-05-27 21:33:23.810 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:33:23.810 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 41.0242ms
+2026-05-27 21:33:23.829 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:33:23.830 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 0.4953ms
+2026-05-27 21:33:23.830 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:33:25.226 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/create-checkout-session - null 0
+2026-05-27 21:33:25.226 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:33:25.227 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/create-checkout-session - 204 null null 0.5416ms
+2026-05-27 21:33:25.229 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:33:25.229 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:33:25.279 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 50.1615ms
+2026-05-27 21:33:25.279 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:33:26.463 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:33:26.463 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:33:26.466 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 3.4485ms
+2026-05-27 21:33:26.467 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:33:27.178 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:33:27.178 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:33:27.178 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 0.7182ms
+2026-05-27 21:33:27.178 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:34:34.318 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/create-checkout-session - null 0
+2026-05-27 21:34:34.319 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:34:34.319 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/create-checkout-session - 204 null null 1.8446ms
+2026-05-27 21:34:34.323 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:34:34.332 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:34:34.333 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-27 21:34:34.334 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-27 21:34:34.334 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 11.4672ms
+2026-05-27 21:34:34.335 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:34:35.049 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:34:35.049 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:34:35.050 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-27 21:34:35.050 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-27 21:34:35.051 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 2.029ms
+2026-05-27 21:34:35.051 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:34:35.265 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - application/json 168
+2026-05-27 21:34:35.266 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:34:35.266 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-27 21:34:35.266 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-27 21:34:35.267 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/create-checkout-session - 404 0 null 1.3453ms
+2026-05-27 21:34:35.267 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST http://localhost:5109/api/stripe/create-checkout-session, Response status code: 404
+2026-05-27 21:34:38.300 +05:45 [INF] Application is shutting down...
+2026-05-27 21:34:41.579 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-27 21:34:41.629 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-27 21:34:41.631 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-27 21:34:41.631 +05:45 [INF] Hosting environment: Development
+2026-05-27 21:34:41.631 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-27 21:34:42.084 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-27 21:34:42.148 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 64.7427ms
+2026-05-27 21:34:42.650 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-27 21:34:42.719 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 69.1412ms
+2026-05-27 21:35:47.624 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-27 21:35:47.627 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 2.964ms
+2026-05-27 21:35:47.669 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-27 21:35:47.691 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.3604ms
+2026-05-27 21:36:27.084 +05:45 [INF] Application is shutting down...
+2026-05-27 21:36:28.140 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-27 21:36:28.191 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-27 21:36:28.192 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-27 21:36:28.192 +05:45 [INF] Hosting environment: Development
+2026-05-27 21:36:28.192 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-27 21:36:28.655 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-27 21:36:28.713 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 59.4641ms
+2026-05-27 21:36:28.814 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-27 21:36:28.892 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 79.0958ms
+2026-05-27 21:37:14.729 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - null 0
+2026-05-27 21:37:14.740 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-27 21:37:14.743 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:37:14.746 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - 204 null null 17.3812ms
+2026-05-27 21:37:14.750 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - application/json 168
+2026-05-27 21:37:14.758 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:37:14.804 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-27 21:37:14.810 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-27 21:37:14.812 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api)'
+2026-05-27 21:37:14.829 +05:45 [INF] Route matched with {action = "CreateCheckoutSession", controller = "StripeWebHook"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateCheckoutSession(Hostel_Accomodation_System.Constant.CheckoutRequest) on controller Hostel_Accomodation_System.Controller.StripeWebHook (Hostel Accomodation System.Api).
+2026-05-27 21:37:14.962 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:37:17.543 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2578.1217ms.
+2026-05-27 21:37:17.548 +05:45 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-27 21:37:17.566 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api) in 2734.9526ms
+2026-05-27 21:37:17.567 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api)'
+2026-05-27 21:37:17.572 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - 200 null application/json; charset=utf-8 2822.2439ms
+2026-05-27 21:37:34.231 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:37:34.232 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:37:34.234 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:37:34.244 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:37:34.256 +05:45 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-05-27 21:37:34.267 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:37:35.124 +05:45 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-05-27 21:37:35.316 +05:45 [INF] Executed DbCommand (54ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:37:35.379 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1112.503ms.
+2026-05-27 21:37:35.380 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:37:35.390 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 1146.3222ms
+2026-05-27 21:37:35.391 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:37:35.397 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 1166.2113ms
+2026-05-27 21:37:35.401 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:37:35.402 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 1.7748ms
+2026-05-27 21:37:35.403 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:39:39.011 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:39:39.017 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 6.2559ms
+2026-05-27 21:39:39.018 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:41:38.100 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:41:38.110 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:41:38.115 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:41:38.116 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:41:38.125 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:41:38.167 +05:45 [INF] Executed DbCommand (9ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:41:38.171 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 45.3629ms.
+2026-05-27 21:41:38.171 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:41:38.171 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 54.645ms
+2026-05-27 21:41:38.171 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:41:38.172 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 71.8055ms
+2026-05-27 21:41:38.178 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:41:38.179 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 0.2636ms
+2026-05-27 21:41:38.179 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:42:16.277 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:42:16.277 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:42:16.277 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:42:16.277 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:42:16.280 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:42:16.335 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:42:16.335 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 55.2908ms.
+2026-05-27 21:42:16.335 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:42:16.335 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 57.7891ms
+2026-05-27 21:42:16.335 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:42:16.336 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 58.905ms
+2026-05-27 21:42:16.341 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:42:16.342 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 0.2405ms
+2026-05-27 21:42:16.342 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:42:19.265 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:42:19.265 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:42:19.265 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:42:19.265 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:42:19.266 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:42:19.270 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:42:19.271 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 5.0111ms.
+2026-05-27 21:42:19.271 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:42:19.272 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 6.6195ms
+2026-05-27 21:42:19.272 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:42:19.272 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 7.4382ms
+2026-05-27 21:42:19.276 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:42:19.276 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 0.2285ms
+2026-05-27 21:42:19.276 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:45:58.496 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:45:58.502 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 6.2607ms
+2026-05-27 21:45:58.503 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:46:07.075 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/Login - null 0
+2026-05-27 21:46:07.076 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:46:07.077 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/Login - 204 null null 1.9625ms
+2026-05-27 21:46:07.079 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 63
+2026-05-27 21:46:07.079 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:46:07.079 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:46:07.090 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-27 21:46:07.106 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:46:07.138 +05:45 [INF] Executed DbCommand (4ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-27 21:46:07.214 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.UnauthorizedResult in 108.4822ms.
+2026-05-27 21:46:07.215 +05:45 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-05-27 21:46:07.230 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 139.662ms
+2026-05-27 21:46:07.230 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:46:07.231 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 401 null application/problem+json; charset=utf-8 152.2555ms
+2026-05-27 21:46:13.541 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/Login - null 0
+2026-05-27 21:46:13.542 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:46:13.542 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/Login - 204 null null 1.2368ms
+2026-05-27 21:46:13.544 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 62
+2026-05-27 21:46:13.544 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:46:13.545 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:46:13.545 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-27 21:46:13.554 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:46:13.559 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-27 21:46:13.732 +05:45 [INF] Executed DbCommand (8ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Boolean), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshTokens" ("Expires", "IsRevoked", "IsUsed", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4)
+RETURNING "Id";
+2026-05-27 21:46:13.744 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 189.3085ms.
+2026-05-27 21:46:13.744 +05:45 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType3`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-27 21:46:13.747 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 201.716ms
+2026-05-27 21:46:13.747 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:46:13.747 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 200 null application/json; charset=utf-8 202.8681ms
+2026-05-27 21:46:15.906 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:46:15.907 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:46:15.908 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:46:15.908 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:46:15.909 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:46:15.932 +05:45 [INF] Executed DbCommand (20ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:46:15.934 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 24.1202ms.
+2026-05-27 21:46:15.934 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:46:15.934 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 25.8908ms
+2026-05-27 21:46:15.934 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:46:15.934 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 28.2602ms
+2026-05-27 21:46:15.947 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:46:15.948 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 0.4593ms
+2026-05-27 21:46:15.948 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:46:16.969 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - null 0
+2026-05-27 21:46:16.969 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:46:16.970 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - 204 null null 0.9199ms
+2026-05-27 21:46:16.973 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - application/json 168
+2026-05-27 21:46:16.973 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:46:17.024 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api)'
+2026-05-27 21:46:17.024 +05:45 [INF] Route matched with {action = "CreateCheckoutSession", controller = "StripeWebHook"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateCheckoutSession(Hostel_Accomodation_System.Constant.CheckoutRequest) on controller Hostel_Accomodation_System.Controller.StripeWebHook (Hostel Accomodation System.Api).
+2026-05-27 21:46:17.025 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:46:17.997 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 970.9458ms.
+2026-05-27 21:46:17.997 +05:45 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-27 21:46:17.998 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api) in 973.7132ms
+2026-05-27 21:46:17.998 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api)'
+2026-05-27 21:46:17.998 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - 200 null application/json; charset=utf-8 1025.5415ms
+2026-05-27 21:46:30.166 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:46:30.167 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:46:30.167 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:46:30.167 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:46:30.168 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:46:30.172 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:46:30.173 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 4.5557ms.
+2026-05-27 21:46:30.173 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:46:30.173 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 6.1202ms
+2026-05-27 21:46:30.174 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:46:30.174 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 7.4006ms
+2026-05-27 21:46:30.181 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:46:30.182 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 0.3488ms
+2026-05-27 21:46:30.182 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:46:31.754 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - null 0
+2026-05-27 21:46:31.754 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:46:31.755 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - 204 null null 0.818ms
+2026-05-27 21:46:31.758 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - application/json 168
+2026-05-27 21:46:31.759 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:46:31.762 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api)'
+2026-05-27 21:46:31.762 +05:45 [INF] Route matched with {action = "CreateCheckoutSession", controller = "StripeWebHook"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateCheckoutSession(Hostel_Accomodation_System.Constant.CheckoutRequest) on controller Hostel_Accomodation_System.Controller.StripeWebHook (Hostel Accomodation System.Api).
+2026-05-27 21:46:31.769 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:46:32.341 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 572.7512ms.
+2026-05-27 21:46:32.342 +05:45 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-27 21:46:32.343 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api) in 580.787ms
+2026-05-27 21:46:32.343 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api)'
+2026-05-27 21:46:32.343 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - 200 null application/json; charset=utf-8 584.748ms
+2026-05-27 21:50:48.981 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:50:48.985 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:50:48.987 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:50:48.987 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:50:48.990 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:50:49.002 +05:45 [INF] Executed DbCommand (6ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:50:49.005 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 14.1829ms.
+2026-05-27 21:50:49.005 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:50:49.006 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 18.3601ms
+2026-05-27 21:50:49.006 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:50:49.006 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 24.7835ms
+2026-05-27 21:50:49.012 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:50:49.012 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 0.2305ms
+2026-05-27 21:50:49.012 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:51:18.463 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - null 0
+2026-05-27 21:51:18.463 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:51:18.464 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - 204 null null 0.8063ms
+2026-05-27 21:51:18.466 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - application/json 237
+2026-05-27 21:51:18.466 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:51:18.468 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api)'
+2026-05-27 21:51:18.468 +05:45 [INF] Route matched with {action = "CreateCheckoutSession", controller = "StripeWebHook"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateCheckoutSession(Hostel_Accomodation_System.Constant.CheckoutRequest) on controller Hostel_Accomodation_System.Controller.StripeWebHook (Hostel Accomodation System.Api).
+2026-05-27 21:51:18.473 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:51:19.481 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1007.2183ms.
+2026-05-27 21:51:19.481 +05:45 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-27 21:51:19.482 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api) in 1013.5645ms
+2026-05-27 21:51:19.482 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api)'
+2026-05-27 21:51:19.482 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - 200 null application/json; charset=utf-8 1016.4316ms
+2026-05-27 21:51:32.151 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:51:32.152 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:51:32.152 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:51:32.152 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:51:32.152 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:51:32.165 +05:45 [INF] Executed DbCommand (7ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:51:32.166 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 13.4482ms.
+2026-05-27 21:51:32.166 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:51:32.166 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 14.0302ms
+2026-05-27 21:51:32.166 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:51:32.166 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 15.1294ms
+2026-05-27 21:51:32.177 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:51:32.177 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 0.5515ms
+2026-05-27 21:51:32.177 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:51:35.447 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/Login - null 0
+2026-05-27 21:51:35.447 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:51:35.447 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/Login - 204 null null 0.4212ms
+2026-05-27 21:51:35.448 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 63
+2026-05-27 21:51:35.448 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:51:35.448 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:51:35.448 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-27 21:51:35.465 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:51:35.468 +05:45 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-27 21:51:35.513 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.UnauthorizedResult in 47.2776ms.
+2026-05-27 21:51:35.513 +05:45 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-05-27 21:51:35.513 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 64.8982ms
+2026-05-27 21:51:35.513 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:51:35.513 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 401 null application/problem+json; charset=utf-8 65.3535ms
+2026-05-27 21:51:41.099 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/Login - null 0
+2026-05-27 21:51:41.099 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:51:41.100 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/Login - 204 null null 0.7981ms
+2026-05-27 21:51:41.102 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 62
+2026-05-27 21:51:41.102 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:51:41.102 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:51:41.103 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-27 21:51:41.105 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:51:41.109 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-27 21:51:41.184 +05:45 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Boolean), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshTokens" ("Expires", "IsRevoked", "IsUsed", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4)
+RETURNING "Id";
+2026-05-27 21:51:41.184 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 79.6762ms.
+2026-05-27 21:51:41.184 +05:45 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType3`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-27 21:51:41.185 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 81.8261ms
+2026-05-27 21:51:41.185 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-27 21:51:41.185 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 200 null application/json; charset=utf-8 82.909ms
+2026-05-27 21:51:42.884 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:51:42.884 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:51:42.884 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:51:42.885 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:51:42.886 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:51:42.892 +05:45 [INF] Executed DbCommand (3ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:51:42.893 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 7.0032ms.
+2026-05-27 21:51:42.893 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:51:42.894 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 8.7857ms
+2026-05-27 21:51:42.894 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:51:42.894 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 10.2479ms
+2026-05-27 21:51:42.904 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:51:42.905 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 0.4378ms
+2026-05-27 21:51:42.905 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:51:51.536 +05:45 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - null 0
+2026-05-27 21:51:51.537 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:51:51.537 +05:45 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - 204 null null 0.7045ms
+2026-05-27 21:51:51.538 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - application/json 237
+2026-05-27 21:51:51.538 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:51:51.539 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api)'
+2026-05-27 21:51:51.539 +05:45 [INF] Route matched with {action = "CreateCheckoutSession", controller = "StripeWebHook"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateCheckoutSession(Hostel_Accomodation_System.Constant.CheckoutRequest) on controller Hostel_Accomodation_System.Controller.StripeWebHook (Hostel Accomodation System.Api).
+2026-05-27 21:51:51.540 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:51:52.115 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 574.8927ms.
+2026-05-27 21:51:52.115 +05:45 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-27 21:51:52.116 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api) in 576.6272ms
+2026-05-27 21:51:52.116 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.StripeWebHook.CreateCheckoutSession (Hostel Accomodation System.Api)'
+2026-05-27 21:51:52.117 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/stripe/CreateCheckoutSession/create-checkout-session - 200 null application/json; charset=utf-8 578.6281ms
+2026-05-27 21:51:58.425 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - null null
+2026-05-27 21:51:58.426 +05:45 [INF] CORS policy execution successful.
+2026-05-27 21:51:58.426 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:51:58.426 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-27 21:51:58.427 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-27 21:51:58.431 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."BookingStatus", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."NoOfNights", t0."PaymentStatus", t0."RoomPrice", t0."TotalPayments", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."BookingStatus", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."NoOfNights", b0."PaymentStatus", b0."RoomPrice", b0."TotalPayments"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-27 21:51:58.432 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 5.2155ms.
+2026-05-27 21:51:58.432 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-27 21:51:58.433 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 6.5155ms
+2026-05-27 21:51:58.433 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-27 21:51:58.433 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Room/GetAllRooms?pageSize=10&pageIndex=1 - 200 null application/json; charset=utf-8 7.6402ms
+2026-05-27 21:51:58.437 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - null null
+2026-05-27 21:51:58.437 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png - 404 0 null 0.2755ms
+2026-05-27 21:51:58.437 +05:45 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5109/api/Users/nisha/RiderProjects/Hostel%20Accomodation%20System/src/Hostel%20Accomodation%20System.Api/wwwroot/images/0e42620c-9655-4394-a3fd-56ebbebf8b85image.png, Response status code: 404
+2026-05-27 21:58:28.027 +05:45 [INF] Application is shutting down...

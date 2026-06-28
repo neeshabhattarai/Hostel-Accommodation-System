@@ -1,0 +1,1163 @@
+2026-05-06 17:02:59.975 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-06 17:03:00.030 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-06 17:03:00.032 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-06 17:03:00.032 +05:45 [INF] Hosting environment: Development
+2026-05-06 17:03:00.032 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-06 17:03:00.494 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-06 17:03:00.577 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 84.3577ms
+2026-05-06 17:03:01.097 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-06 17:03:01.183 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 86.1602ms
+2026-05-06 17:03:09.415 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-06 17:03:09.434 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.0752ms
+2026-05-06 17:03:33.010 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 71
+2026-05-06 17:03:33.015 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-06 17:03:33.059 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-06 17:03:33.078 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-06 17:03:33.200 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:03:34.103 +05:45 [INF] Executed DbCommand (53ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId", a."Hostel_Id"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-06 17:03:34.226 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1023.3662ms.
+2026-05-06 17:03:34.232 +05:45 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-05-06 17:03:34.234 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 1154.363ms
+2026-05-06 17:03:34.235 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-06 17:03:34.245 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 200 null text/plain; charset=utf-8 1235.1163ms
+2026-05-06 17:04:42.141 +05:45 [INF] Application is shutting down...
+2026-05-06 17:04:44.477 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-06 17:04:44.525 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-06 17:04:44.526 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-06 17:04:44.527 +05:45 [INF] Hosting environment: Development
+2026-05-06 17:04:44.527 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-06 17:04:45.155 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-06 17:04:45.231 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 75.9629ms
+2026-05-06 17:04:45.319 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-06 17:04:45.399 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 81.0692ms
+2026-05-06 17:05:22.705 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/GetHostels?_pageNumber=1&_pageSize=5 - null 0
+2026-05-06 17:05:22.710 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-06 17:05:22.758 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api)'
+2026-05-06 17:05:22.768 +05:45 [INF] Route matched with {action = "GetHostels", controller = "Hostel"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetHostels(Hostel_Accomodation_Sytem.Application.Hostel.Queries.GetAllHostel.GetAllHostelCommand) on controller Hostel_Accomodation_System.Controller.HostelController (Hostel Accomodation System.Api).
+2026-05-06 17:05:22.771 +05:45 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-05-06 17:05:22.797 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:05:23.461 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api) in 690.6478ms
+2026-05-06 17:05:23.461 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api)'
+2026-05-06 17:05:23.461 +05:45 [ERR] An unhandled exception has occurred while executing the request.
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.Collections.Generic.Dictionary`2.FindValue(TKey key)
+   at System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   at Hostel_Accomodation_System.Infastructure.Repository.HostelRepository.GetAllHostels(String search, Int32 pageNumber, Int32 pageSize, String orderBy, String direction) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Infastructure/Repository/HostelRepository.cs:line 26
+   at Hostel_Accomodation_Sytem.Application.Hostel.Queries.GetAllHostel.GetAllHostelHandler.Handle(GetAllHostelCommand request, CancellationToken cancellationToken) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation Sytem.Application/Hostel/Queries/GetAllHostel/GetAllHostelHandler.cs:line 14
+   at Hostel_Accomodation_System.Controller.HostelController.GetHostels(GetAllHostelCommand command) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/Controller/HostelController.cs:line 38
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-06 17:05:23.470 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/GetHostels?_pageNumber=1&_pageSize=5 - 500 null text/plain; charset=utf-8 764.3572ms
+2026-05-06 17:05:32.337 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/GetHostels?_pageNumber=1&_pageSize=5&_orderBy=Name - null 0
+2026-05-06 17:05:32.346 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api)'
+2026-05-06 17:05:32.347 +05:45 [INF] Route matched with {action = "GetHostels", controller = "Hostel"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetHostels(Hostel_Accomodation_Sytem.Application.Hostel.Queries.GetAllHostel.GetAllHostelCommand) on controller Hostel_Accomodation_System.Controller.HostelController (Hostel Accomodation System.Api).
+2026-05-06 17:05:32.351 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:05:32.644 +05:45 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Hostels" AS h
+2026-05-06 17:05:32.745 +05:45 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-05-06 17:05:32.762 +05:45 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT h."HostelId", h."Address", h."Name", h."PhoneNumber", t."Id", t."AccessFailedCount", t."Address", t."ConcurrencyStamp", t."Discriminator", t."Email", t."EmailConfirmed", t."FirstName", t."Gender", t."LastName", t."LockoutEnabled", t."LockoutEnd", t."NormalizedEmail", t."NormalizedUserName", t."PasswordHash", t."PhoneNumber", t."PhoneNumberConfirmed", t."SecurityStamp", t."TwoFactorEnabled", t."UserName", t."HostelId", t."Hostel_Id", r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+FROM "Hostels" AS h
+LEFT JOIN (
+    SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId", a."Hostel_Id"
+    FROM "AspNetUsers" AS a
+    WHERE a."Discriminator" = 'Employee'
+) AS t ON h."HostelId" = t."HostelId"
+LEFT JOIN "Rooms" AS r ON h."HostelId" = r."HostelId"
+ORDER BY h."Name", h."HostelId", t."Id"
+2026-05-06 17:05:32.798 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 445.0694ms.
+2026-05-06 17:05:32.800 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Hostel.DTO.ReadHostelDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-06 17:05:32.830 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api) in 482.6637ms
+2026-05-06 17:05:32.830 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api)'
+2026-05-06 17:05:32.831 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/GetHostels?_pageNumber=1&_pageSize=5&_orderBy=Name - 200 null application/json; charset=utf-8 494.786ms
+2026-05-06 17:07:07.468 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateRoom - application/json 157
+2026-05-06 17:07:07.476 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api)'
+2026-05-06 17:07:07.483 +05:45 [INF] Route matched with {action = "CreateRoom", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]] CreateRoom(Hostel_Accomodation_Sytem.Application.Room.Command.CreateRoom.CreateRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-06 17:07:07.524 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:07:07.657 +05:45 [INF] Executed DbCommand (18ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?', @p4='?' (DbType = Int32), @p5='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Rooms" ("Room_Id", "HostelId", "Room_Description", "Room_Image", "Room_Price", "Room_Status")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+2026-05-06 17:07:07.668 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.CreatedAtActionResult in 144.3748ms.
+2026-05-06 17:07:07.670 +05:45 [INF] Executing CreatedAtActionResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO'.
+2026-05-06 17:07:07.683 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api) in 199.6455ms
+2026-05-06 17:07:07.683 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api)'
+2026-05-06 17:07:07.686 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateRoom - 201 null application/json; charset=utf-8 218.1318ms
+2026-05-06 17:09:52.624 +05:45 [INF] Application is shutting down...
+2026-05-06 17:16:19.799 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-06 17:16:19.853 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-06 17:16:19.855 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-06 17:16:19.855 +05:45 [INF] Hosting environment: Development
+2026-05-06 17:16:19.855 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-06 17:16:20.314 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-06 17:16:20.401 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 87.6356ms
+2026-05-06 17:16:20.929 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-06 17:16:21.012 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 84.3224ms
+2026-05-06 17:17:03.692 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-06 17:17:03.697 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 4.5879ms
+2026-05-06 17:17:03.810 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-06 17:17:03.835 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.1441ms
+2026-05-06 17:17:37.926 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - null null
+2026-05-06 17:17:37.933 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-06 17:17:37.975 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:17:37.981 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:17:37.983 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:17:37.986 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:17:37.986 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - 401 0 null 60.0207ms
+2026-05-06 17:17:41.945 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - null null
+2026-05-06 17:17:41.948 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:17:41.948 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:17:41.949 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:17:41.949 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:17:41.949 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - 401 0 null 3.6363ms
+2026-05-06 17:17:42.561 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - null null
+2026-05-06 17:17:42.563 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:17:42.563 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:17:42.565 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:17:42.566 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:17:42.566 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - 401 0 null 5.2649ms
+2026-05-06 17:17:42.720 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - null null
+2026-05-06 17:17:42.721 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:17:42.722 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:17:42.722 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:17:42.722 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:17:42.722 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - 401 0 null 1.7978ms
+2026-05-06 17:17:42.880 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - null null
+2026-05-06 17:17:42.880 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:17:42.880 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:17:42.880 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:17:42.880 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:17:42.880 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - 401 0 null 0.4842ms
+2026-05-06 17:17:43.241 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - null null
+2026-05-06 17:17:43.241 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:17:43.241 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:17:43.241 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:17:43.241 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:17:43.242 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - 401 0 null 0.8838ms
+2026-05-06 17:18:15.451 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 71
+2026-05-06 17:18:15.454 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-06 17:18:15.486 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-06 17:18:15.610 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:18:16.447 +05:45 [INF] Executed DbCommand (48ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId", a."Hostel_Id"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-06 17:18:16.569 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 954.6431ms.
+2026-05-06 17:18:16.574 +05:45 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-05-06 17:18:16.577 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 1088.8443ms
+2026-05-06 17:18:16.577 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-06 17:18:16.586 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 200 null text/plain; charset=utf-8 1135.105ms
+2026-05-06 17:18:29.199 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - null null
+2026-05-06 17:18:29.241 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-06 17:18:29.244 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-06 17:18:29.249 +05:45 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-05-06 17:18:29.255 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:18:29.413 +05:45 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-05-06 17:18:29.426 +05:45 [INF] Executed DbCommand (10ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."PaymentId", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."PaymentId"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-06 17:18:29.487 +05:45 [ERR] An exception occurred while iterating over the results of a query for context type 'Hostel_Accomodation_System.Infastructure.Persistency.HostelDb'.
+System.InvalidCastException: Reading as 'System.Int32' is not supported for fields having DataTypeName 'text'
+   at Npgsql.Internal.AdoSerializerHelpers.<GetTypeInfoForReading>g__ThrowReadingNotSupported|0_0(Type type, PgSerializerOptions options, PgTypeId pgTypeId, Exception inner)
+   at Npgsql.Internal.AdoSerializerHelpers.GetTypeInfoForReading(Type type, PgTypeId pgTypeId, PgSerializerOptions options)
+   at Npgsql.BackendMessages.FieldDescription.<GetInfo>g__GetInfoSlow|50_0(Type type, ColumnInfo& lastColumnInfo)
+   at Npgsql.BackendMessages.FieldDescription.GetInfo(Type type, ColumnInfo& lastColumnInfo)
+   at Npgsql.NpgsqlDataReader.<GetInfo>g__Slow|133_0(ColumnInfo& info, PgConverter& converter, Size& bufferRequirement, Boolean& asObject, <>c__DisplayClass133_0&)
+   at Npgsql.NpgsqlDataReader.GetFieldValueCore[T](Int32 ordinal)
+   at Npgsql.NpgsqlDataReader.GetInt32(Int32 ordinal)
+   at lambda_method212(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.InvalidCastException: Reading as 'System.Int32' is not supported for fields having DataTypeName 'text'
+   at Npgsql.Internal.AdoSerializerHelpers.<GetTypeInfoForReading>g__ThrowReadingNotSupported|0_0(Type type, PgSerializerOptions options, PgTypeId pgTypeId, Exception inner)
+   at Npgsql.Internal.AdoSerializerHelpers.GetTypeInfoForReading(Type type, PgTypeId pgTypeId, PgSerializerOptions options)
+   at Npgsql.BackendMessages.FieldDescription.<GetInfo>g__GetInfoSlow|50_0(Type type, ColumnInfo& lastColumnInfo)
+   at Npgsql.BackendMessages.FieldDescription.GetInfo(Type type, ColumnInfo& lastColumnInfo)
+   at Npgsql.NpgsqlDataReader.<GetInfo>g__Slow|133_0(ColumnInfo& info, PgConverter& converter, Size& bufferRequirement, Boolean& asObject, <>c__DisplayClass133_0&)
+   at Npgsql.NpgsqlDataReader.GetFieldValueCore[T](Int32 ordinal)
+   at Npgsql.NpgsqlDataReader.GetInt32(Int32 ordinal)
+   at lambda_method212(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2026-05-06 17:18:29.489 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 244.9701ms
+2026-05-06 17:18:29.490 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-06 17:18:29.490 +05:45 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidCastException: Reading as 'System.Int32' is not supported for fields having DataTypeName 'text'
+   at Npgsql.Internal.AdoSerializerHelpers.<GetTypeInfoForReading>g__ThrowReadingNotSupported|0_0(Type type, PgSerializerOptions options, PgTypeId pgTypeId, Exception inner)
+   at Npgsql.Internal.AdoSerializerHelpers.GetTypeInfoForReading(Type type, PgTypeId pgTypeId, PgSerializerOptions options)
+   at Npgsql.BackendMessages.FieldDescription.<GetInfo>g__GetInfoSlow|50_0(Type type, ColumnInfo& lastColumnInfo)
+   at Npgsql.BackendMessages.FieldDescription.GetInfo(Type type, ColumnInfo& lastColumnInfo)
+   at Npgsql.NpgsqlDataReader.<GetInfo>g__Slow|133_0(ColumnInfo& info, PgConverter& converter, Size& bufferRequirement, Boolean& asObject, <>c__DisplayClass133_0&)
+   at Npgsql.NpgsqlDataReader.GetFieldValueCore[T](Int32 ordinal)
+   at Npgsql.NpgsqlDataReader.GetInt32(Int32 ordinal)
+   at lambda_method212(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomHandler.Handle(GetAllRoomCommand request, CancellationToken cancellationToken) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation Sytem.Application/Room/Queries/GetAllRoom/GetAllRoomHandler.cs:line 15
+   at Hostel_Accomodation_System.Controller.RoomController.GetAllRooms(GetAllRoomCommand command)
+   at lambda_method180(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-06 17:18:29.495 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - 500 null text/plain; charset=utf-8 296.1535ms
+2026-05-06 17:27:51.696 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - null null
+2026-05-06 17:27:51.706 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-06 17:27:51.710 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-06 17:27:51.718 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:27:51.768 +05:45 [INF] Executed DbCommand (11ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."PaymentId", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."PaymentId"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-06 17:27:51.783 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 65.1547ms.
+2026-05-06 17:27:51.784 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-06 17:27:51.821 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 111.683ms
+2026-05-06 17:27:51.821 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-06 17:27:51.822 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - 200 null application/json; charset=utf-8 125.8879ms
+2026-05-06 17:28:42.150 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateHostel - application/json 82
+2026-05-06 17:28:42.152 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.HostelController.CreateHostel (Hostel Accomodation System.Api)'
+2026-05-06 17:28:42.160 +05:45 [INF] Route matched with {action = "CreateHostel", controller = "Hostel"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateHostel(Hostel_Accomodation_Sytem.Application.Hostel.Command.CreateHostel.CreateHostelCommand) on controller Hostel_Accomodation_System.Controller.HostelController (Hostel Accomodation System.Api).
+2026-05-06 17:28:42.196 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.HostelController.CreateHostel (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:28:42.283 +05:45 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Hostels" ("HostelId", "Address", "Name", "PhoneNumber")
+VALUES (@p0, @p1, @p2, @p3);
+2026-05-06 17:28:42.292 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.HostelController.CreateHostel (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.CreatedAtActionResult in 95.7944ms.
+2026-05-06 17:28:42.292 +05:45 [INF] Executing CreatedAtActionResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.ReadHostelDTO'.
+2026-05-06 17:28:42.303 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.HostelController.CreateHostel (Hostel Accomodation System.Api) in 142.608ms
+2026-05-06 17:28:42.303 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.HostelController.CreateHostel (Hostel Accomodation System.Api)'
+2026-05-06 17:28:42.303 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateHostel - 201 null application/json; charset=utf-8 153.0769ms
+2026-05-06 17:29:01.345 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - null null
+2026-05-06 17:29:01.347 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-06 17:29:01.347 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-06 17:29:01.348 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:29:01.356 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."PaymentId", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."PaymentId"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-06 17:29:01.358 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 10.165ms.
+2026-05-06 17:29:01.359 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-06 17:29:01.359 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 11.4937ms
+2026-05-06 17:29:01.359 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-06 17:29:01.359 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=ask - 200 null application/json; charset=utf-8 13.8042ms
+2026-05-06 17:29:20.278 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/GetHostels?_pageNumber=1&_pageSize=5&_orderBy=Name&_direction=ask - null 0
+2026-05-06 17:29:20.280 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api)'
+2026-05-06 17:29:20.287 +05:45 [INF] Route matched with {action = "GetHostels", controller = "Hostel"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetHostels(Hostel_Accomodation_Sytem.Application.Hostel.Queries.GetAllHostel.GetAllHostelCommand) on controller Hostel_Accomodation_System.Controller.HostelController (Hostel Accomodation System.Api).
+2026-05-06 17:29:20.306 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:29:20.335 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Hostels" AS h
+2026-05-06 17:29:20.348 +05:45 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-05-06 17:29:20.353 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT h."HostelId", h."Address", h."Name", h."PhoneNumber", t."Id", t."AccessFailedCount", t."Address", t."ConcurrencyStamp", t."Discriminator", t."Email", t."EmailConfirmed", t."FirstName", t."Gender", t."LastName", t."LockoutEnabled", t."LockoutEnd", t."NormalizedEmail", t."NormalizedUserName", t."PasswordHash", t."PhoneNumber", t."PhoneNumberConfirmed", t."SecurityStamp", t."TwoFactorEnabled", t."UserName", t."HostelId", t."Hostel_Id", r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+FROM "Hostels" AS h
+LEFT JOIN (
+    SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId", a."Hostel_Id"
+    FROM "AspNetUsers" AS a
+    WHERE a."Discriminator" = 'Employee'
+) AS t ON h."HostelId" = t."HostelId"
+LEFT JOIN "Rooms" AS r ON h."HostelId" = r."HostelId"
+ORDER BY h."Name", h."HostelId", t."Id"
+2026-05-06 17:29:20.359 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 53.5743ms.
+2026-05-06 17:29:20.359 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Hostel.DTO.ReadHostelDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-06 17:29:20.360 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api) in 73.308ms
+2026-05-06 17:29:20.360 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api)'
+2026-05-06 17:29:20.360 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/GetHostels?_pageNumber=1&_pageSize=5&_orderBy=Name&_direction=ask - 200 null application/json; charset=utf-8 82.7584ms
+2026-05-06 17:29:59.494 +05:45 [INF] Application is shutting down...
+ndTimeout='30']
+CREATE INDEX "IX_Bookings_CustomerId" ON "Bookings" ("CustomerId");
+2026-05-06 17:27:41.342 +05:45 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_CustomerRoom_RoomsRoom_Id" ON "CustomerRoom" ("RoomsRoom_Id");
+2026-05-06 17:27:41.342 +05:45 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_EmployeeTransaction_TransactionsTransactionId" ON "EmployeeTransaction" ("TransactionsTransactionId");
+2026-05-06 17:27:41.343 +05:45 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX "IX_Payments_BookingId" ON "Payments" ("BookingId");
+2026-05-06 17:27:41.343 +05:45 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Payments_CustomerId" ON "Payments" ("CustomerId");
+2026-05-06 17:27:41.343 +05:45 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Rooms_HostelId" ON "Rooms" ("HostelId");
+2026-05-06 17:27:41.344 +05:45 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX "IX_Transactions_BookingId" ON "Transactions" ("BookingId");
+2026-05-06 17:27:41.344 +05:45 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Transactions_CustomerId" ON "Transactions" ("CustomerId");
+2026-05-06 17:27:41.344 +05:45 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX "IX_Transactions_PaymentsId" ON "Transactions" ("PaymentsId");
+2026-05-06 17:27:41.344 +05:45 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20260506114234_Intial Migration', '8.0.26');
+2026-05-06 17:30:10.847 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-06 17:30:10.898 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-06 17:30:10.899 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-06 17:30:10.899 +05:45 [INF] Hosting environment: Development
+2026-05-06 17:30:10.899 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-06 17:30:11.063 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-06 17:30:11.143 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 81.3252ms
+2026-05-06 17:30:11.656 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-06 17:30:11.769 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 115.3019ms
+2026-05-06 17:30:28.988 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateRoom - application/json 130
+2026-05-06 17:30:28.996 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-06 17:30:29.036 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:30:29.038 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:30:29.038 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateRoom - 401 0 null 49.9114ms
+2026-05-06 17:30:42.283 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateRoom - application/json 130
+2026-05-06 17:30:42.311 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:30:42.318 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:30:42.318 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:30:42.319 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:30:42.319 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateRoom - 401 0 null 36.4252ms
+2026-05-06 17:30:49.807 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 71
+2026-05-06 17:30:49.809 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:30:49.809 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:30:49.814 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-06 17:30:49.841 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-06 17:30:49.977 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:30:50.843 +05:45 [INF] Executed DbCommand (51ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId", a."Hostel_Id"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-06 17:30:50.866 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.UnauthorizedResult in 885.5985ms.
+2026-05-06 17:30:50.871 +05:45 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-05-06 17:30:50.903 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 1058.4537ms
+2026-05-06 17:30:50.903 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-06 17:30:50.916 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 401 null application/problem+json; charset=utf-8 1108.3176ms
+2026-05-06 17:31:20.748 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateUser - application/json 192
+2026-05-06 17:31:20.750 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:31:20.750 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:31:20.750 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.CreateUser (Hostel Accomodation System.Api)'
+2026-05-06 17:31:20.759 +05:45 [INF] Route matched with {action = "CreateUser", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateUser(Hostel_Accomodation_System.Constant.AddUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-06 17:31:20.772 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.CreateUser (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:31:20.873 +05:45 [INF] Executed DbCommand (3ms) [Parameters=[@__normalizedUserName_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId", a."Hostel_Id"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2026-05-06 17:31:20.969 +05:45 [INF] Executed DbCommand (9ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?', @p5='?', @p6='?' (DbType = Boolean), @p7='?', @p8='?', @p9='?', @p10='?' (DbType = Boolean), @p11='?' (DbType = DateTime), @p12='?', @p13='?', @p14='?', @p15='?', @p16='?' (DbType = Boolean), @p17='?', @p18='?' (DbType = Boolean), @p19='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AspNetUsers" ("Id", "AccessFailedCount", "Address", "ConcurrencyStamp", "Discriminator", "Email", "EmailConfirmed", "FirstName", "Gender", "LastName", "LockoutEnabled", "LockoutEnd", "NormalizedEmail", "NormalizedUserName", "PasswordHash", "PhoneNumber", "PhoneNumberConfirmed", "SecurityStamp", "TwoFactorEnabled", "UserName")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19);
+2026-05-06 17:31:20.980 +05:45 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedUserName_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId", a."Hostel_Id"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2026-05-06 17:31:20.996 +05:45 [INF] Executed DbCommand (3ms) [Parameters=[@p18='?', @p0='?' (DbType = Int32), @p1='?', @p2='?', @p19='?', @p3='?', @p4='?' (DbType = Boolean), @p5='?', @p6='?', @p7='?', @p8='?' (DbType = Boolean), @p9='?' (DbType = DateTime), @p10='?', @p11='?', @p12='?', @p13='?', @p14='?' (DbType = Boolean), @p15='?', @p16='?' (DbType = Boolean), @p17='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "AspNetUsers" SET "AccessFailedCount" = @p0, "Address" = @p1, "ConcurrencyStamp" = @p2, "Email" = @p3, "EmailConfirmed" = @p4, "FirstName" = @p5, "Gender" = @p6, "LastName" = @p7, "LockoutEnabled" = @p8, "LockoutEnd" = @p9, "NormalizedEmail" = @p10, "NormalizedUserName" = @p11, "PasswordHash" = @p12, "PhoneNumber" = @p13, "PhoneNumberConfirmed" = @p14, "SecurityStamp" = @p15, "TwoFactorEnabled" = @p16, "UserName" = @p17
+WHERE "Id" = @p18 AND "ConcurrencyStamp" = @p19;
+2026-05-06 17:31:20.997 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.CreateUser (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 224.4998ms.
+2026-05-06 17:31:20.997 +05:45 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-05-06 17:31:20.997 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.CreateUser (Hostel Accomodation System.Api) in 237.8598ms
+2026-05-06 17:31:20.997 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.CreateUser (Hostel Accomodation System.Api)'
+2026-05-06 17:31:20.997 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateUser - 200 null text/plain; charset=utf-8 249.1784ms
+2026-05-06 17:31:25.480 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 71
+2026-05-06 17:31:25.480 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:31:25.480 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:31:25.480 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-06 17:31:25.480 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-06 17:31:25.488 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:31:25.494 +05:45 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId", a."Hostel_Id"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-06 17:31:25.555 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 66.7142ms.
+2026-05-06 17:31:25.555 +05:45 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-05-06 17:31:25.555 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 74.8581ms
+2026-05-06 17:31:25.555 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-06 17:31:25.555 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 200 null text/plain; charset=utf-8 75.5161ms
+2026-05-06 17:31:42.206 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateRoom - application/json 130
+2026-05-06 17:31:42.223 +05:45 [INF] Failed to validate the token.
+System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+ ---> System.Text.Json.JsonReaderException: '0xC8' is an invalid start of a value. LineNumber: 0 | BytePositionInLine: 0.
+   at System.Text.Json.ThrowHelper.ThrowJsonReaderException(Utf8JsonReader& json, ExceptionResource resource, Byte nextByte, ReadOnlySpan`1 bytes)
+   at System.Text.Json.Utf8JsonReader.ConsumeValue(Byte marker)
+   at System.Text.Json.Utf8JsonReader.ReadFirstToken(Byte first)
+   at System.Text.Json.Utf8JsonReader.ReadSingleSegment()
+   at System.Text.Json.Utf8JsonReader.Read()
+   at Microsoft.IdentityModel.Tokens.Json.JsonSerializerPrimitives.IsReaderAtTokenType(Utf8JsonReader& reader, JsonTokenType tokenType, Boolean advanceReader)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateHeaderClaimSet(ReadOnlySpan`1 byteSpan)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateClaimSet(ReadOnlySpan`1 strSpan, Int32 startIndex, Int32 length, Boolean createHeaderClaimSet)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   --- End of inner exception stack trace ---
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:31:42.224 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+2026-05-06 17:31:42.225 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:31:42.225 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:31:42.226 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateRoom - 401 0 null 19.2772ms
+2026-05-06 17:31:45.710 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateRoom - application/json 130
+2026-05-06 17:31:45.711 +05:45 [INF] Failed to validate the token.
+System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+ ---> System.Text.Json.JsonReaderException: '0xC8' is an invalid start of a value. LineNumber: 0 | BytePositionInLine: 0.
+   at System.Text.Json.ThrowHelper.ThrowJsonReaderException(Utf8JsonReader& json, ExceptionResource resource, Byte nextByte, ReadOnlySpan`1 bytes)
+   at System.Text.Json.Utf8JsonReader.ConsumeValue(Byte marker)
+   at System.Text.Json.Utf8JsonReader.ReadFirstToken(Byte first)
+   at System.Text.Json.Utf8JsonReader.ReadSingleSegment()
+   at System.Text.Json.Utf8JsonReader.Read()
+   at Microsoft.IdentityModel.Tokens.Json.JsonSerializerPrimitives.IsReaderAtTokenType(Utf8JsonReader& reader, JsonTokenType tokenType, Boolean advanceReader)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateHeaderClaimSet(ReadOnlySpan`1 byteSpan)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateClaimSet(ReadOnlySpan`1 strSpan, Int32 startIndex, Int32 length, Boolean createHeaderClaimSet)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   --- End of inner exception stack trace ---
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:31:45.711 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+2026-05-06 17:31:45.711 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:31:45.712 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:31:45.712 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateRoom - 401 0 null 2.1345ms
+2026-05-06 17:31:52.960 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateRoom - application/json 130
+2026-05-06 17:31:52.961 +05:45 [INF] Failed to validate the token.
+System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+ ---> System.Text.Json.JsonReaderException: '0xC8' is an invalid start of a value. LineNumber: 0 | BytePositionInLine: 0.
+   at System.Text.Json.ThrowHelper.ThrowJsonReaderException(Utf8JsonReader& json, ExceptionResource resource, Byte nextByte, ReadOnlySpan`1 bytes)
+   at System.Text.Json.Utf8JsonReader.ConsumeValue(Byte marker)
+   at System.Text.Json.Utf8JsonReader.ReadFirstToken(Byte first)
+   at System.Text.Json.Utf8JsonReader.ReadSingleSegment()
+   at System.Text.Json.Utf8JsonReader.Read()
+   at Microsoft.IdentityModel.Tokens.Json.JsonSerializerPrimitives.IsReaderAtTokenType(Utf8JsonReader& reader, JsonTokenType tokenType, Boolean advanceReader)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateHeaderClaimSet(ReadOnlySpan`1 byteSpan)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateClaimSet(ReadOnlySpan`1 strSpan, Int32 startIndex, Int32 length, Boolean createHeaderClaimSet)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   --- End of inner exception stack trace ---
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:31:52.961 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+2026-05-06 17:31:52.962 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:31:52.962 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:31:52.962 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateRoom - 401 0 null 1.9138ms
+2026-05-06 17:32:07.831 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/GetHostels?_pageNumber=1&_pageSize=5&_orderBy=Name&_direction=asc - null 0
+2026-05-06 17:32:07.833 +05:45 [INF] Failed to validate the token.
+System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+ ---> System.Text.Json.JsonReaderException: '0xC8' is an invalid start of a value. LineNumber: 0 | BytePositionInLine: 0.
+   at System.Text.Json.ThrowHelper.ThrowJsonReaderException(Utf8JsonReader& json, ExceptionResource resource, Byte nextByte, ReadOnlySpan`1 bytes)
+   at System.Text.Json.Utf8JsonReader.ConsumeValue(Byte marker)
+   at System.Text.Json.Utf8JsonReader.ReadFirstToken(Byte first)
+   at System.Text.Json.Utf8JsonReader.ReadSingleSegment()
+   at System.Text.Json.Utf8JsonReader.Read()
+   at Microsoft.IdentityModel.Tokens.Json.JsonSerializerPrimitives.IsReaderAtTokenType(Utf8JsonReader& reader, JsonTokenType tokenType, Boolean advanceReader)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateHeaderClaimSet(ReadOnlySpan`1 byteSpan)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateClaimSet(ReadOnlySpan`1 strSpan, Int32 startIndex, Int32 length, Boolean createHeaderClaimSet)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   --- End of inner exception stack trace ---
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:32:07.833 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+2026-05-06 17:32:07.834 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:32:07.834 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:32:07.834 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/GetHostels?_pageNumber=1&_pageSize=5&_orderBy=Name&_direction=asc - 401 0 null 2.9458ms
+2026-05-06 17:32:38.296 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/GetHostels?_pageNumber=1&_pageSize=5&_orderBy=Name&_direction=asc - null 0
+2026-05-06 17:32:38.331 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api)'
+2026-05-06 17:32:38.334 +05:45 [INF] Route matched with {action = "GetHostels", controller = "Hostel"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetHostels(Hostel_Accomodation_Sytem.Application.Hostel.Queries.GetAllHostel.GetAllHostelCommand) on controller Hostel_Accomodation_System.Controller.HostelController (Hostel Accomodation System.Api).
+2026-05-06 17:32:38.337 +05:45 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-05-06 17:32:38.363 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:32:38.464 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Hostels" AS h
+2026-05-06 17:32:38.509 +05:45 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-05-06 17:32:38.517 +05:45 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT h."HostelId", h."Address", h."Name", h."PhoneNumber", t."Id", t."AccessFailedCount", t."Address", t."ConcurrencyStamp", t."Discriminator", t."Email", t."EmailConfirmed", t."FirstName", t."Gender", t."LastName", t."LockoutEnabled", t."LockoutEnd", t."NormalizedEmail", t."NormalizedUserName", t."PasswordHash", t."PhoneNumber", t."PhoneNumberConfirmed", t."SecurityStamp", t."TwoFactorEnabled", t."UserName", t."HostelId", t."Hostel_Id", r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+FROM "Hostels" AS h
+LEFT JOIN (
+    SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId", a."Hostel_Id"
+    FROM "AspNetUsers" AS a
+    WHERE a."Discriminator" = 'Employee'
+) AS t ON h."HostelId" = t."HostelId"
+LEFT JOIN "Rooms" AS r ON h."HostelId" = r."HostelId"
+ORDER BY h."Name", h."HostelId", t."Id"
+2026-05-06 17:32:38.533 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 170.0156ms.
+2026-05-06 17:32:38.533 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Hostel.DTO.ReadHostelDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-06 17:32:38.550 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api) in 215.8175ms
+2026-05-06 17:32:38.550 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api)'
+2026-05-06 17:32:38.550 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/GetHostels?_pageNumber=1&_pageSize=5&_orderBy=Name&_direction=asc - 200 null application/json; charset=utf-8 253.519ms
+2026-05-06 17:32:44.901 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateRoom - application/json 130
+2026-05-06 17:32:44.903 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api)'
+2026-05-06 17:32:44.909 +05:45 [INF] Route matched with {action = "CreateRoom", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]] CreateRoom(Hostel_Accomodation_Sytem.Application.Room.Command.CreateRoom.CreateRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-06 17:32:44.935 +05:45 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-05-06 17:32:44.937 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api) in 27.5483ms
+2026-05-06 17:32:44.937 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api)'
+2026-05-06 17:32:44.937 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateRoom - 400 null application/problem+json; charset=utf-8 36.4189ms
+2026-05-06 17:32:51.913 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateRoom - application/json 131
+2026-05-06 17:32:51.915 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api)'
+2026-05-06 17:32:51.915 +05:45 [INF] Route matched with {action = "CreateRoom", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]] CreateRoom(Hostel_Accomodation_Sytem.Application.Room.Command.CreateRoom.CreateRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-06 17:32:51.919 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:32:51.984 +05:45 [ERR] Failed executing DbCommand (8ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?', @p2='?', @p3='?', @p4='?' (DbType = Int32), @p5='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Rooms" ("Room_Id", "HostelId", "Room_Description", "Room_Image", "Room_Price", "Room_Status")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+2026-05-06 17:32:51.994 +05:45 [ERR] An exception occurred in the database while saving changes for context type 'Hostel_Accomodation_System.Infastructure.Persistency.HostelDb'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23503: insert or update on table "Rooms" violates foreign key constraint "FK_Rooms_Hostels_HostelId"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23503
+    MessageText: insert or update on table "Rooms" violates foreign key constraint "FK_Rooms_Hostels_HostelId"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: Rooms
+    ConstraintName: FK_Rooms_Hostels_HostelId
+    File: ri_triggers.c
+    Line: 2610
+    Routine: ri_ReportViolation
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23503: insert or update on table "Rooms" violates foreign key constraint "FK_Rooms_Hostels_HostelId"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23503
+    MessageText: insert or update on table "Rooms" violates foreign key constraint "FK_Rooms_Hostels_HostelId"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: Rooms
+    ConstraintName: FK_Rooms_Hostels_HostelId
+    File: ri_triggers.c
+    Line: 2610
+    Routine: ri_ReportViolation
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-05-06 17:32:51.996 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api) in 80.5977ms
+2026-05-06 17:32:51.996 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api)'
+2026-05-06 17:32:51.996 +05:45 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23503: insert or update on table "Rooms" violates foreign key constraint "FK_Rooms_Hostels_HostelId"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23503
+    MessageText: insert or update on table "Rooms" violates foreign key constraint "FK_Rooms_Hostels_HostelId"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: Rooms
+    ConstraintName: FK_Rooms_Hostels_HostelId
+    File: ri_triggers.c
+    Line: 2610
+    Routine: ri_ReportViolation
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Hostel_Accomodation_System.Infastructure.Repository.RoomRepository.AddRoom(Room room) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Infastructure/Repository/RoomRepository.cs:line 55
+   at Hostel_Accomodation_Sytem.Application.Room.Command.CreateRoom.CreateRoomHandler.Handle(CreateRoomCommand request, CancellationToken cancellationToken) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation Sytem.Application/Room/Command/CreateRoom/CreateRoomHandler.cs:line 18
+   at Hostel_Accomodation_System.Controller.RoomController.CreateRoom(CreateRoomCommand command) in /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api/Controller/RoomController.cs:line 42
+   at lambda_method352(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-06 17:32:52.005 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateRoom - 500 null text/plain; charset=utf-8 91.6113ms
+2026-05-06 17:33:11.931 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/CreateRoom - application/json 161
+2026-05-06 17:33:11.932 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api)'
+2026-05-06 17:33:11.932 +05:45 [INF] Route matched with {action = "CreateRoom", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]] CreateRoom(Hostel_Accomodation_Sytem.Application.Room.Command.CreateRoom.CreateRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-06 17:33:11.933 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:33:11.935 +05:45 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?', @p2='?', @p3='?', @p4='?' (DbType = Int32), @p5='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Rooms" ("Room_Id", "HostelId", "Room_Description", "Room_Image", "Room_Price", "Room_Status")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+2026-05-06 17:33:11.939 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.CreatedAtActionResult in 6.151ms.
+2026-05-06 17:33:11.939 +05:45 [INF] Executing CreatedAtActionResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO'.
+2026-05-06 17:33:11.955 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api) in 23.2161ms
+2026-05-06 17:33:11.955 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.CreateRoom (Hostel Accomodation System.Api)'
+2026-05-06 17:33:11.955 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/CreateRoom - 201 null application/json; charset=utf-8 24.0493ms
+2026-05-06 17:35:29.490 +05:45 [INF] Application is shutting down...
+2026-05-06 17:35:32.135 +05:45 [INF] User profile is available. Using '/Users/nisha/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-05-06 17:35:32.195 +05:45 [INF] Now listening on: http://localhost:5109
+2026-05-06 17:35:32.197 +05:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-06 17:35:32.197 +05:45 [INF] Hosting environment: Development
+2026-05-06 17:35:32.197 +05:45 [INF] Content root path: /Users/nisha/RiderProjects/Hostel Accomodation System/src/Hostel Accomodation System.Api
+2026-05-06 17:35:32.647 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-06 17:35:32.719 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 73.2125ms
+2026-05-06 17:35:33.157 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-06 17:35:33.247 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 90.3816ms
+2026-05-06 17:36:40.066 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - null null
+2026-05-06 17:36:40.076 +05:45 [WRN] Failed to determine the https port for redirect.
+2026-05-06 17:36:40.124 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:36:40.131 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:36:40.133 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:36:40.137 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:36:40.137 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - 401 0 null 70.8642ms
+2026-05-06 17:36:51.312 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - null null
+2026-05-06 17:36:51.320 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:36:51.320 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:36:51.321 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:36:51.322 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:36:51.322 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - 401 0 null 9.7906ms
+2026-05-06 17:36:51.942 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - null null
+2026-05-06 17:36:51.944 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:36:51.944 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:36:51.946 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:36:51.946 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:36:51.946 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - 401 0 null 4.5906ms
+2026-05-06 17:36:52.096 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - null null
+2026-05-06 17:36:52.096 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:36:52.096 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:36:52.096 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:36:52.096 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:36:52.097 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - 401 0 null 0.7805ms
+2026-05-06 17:36:52.288 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - null null
+2026-05-06 17:36:52.289 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:36:52.289 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:36:52.289 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:36:52.290 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:36:52.290 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - 401 0 null 1.7939ms
+2026-05-06 17:36:52.451 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - null null
+2026-05-06 17:36:52.451 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:36:52.452 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:36:52.452 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:36:52.452 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:36:52.452 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - 401 0 null 1.292ms
+2026-05-06 17:36:52.613 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - null null
+2026-05-06 17:36:52.613 +05:45 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-05-06 17:36:52.613 +05:45 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-05-06 17:36:52.614 +05:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-06 17:36:52.614 +05:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-06 17:36:52.614 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - 401 0 null 0.5598ms
+2026-05-06 17:37:13.266 +05:45 [INF] Request starting HTTP/1.1 POST http://localhost:5109/api/Login - application/json 71
+2026-05-06 17:37:13.318 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-06 17:37:13.337 +05:45 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hostel_Accomodation_System.Constant.LoginUser) on controller Hostel_Accomodation_System.Controller.UserController (Hostel Accomodation System.Api).
+2026-05-06 17:37:13.453 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:37:14.301 +05:45 [INF] Executed DbCommand (48ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId", a."Hostel_Id"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2026-05-06 17:37:14.416 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 960.799ms.
+2026-05-06 17:37:14.419 +05:45 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-05-06 17:37:14.422 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api) in 1083.0146ms
+2026-05-06 17:37:14.422 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.UserController.Login (Hostel Accomodation System.Api)'
+2026-05-06 17:37:14.432 +05:45 [INF] Request finished HTTP/1.1 POST http://localhost:5109/api/Login - 200 null text/plain; charset=utf-8 1165.2497ms
+2026-05-06 17:37:37.715 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetHostels?_pageNumber=1&_pageSize=5&_orderBy=Name&_direction=asc - null null
+2026-05-06 17:37:37.719 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api)'
+2026-05-06 17:37:37.728 +05:45 [INF] Route matched with {action = "GetHostels", controller = "Hostel"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetHostels(Hostel_Accomodation_Sytem.Application.Hostel.Queries.GetAllHostel.GetAllHostelCommand) on controller Hostel_Accomodation_System.Controller.HostelController (Hostel Accomodation System.Api).
+2026-05-06 17:37:37.736 +05:45 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-05-06 17:37:37.770 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:37:37.888 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Hostels" AS h
+2026-05-06 17:37:37.932 +05:45 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-05-06 17:37:37.940 +05:45 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT h."HostelId", h."Address", h."Name", h."PhoneNumber", t."Id", t."AccessFailedCount", t."Address", t."ConcurrencyStamp", t."Discriminator", t."Email", t."EmailConfirmed", t."FirstName", t."Gender", t."LastName", t."LockoutEnabled", t."LockoutEnd", t."NormalizedEmail", t."NormalizedUserName", t."PasswordHash", t."PhoneNumber", t."PhoneNumberConfirmed", t."SecurityStamp", t."TwoFactorEnabled", t."UserName", t."HostelId", t."Hostel_Id", r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+FROM "Hostels" AS h
+LEFT JOIN (
+    SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName", a."HostelId", a."Hostel_Id"
+    FROM "AspNetUsers" AS a
+    WHERE a."Discriminator" = 'Employee'
+) AS t ON h."HostelId" = t."HostelId"
+LEFT JOIN "Rooms" AS r ON h."HostelId" = r."HostelId"
+ORDER BY h."Name", h."HostelId", t."Id"
+2026-05-06 17:37:37.971 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 200.3866ms.
+2026-05-06 17:37:37.971 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Hostel.DTO.ReadHostelDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-06 17:37:37.994 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api) in 266.098ms
+2026-05-06 17:37:37.994 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.HostelController.GetHostels (Hostel Accomodation System.Api)'
+2026-05-06 17:37:37.995 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetHostels?_pageNumber=1&_pageSize=5&_orderBy=Name&_direction=asc - 200 null application/json; charset=utf-8 279.28ms
+2026-05-06 17:37:59.458 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - null null
+2026-05-06 17:37:59.460 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-06 17:37:59.467 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-06 17:37:59.471 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:37:59.523 +05:45 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-05-06 17:37:59.532 +05:45 [INF] Executed DbCommand (6ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."PaymentId", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."PaymentId"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-06 17:37:59.537 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 65.6968ms.
+2026-05-06 17:37:59.537 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-06 17:37:59.539 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 71.7071ms
+2026-05-06 17:37:59.539 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-06 17:37:59.539 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - 200 null application/json; charset=utf-8 81.2649ms
+2026-05-06 17:38:24.122 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetRoomById/4991 - null null
+2026-05-06 17:38:24.123 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api)'
+2026-05-06 17:38:24.131 +05:45 [INF] Route matched with {action = "GetRoomById", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]] GetRoomById(Int32) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-06 17:38:24.132 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:38:24.156 +05:45 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-05-06 17:38:24.162 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."PaymentId", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    WHERE r."Room_Id" = @__id_0
+    LIMIT 1
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."PaymentId"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-06 17:38:24.164 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.NotFoundResult in 32.3591ms.
+2026-05-06 17:38:24.165 +05:45 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-05-06 17:38:24.189 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api) in 58.0029ms
+2026-05-06 17:38:24.189 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api)'
+2026-05-06 17:38:24.189 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetRoomById/4991 - 404 null application/problem+json; charset=utf-8 66.5724ms
+2026-05-06 17:38:29.867 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetRoomById/4991?id=4991 - null null
+2026-05-06 17:38:29.868 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api)'
+2026-05-06 17:38:29.869 +05:45 [INF] Route matched with {action = "GetRoomById", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]] GetRoomById(Int32) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-06 17:38:29.869 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:38:29.881 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."PaymentId", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    WHERE r."Room_Id" = @__id_0
+    LIMIT 1
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."PaymentId"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-06 17:38:29.885 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 15.908ms.
+2026-05-06 17:38:29.886 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO'.
+2026-05-06 17:38:29.886 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api) in 17.1717ms
+2026-05-06 17:38:29.886 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api)'
+2026-05-06 17:38:29.886 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetRoomById/4991?id=4991 - 200 null application/json; charset=utf-8 18.988ms
+2026-05-06 17:39:19.309 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-06 17:39:19.310 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 1.3934ms
+2026-05-06 17:39:19.355 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-06 17:39:19.378 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 23.1551ms
+2026-05-06 17:39:43.452 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetRoomById/4991 - null null
+2026-05-06 17:39:43.454 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api)'
+2026-05-06 17:39:43.461 +05:45 [INF] Route matched with {action = "GetRoomById", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]] GetRoomById(Int32) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-06 17:39:43.462 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:39:43.469 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."PaymentId", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    WHERE r."Room_Id" = @__id_0
+    LIMIT 1
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."PaymentId"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-06 17:39:43.471 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 8.7924ms.
+2026-05-06 17:39:43.471 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO'.
+2026-05-06 17:39:43.478 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api) in 16.8319ms
+2026-05-06 17:39:43.478 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetRoomById (Hostel Accomodation System.Api)'
+2026-05-06 17:39:43.479 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetRoomById/4991 - 200 null application/json; charset=utf-8 26.6701ms
+2026-05-06 17:40:10.599 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/index.html - null null
+2026-05-06 17:40:10.600 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/index.html - 200 null text/html;charset=utf-8 0.9193ms
+2026-05-06 17:40:10.639 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - null null
+2026-05-06 17:40:10.645 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 5.8982ms
+2026-05-06 17:40:30.435 +05:45 [INF] Request starting HTTP/1.1 DELETE http://localhost:5109/api/DeleteRoom/4991 - null 0
+2026-05-06 17:40:30.438 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.DeleteRoom (Hostel Accomodation System.Api)'
+2026-05-06 17:40:30.442 +05:45 [INF] Route matched with {action = "DeleteRoom", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteRoom(Int32) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-06 17:40:30.443 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.DeleteRoom (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:40:30.454 +05:45 [INF] Executed DbCommand (3ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."PaymentId", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    WHERE r."Room_Id" = @__id_0
+    LIMIT 1
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."PaymentId"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-06 17:40:30.545 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "Rooms"
+WHERE "Room_Id" = @p0;
+2026-05-06 17:40:30.551 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.DeleteRoom (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.NoContentResult in 107.9345ms.
+2026-05-06 17:40:30.553 +05:45 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2026-05-06 17:40:30.553 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.DeleteRoom (Hostel Accomodation System.Api) in 111.0457ms
+2026-05-06 17:40:30.553 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.DeleteRoom (Hostel Accomodation System.Api)'
+2026-05-06 17:40:30.553 +05:45 [INF] Request finished HTTP/1.1 DELETE http://localhost:5109/api/DeleteRoom/4991 - 204 null null 118.3155ms
+2026-05-06 17:40:35.970 +05:45 [INF] Request starting HTTP/1.1 DELETE http://localhost:5109/api/DeleteRoom/4991 - null 0
+2026-05-06 17:40:35.973 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.DeleteRoom (Hostel Accomodation System.Api)'
+2026-05-06 17:40:35.973 +05:45 [INF] Route matched with {action = "DeleteRoom", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteRoom(Int32) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-06 17:40:35.973 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.DeleteRoom (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:40:35.977 +05:45 [INF] Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."PaymentId", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    WHERE r."Room_Id" = @__id_0
+    LIMIT 1
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."PaymentId"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-06 17:40:35.978 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.DeleteRoom (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.NotFoundResult in 4.4989ms.
+2026-05-06 17:40:35.978 +05:45 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-05-06 17:40:35.982 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.DeleteRoom (Hostel Accomodation System.Api) in 9.4315ms
+2026-05-06 17:40:35.983 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.DeleteRoom (Hostel Accomodation System.Api)'
+2026-05-06 17:40:35.983 +05:45 [INF] Request finished HTTP/1.1 DELETE http://localhost:5109/api/DeleteRoom/4991 - 404 null application/problem+json; charset=utf-8 12.752ms
+2026-05-06 17:42:45.656 +05:45 [INF] Request starting HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - null null
+2026-05-06 17:42:45.660 +05:45 [INF] Executing endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-06 17:42:45.670 +05:45 [INF] Route matched with {action = "GetAllRooms", controller = "Room"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO]]] GetAllRooms(Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom.GetAllRoomCommand) on controller Hostel_Accomodation_System.Controller.RoomController (Hostel Accomodation System.Api).
+2026-05-06 17:42:45.671 +05:45 [INF] Executing action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) - Validation state: "Valid"
+2026-05-06 17:42:45.689 +05:45 [INF] Executed DbCommand (6ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Room_Id", t."HostelId", t."Room_Description", t."Room_Image", t."Room_Price", t."Room_Status", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t0."BookingDate", t0."CheckInDate", t0."CheckOutDate", t0."CustomerId", t0."PaymentId", t1."CustomersId", t1."RoomsRoom_Id", t1."Id", t1."AccessFailedCount", t1."Address", t1."ConcurrencyStamp", t1."Discriminator", t1."Email", t1."EmailConfirmed", t1."FirstName", t1."Gender", t1."LastName", t1."LockoutEnabled", t1."LockoutEnd", t1."NormalizedEmail", t1."NormalizedUserName", t1."PasswordHash", t1."PhoneNumber", t1."PhoneNumberConfirmed", t1."SecurityStamp", t1."TwoFactorEnabled", t1."UserName"
+FROM (
+    SELECT r."Room_Id", r."HostelId", r."Room_Description", r."Room_Image", r."Room_Price", r."Room_Status"
+    FROM "Rooms" AS r
+    ORDER BY r."Room_Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS t
+LEFT JOIN (
+    SELECT b."BookingsBookingId", b."RoomsRoom_Id", b0."BookingId", b0."BookingDate", b0."CheckInDate", b0."CheckOutDate", b0."CustomerId", b0."PaymentId"
+    FROM "BookingRoom" AS b
+    INNER JOIN "Bookings" AS b0 ON b."BookingsBookingId" = b0."BookingId"
+) AS t0 ON t."Room_Id" = t0."RoomsRoom_Id"
+LEFT JOIN (
+    SELECT c."CustomersId", c."RoomsRoom_Id", t2."Id", t2."AccessFailedCount", t2."Address", t2."ConcurrencyStamp", t2."Discriminator", t2."Email", t2."EmailConfirmed", t2."FirstName", t2."Gender", t2."LastName", t2."LockoutEnabled", t2."LockoutEnd", t2."NormalizedEmail", t2."NormalizedUserName", t2."PasswordHash", t2."PhoneNumber", t2."PhoneNumberConfirmed", t2."SecurityStamp", t2."TwoFactorEnabled", t2."UserName"
+    FROM "CustomerRoom" AS c
+    INNER JOIN (
+        SELECT a."Id", a."AccessFailedCount", a."Address", a."ConcurrencyStamp", a."Discriminator", a."Email", a."EmailConfirmed", a."FirstName", a."Gender", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+        FROM "AspNetUsers" AS a
+        WHERE a."Discriminator" = 'Customer'
+    ) AS t2 ON c."CustomersId" = t2."Id"
+) AS t1 ON t."Room_Id" = t1."RoomsRoom_Id"
+ORDER BY t."Room_Id", t0."BookingsBookingId", t0."RoomsRoom_Id", t0."BookingId", t1."CustomersId", t1."RoomsRoom_Id"
+2026-05-06 17:42:45.689 +05:45 [INF] Executed action method Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 18.6587ms.
+2026-05-06 17:42:45.690 +05:45 [INF] Executing OkObjectResult, writing value of type 'Hostel_Accomodation_Sytem.Application.Hostel.DTO.PageResult`1[[Hostel_Accomodation_Sytem.Application.Room.Mapper.ReadRoomDTO, Hostel Accomodation Sytem.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-06 17:42:45.699 +05:45 [INF] Executed action Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api) in 28.8355ms
+2026-05-06 17:42:45.699 +05:45 [INF] Executed endpoint 'Hostel_Accomodation_System.Controller.RoomController.GetAllRooms (Hostel Accomodation System.Api)'
+2026-05-06 17:42:45.699 +05:45 [INF] Request finished HTTP/1.1 GET http://localhost:5109/api/GetAllRooms?pageIndex=1&pageSize=5&orderBy=Room_Id&direction=asc - 200 null application/json; charset=utf-8 42.6284ms
+2026-05-06 17:43:32.618 +05:45 [INF] Application is shutting down...

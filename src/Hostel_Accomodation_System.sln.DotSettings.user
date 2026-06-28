@@ -1,0 +1,117 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AAssert_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FLibrary_003FApplication_0020Support_003FJetBrains_003FRider2025_002E3_003Fresharper_002Dhost_003FDecompilerCache_003Fdecompiler_003Fd6eacc30f73c491c94ae7625a65c78ac77a00_003Fdf_003Fe2e95b33_003FAssert_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AExceptionDispatchInfo_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FLibrary_003FApplication_0020Support_003FJetBrains_003FRider2025_002E3_003Fresharper_002Dhost_003FSourcesCache_003Fbf9021a960b74107a7e141aa06bc9d8a0a53c929178c2fb95b1597be8af8dc_003FExceptionDispatchInfo_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AIPEndPoint_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FLibrary_003FApplication_0020Support_003FJetBrains_003FRider2025_002E3_003Fresharper_002Dhost_003FSourcesCache_003F43e8f7a9cd8d319c7fc35c607ae822ee35b3643e125219b17031433840653d52_003FIPEndPoint_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AIRequestHandler_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FLibrary_003FApplication_0020Support_003FJetBrains_003FRider2025_002E3_003Fresharper_002Dhost_003FSourcesCache_003Fd56d3de37e59803d15fefbde1e1deb7b45cc3a3d8b10fdf5ef9b471b3fc346d_003FIRequestHandler_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AIRequestHandler_00602_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FLibrary_003FApplication_0020Support_003FJetBrains_003FRider2025_002E3_003Fresharper_002Dhost_003FDecompilerCache_003Fdecompiler_003Fded28ffd68754369a056632a91ab95c716a00_003Fd9_003F9d39cff0_003FIRequestHandler_00602_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AMonitor_002ECoreCLR_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FLibrary_003FApplication_0020Support_003FJetBrains_003FRider2025_002E3_003Fresharper_002Dhost_003FSourcesCache_003F8056cd3f452fefb9834f05cdb275b762dd41f27b7766cd71174e78592dc495b_003FMonitor_002ECoreCLR_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AServiceProvider_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FLibrary_003FApplication_0020Support_003FJetBrains_003FRider2025_002E3_003Fresharper_002Dhost_003FSourcesCache_003Fd7e2ce30531b7a2d56142411c5e51c3d516aafcb44e7628167b959660a65c_003FServiceProvider_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AThrowHelper_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FLibrary_003FApplication_0020Support_003FJetBrains_003FRider2025_002E3_003Fresharper_002Dhost_003FSourcesCache_003F6780d13016c376c4491c5618b257d84da7eacf747ed2719783e775546b79b_003FThrowHelper_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=17c3e3ff_002D6e29_002D4957_002D894c_002D629a54ce4c6e/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="UpdateHostelHandler_WithInputValue_ShouldReturnNull #3" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_WithInputValue_ShouldReturnNull&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=3fe156ed_002Daacc_002D45e4_002Da14d_002D194a06f6b097/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="UpdateRoom_ShouldReturnNull" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.RoomRepositoryTest.UpdateRoom_ShouldReturnNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.RoomRepositoryTest.GetRoomById_ShouldReturnRoom&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.RoomRepositoryTest.GetRoomById_ShouldReturnNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.RoomRepositoryTest.DeleteRoom_ShouldReturnRoom&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.DeleteHostel.DeleteHostelValidationTest.DeleteHostel_WithoutId_ShouldReturnError&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=5488054f_002D4881_002D40da_002Dbaae_002D665c09dbe064/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="GetAllHostelCommandIsValid_WithInvalidCommand_ShouldReturnSuccess" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Queries.GetAllHostel.GetAllHostelValidationTest.GetAllHostelCommandIsValid_WithInvalidCommand_ShouldReturnSuccess&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=581b1710_002D9a3f_002D44a7_002Dbc0b_002Da948f48c282a/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="UpdateHostelHandler_WithInputValue_ShouldReturnNull #4" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_WithInputValue_ShouldReturnNull&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=6b50f5f8_002Ddfe8_002D43c8_002Da8df_002D584a6d6ad380/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="HostelWithNull_ShouldReturnFailure #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.CreateHostel.CreateHostelCommandTest.HostelWithNull_ShouldReturnFailure&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.HostelRepositoryTest.DeleteHostel_ReturnsNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.HostelRepositoryTest.DeleteHostel_Returns&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.HostelRepositoryTest.DeleteHostel_ReturnHostelDelete&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.HostelRepositoryTest.GetHostelById_ReturnsHostel&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.HostelRepositoryTest.DeleteHostel_ReturnsNullException&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.HostelRepositoryTest.CreateHostel_ReturnsSuccess&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.RoomRepositoryTest.GetAllRooms_ShouldReturnAllRooms&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.DeleteHostel.DeleteHostelValidationTest.DeleteHostel_WithId_ShouldReturnSuccess&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.DeleteHostel.DeleteHostelHandlerTest.DeleteHostelCommand_WithoutId_ShouldReturnFalse&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.DeleteHostel.DeleteHostelHandlerTest.DeleteHostelCommand_WithId_ShouldReturnFalse&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.DeleteHostel.DeleteHostelHandlerTest.DeleteHostelCommand_WithId_ShouldReturnTrue&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelValidationTest.UpdateHostel_WithoutId_ShouldReturnSuccess&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelValidationTest.UpdateHostel_WithId_ShouldReturnSuccess&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_WithEmptyInput_ShouldReturnNull&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=8178bd81_002De4b4_002D420b_002D9039_002Db8c6b64ae29a/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="UpdateHostelHandler_WithInputValue_ShouldReturnNull #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_WithInputValue_ShouldReturnNull&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=c4406495_002D5c6d_002D43fe_002Db2b5_002D2f0946333337/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="UpdateHostelHandler_WithInputValue_ShouldReturnNull #6" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_WithInputValue_ShouldReturnNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_WithEmptyInput_ShouldReturnNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_WithInputValueAndWithoutMapper_ShouldReturnNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_WithValidCommandAndWithoutMapper_ShouldReturnNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_WithValidCommand_ShouldReturnHostel&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_RepositoryFails_ThrowsException&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_MapperReturnsNull_ShouldReturnNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Queries.GetAllHostel.GetAllHostelValidationTest.GetAllHostelCommandIsValid_WithValidCommand_ShouldReturnSuccess&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Queries.GetAllHostel.GetAllHostelValidationTest.GetAllHostelCommandIsValid_WithInvalidCommand_ShouldReturnSuccess&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=c7eb8e8e_002Df494_002D45f1_002Db854_002D1488b512e4ac/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="UpdateHostelHandler_WithInputValue_ShouldReturnNull" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_WithInputValue_ShouldReturnNull&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=cb443fa6_002Ddbf5_002D4f80_002D89dd_002D7e5d9d2a2726/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="CreateHostelHandler_ShouldValidate" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.CreateHostel.CreateHostelHandlerTest.CreateHostelHandler_WithEmptyBody_ShouldReturnNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.CreateHostel.CreateHostelHandlerTest.CreateHostelHandler_WithInvalidData_ShouldNotValidate&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.CreateHostel.CreateHostelHandlerTest.CreateHostelHandler_MapperNotConfigure_ShouldThrowException&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.CreateHostel.CreateHostelHandlerTest.CreateHostelHandler_WithValidDate_ShouldReturnSuccess&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.CreateHostel.CreateHostelHandlerTest.CreateHostelHandler_WithValidData_ShouldReturnSuccess&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.CreateHostel.CreateHostelCommandTest.HostelValidData_ShouldReturnSuccess&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.CreateHostel.CreateHostelCommandTest.HostelWithNull_ShouldReturnFailure&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.HostelRepositoryTest.CreateHostel_ReturnsSuccess&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.HostelRepositoryTest.CreateHostel_ReturnsNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.HostelRepositoryTest.GetHostelById_ReturnsHostel&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.HostelRepositoryTest.GetHostelById_ReturnsNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.HostelRepositoryTest.CreateHostel_WithNullValue_ReturnsNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.CreateHostel.CreateHostelCommandTest.HostelWithValidData_ShouldReturnSuccess&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=ccb65f28_002De312_002D4d4c_002D9e5f_002Dfd12d0adc879/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="HostelWithNull_ShouldReturnFailure" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.CreateHostel.CreateHostelCommandTest.HostelWithNull_ShouldReturnFailure&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.CreateHostel.CreateHostelCommandTest.HostelWithValidData_ShouldReturnSuccess&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.CreateHostel.CreateHostelCommandTest.HostelWithInValidData_ShouldReturnFailure&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.HostelRepositoryTest.CreateHostel_ReturnsSuccess&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.RoomRepositoryTest.GetAllRooms_ShouldReturnAllRooms&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.RoomRepositoryTest.GetRoomById_ShouldReturnRoom&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.RoomRepositoryTest.GetRoomById_ShouldReturnNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.RoomRepositoryTest.UpdateRoom_ShouldReturnRoom&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::C1821C5A-7F97-4D47-9304-8DE75AB2E4E5::net8.0::Hostel_Accomodation_System.Infastructure.UnitTest.Repository.RoomRepositoryTest.UpdateRoom_ShouldReturnNull&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=f1541478_002Da077_002D431e_002Daffc_002D80a63fa97fdf/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="UpdateHostelHandler_WithInputValue_ShouldReturnNull #5" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_WithInputValue_ShouldReturnNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_WithEmptyInput_ShouldReturnNull&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=fee918c3_002D605f_002D465a_002Db0b4_002D75bfa643924e/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="UpdateHostelHandler_WithEmptyInput_ShouldReturnNull" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_WithEmptyInput_ShouldReturnNull&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::638BE160-012C-432E-9150-28BF4AE36125::net8.0::Hostel_Accomodation_Sytem.Application.UnitTest.Hostel.Command.UpdateHostel.UpdateHostelHandlerTest.UpdateHostelHandler_WithInputValue_ShouldReturnNull&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
