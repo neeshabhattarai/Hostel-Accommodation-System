@@ -1,3 +1,4 @@
+using System.Runtime.InteropServices.JavaScript;
 using AutoMapper;
 using Hostel_Accomodation_System.Domain.Constant;
 using Hostel_Accomodation_System.Domain.Entities;
@@ -70,7 +71,11 @@ public class CreatePaymentHandler(
 
             booking.BookingStatus =
                 BookingStatus.Confirmed;
-
+           var roomDetail= await unitofWork.Room.GetRoomById(booking.RoomId);
+           roomDetail.CurrentOccupancy=roomDetail.CurrentOccupancy+request.Guest;
+           await unitofWork.Room.UpdateRoom(roomDetail);
+           await unitofWork.SaveChangesAsync(cancellationToken);
+           
             // SAVE
             await unitofWork.SaveChangesAsync(
                 cancellationToken

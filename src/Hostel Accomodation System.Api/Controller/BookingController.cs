@@ -5,6 +5,7 @@ using Hostel_Accomodation_Sytem.Application.Booking.Command.CreateBooking;
 using Hostel_Accomodation_Sytem.Application.Booking.Command.DeleteBooking;
 using Hostel_Accomodation_Sytem.Application.Booking.Command.UpdateBooking;
 using Hostel_Accomodation_Sytem.Application.Booking.Queries.GetAllBooking;
+using Hostel_Accomodation_Sytem.Application.Booking.Queries.GetAllBookings;
 using Hostel_Accomodation_Sytem.Application.Booking.Queries.GetBookingByCustomerId;
 using Hostel_Accomodation_Sytem.Application.Booking.Queries.GetBookingById;
 using Hostel_Accomodation_Sytem.Application.Customer.Queries.GetCustomerById;
@@ -100,6 +101,13 @@ public class BookingController(IMediator mediator,UserManager<User> userManager)
         command.CustomerId = customerId;
         var result = await mediator.Send(command);
         return CreatedAtAction(null,new{Id=result},result);
+    }
+    
+    [HttpGet("allBooking")]
+    public async Task<IActionResult> GetAllBookings()
+    {
+        var result = await mediator.Send(new GetAllBookingsCommand());
+        return Ok(result);
     }
     
 }

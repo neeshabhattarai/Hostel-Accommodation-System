@@ -97,7 +97,7 @@ public class BookingRepository(HostelDb context):IBooking
     
     public async Task<List<Booking?>> GetAllBookingForRecommend()
     {
-        return await context.Bookings.ToListAsync();
+        return await context.Bookings.Include(x=>x.Room).ToListAsync();
     }
     
     

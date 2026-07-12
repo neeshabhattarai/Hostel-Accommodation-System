@@ -14,7 +14,7 @@ public class CreatePaymentCommand:IRequest<string>
     public int TotalPayments { get; set; }
     public int NoofNights { get; set; }
     public PaymentStatus PaymentStatus { get; set; }
-
+    public int Guest { get; set; }
     public string StripePaymentIntentId { get; set; }
 
     public DateTime CheckInDate { get; set; }

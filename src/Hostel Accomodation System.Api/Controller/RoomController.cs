@@ -5,6 +5,7 @@ using Hostel_Accomodation_Sytem.Application.Room.Command.DeleteRoom;
 using Hostel_Accomodation_Sytem.Application.Room.Command.UpdateRoom;
 using Hostel_Accomodation_Sytem.Application.Room.Mapper;
 using Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRoom;
+using Hostel_Accomodation_Sytem.Application.Room.Queries.GetAllRooms;
 using Hostel_Accomodation_Sytem.Application.Room.Queries.GetRoomById;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
@@ -22,6 +23,13 @@ public class RoomController(IMediator mediator,IGetAllRecommendationHandler hand
     {
         var result = await mediator.Send(command);
         return Ok(result);
+    }
+    
+    [HttpGet("allRoom")]
+    public async Task<IActionResult> GetAllRooms()
+    {
+       var result=await mediator.Send(new GetAllRoomsCommand());
+       return Ok(result);
     }
 
     [HttpGet("{id}")]

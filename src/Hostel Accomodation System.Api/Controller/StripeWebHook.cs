@@ -1,10 +1,14 @@
+using System.Globalization;
 using System.Net;
+using System.Runtime.InteropServices.JavaScript;
 using Hostel_Accomodation_System.Constant;
 using Hostel_Accomodation_System.Domain.Constant;
 using Hostel_Accomodation_System.Domain.Repository;
 using Hostel_Accomodation_System.Infastructure;
+using Hostel_Accomodation_System.Infastructure.Persistency;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
 using Stripe;
 using Stripe.Checkout;
@@ -18,13 +22,15 @@ public class StripeWebHook:ControllerBase
     private readonly IConfiguration _configuration;
     private readonly StripeKey _stripeKey;
     private readonly IUnitofWork _unitOfWork;
-
-
-    public StripeWebHook(IConfiguration configuration,IOptions<StripeKey> stripeKey,IUnitofWork UnitOfWork)
+    private readonly HostelDb _context;
+    
+    
+    public StripeWebHook(IConfiguration configuration,IOptions<StripeKey> stripeKey,IUnitofWork UnitOfWork,HostelDb _context)
     {
         _configuration = configuration;
         _stripeKey = stripeKey.Value;
         _unitOfWork = UnitOfWork;
+        this._context = _context;
     }
     [HttpPost]
     [Route("webhook")]
@@ -50,7 +56,8 @@ public async Task<IActionResult> Get()
                 return BadRequest("Missing BookingId in metadata");
 
             var bookingId = result.Metadata["BookingId"];
-
+            var guest = result.Metadata["Guests"];
+            
             var booking = await _unitOfWork.Booking.GetBookingById(bookingId);
             if (booking == null) return NotFound("Booking not found");
 
@@ -68,6 +75,8 @@ public async Task<IActionResult> Get()
                 PaymentId = payment.PaymentId,
                 BookingId = booking.BookingId,
             };
+            var room=await _unitOfWork.Room.GetRoomById(booking.RoomId);
+            
 
             await _unitOfWork.Transaction.AddTransaction(transaction);
             await _unitOfWork.SaveChangesAsync(CancellationToken.None);
@@ -111,6 +120,18 @@ public async Task<IActionResult> Get()
     [HttpPost("create-checkout-session")]
     public async Task<IActionResult> CreateCheckoutSession([FromBody] CheckoutRequest request)
     {
+            var checkIn = DateTime.Parse(request.CheckIn).ToUniversalTime();
+            var checkOut = DateTime.Parse(request.CheckOut).ToUniversalTime();
+            
+            var hasOverlap = await _context.Bookings.AnyAsync(b =>
+                b.RoomId == short.Parse(request.RoomId) &&
+                b.BookingStatus == BookingStatus.Confirmed &&
+                checkIn < b.CheckOutDate &&
+                checkOut > b.CheckInDate);
+            if (hasOverlap)
+            {
+                return BadRequest(new {message="Booking Already exists at given date"});
+            }
         try
         {
             StripeConfiguration.ApiKey = _stripeKey.SecretKey; // use your injected config

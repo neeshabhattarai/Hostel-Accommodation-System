@@ -33,6 +33,11 @@ public class RoomRepository:IRoom
         room=directionDefined==SortDirection.Asc.ToLower()?room.OrderBy(orderTitle[orderDetails]):room.OrderByDescending(orderTitle[orderDetails]);
         return room.Skip((pageIndex - 1) * pageSize).Take(pageSize).ToListAsync();
     }
+    
+    public async Task<List<Room>> GetAllRooms()
+    {
+        return await _context.Rooms.ToListAsync();
+    }
 
     public async Task<Room?> GetRoomById(int id)
     {

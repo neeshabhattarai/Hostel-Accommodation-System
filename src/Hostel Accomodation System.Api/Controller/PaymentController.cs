@@ -106,6 +106,7 @@ Console.WriteLine(session.Metadata["bookingId"]);
             var nightsString=session.Metadata["nights"];
             var checkInString=session.Metadata["checkIn"];
             var checkOutString=session.Metadata["checkOut"];
+            var guestString=session.Metadata["guests"];
             var nights = int.Parse(nightsString);
             var checkIn = DateTime.SpecifyKind(DateTime.Parse(checkInString), DateTimeKind.Utc);
             var checkOut = DateTime.SpecifyKind(DateTime.Parse(checkOutString), DateTimeKind.Utc);
@@ -143,6 +144,7 @@ Console.WriteLine(session.Metadata["bookingId"]);
                 CheckInDate = checkIn,
                 CheckOutDate = checkOut,
                 NoofNights = nights,
+                Guest = Int32.Parse(guestString),
                 TotalPayments = (int)(
                     (session.AmountTotal ?? 0) / 100m
                 ),

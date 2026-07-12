@@ -16,7 +16,12 @@ public class BookingExpirationServies(IBooking _bookingRepository,IUnitofWork _u
     {
         var expiredBookings = await _bookingRepository.GetExpiredConfirmedBookingsAsync();
         var cancelledBooking = await _bookingRepository.GetExpiredBookingsPendingAsync();
-                
+        var room = await _unitOfWork.Room.GetAllRooms();
+        foreach (var singleRoom in room)
+        {
+            singleRoom.CurrentOccupancy = 0;
+        }
+        
         foreach (var booking in expiredBookings)
         {
             booking.BookingStatus = BookingStatus.Completed;
@@ -25,6 +30,7 @@ public class BookingExpirationServies(IBooking _bookingRepository,IUnitofWork _u
         {
             booking.BookingStatus = BookingStatus.Cancelled;
         }
+        
         
         await _unitOfWork.SaveChangesAsync(CancellationToken.None);
     }
