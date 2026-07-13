@@ -22,7 +22,7 @@ public class CreateBookingHandler(
         {
             throw new Exception("Customer Id Not Found");
         }
-
+        
         var booking = new Hostel_Accomodation_System.Domain.Entities.Booking
         {
             BookingId = Guid.NewGuid().ToString(),

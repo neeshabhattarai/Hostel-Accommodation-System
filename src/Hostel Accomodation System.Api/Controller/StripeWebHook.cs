@@ -120,18 +120,7 @@ public async Task<IActionResult> Get()
     [HttpPost("create-checkout-session")]
     public async Task<IActionResult> CreateCheckoutSession([FromBody] CheckoutRequest request)
     {
-            var checkIn = DateTime.Parse(request.CheckIn).ToUniversalTime();
-            var checkOut = DateTime.Parse(request.CheckOut).ToUniversalTime();
             
-            var hasOverlap = await _context.Bookings.AnyAsync(b =>
-                b.RoomId == short.Parse(request.RoomId) &&
-                b.BookingStatus == BookingStatus.Confirmed &&
-                checkIn < b.CheckOutDate &&
-                checkOut > b.CheckInDate);
-            if (hasOverlap)
-            {
-                return BadRequest(new {message="Booking Already exists at given date"});
-            }
         try
         {
             StripeConfiguration.ApiKey = _stripeKey.SecretKey; // use your injected config
