@@ -176,8 +176,18 @@ public class UserController:ControllerBase
         user.Address=userUpdate.Address;
         user.Email=userUpdate.Email;
         user.PhoneNumber=userUpdate.PhoneNumber;
+        if (userUpdate.Password != null)
+        { 
+           var result1= await _userManager.ChangePasswordAsync(user,userUpdate.OldPassword,userUpdate.Password);
+           if (result1.Errors.Any())
+           {
+               return BadRequest(result1.Errors);
+           }
+        }
         // user.PasswordHash=new PasswordHasher<string>().HashPassword(userUpdate.Password,userUpdate.Password);
        var result= await _userManager.UpdateAsync(user);
+       
+       
        if (result.Succeeded)
        {
            user.PasswordHash = null;
