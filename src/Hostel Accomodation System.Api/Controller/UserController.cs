@@ -102,6 +102,7 @@ public class UserController:ControllerBase
         }
         return Ok("Authenticated successfully");
     }
+    
 
     [HttpPost]
     public async Task<IActionResult> Login([FromBody] LoginUser user)
